@@ -1,0 +1,18 @@
+{
+  "ticker": "FATIMA",
+  "as_of": "2026-12-24",
+  "last_price": 146.87,
+  "sma50": 144.90200000000002,
+  "sma200": 145.691672,
+  "rsi14": 47.654920141507226,
+  "macd": -0.02429312603476319,
+  "macd_signal": 0.6649923738477482,
+  "macd_hist": -0.6892854998825114,
+  "support_daily_20d": 143.1,
+  "resistance_daily_20d": 155.5,
+  "support_daily_60d": 131.0,
+  "resistance_daily_60d": 157.0,
+  "support_weekly_26w": 131.0,
+  "resistance_weekly_26w": 169.01,
+  "volume_trend_10d": 0.2769425872730218
+}

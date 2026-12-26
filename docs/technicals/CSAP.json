@@ -1,0 +1,18 @@
+{
+  "ticker": "CSAP",
+  "as_of": "2026-12-24",
+  "last_price": 78.35,
+  "sma50": 83.832862,
+  "sma200": 91.05691150000001,
+  "rsi14": 30.924464216840192,
+  "macd": -1.6241555371209557,
+  "macd_signal": -1.494066200205236,
+  "macd_hist": -0.13008933691571967,
+  "support_daily_20d": 78.02,
+  "resistance_daily_20d": 85.5,
+  "support_daily_60d": 77.1,
+  "resistance_daily_60d": 91.87,
+  "support_weekly_26w": 77.1,
+  "resistance_weekly_26w": 115.73,
+  "volume_trend_10d": 0.80986585438363
+}

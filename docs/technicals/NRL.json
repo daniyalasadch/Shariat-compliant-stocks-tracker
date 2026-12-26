@@ -1,0 +1,18 @@
+{
+  "ticker": "NRL",
+  "as_of": "2026-12-24",
+  "last_price": 400.8,
+  "sma50": 485.0788,
+  "sma200": 439.13235000000003,
+  "rsi14": 29.78290571625101,
+  "macd": -19.805878564882676,
+  "macd_signal": -18.874569309679806,
+  "macd_hist": -0.9313092552028692,
+  "support_daily_20d": 396.12,
+  "resistance_daily_20d": 483.0,
+  "support_daily_60d": 396.12,
+  "resistance_daily_60d": 688.88,
+  "support_weekly_26w": 357.5,
+  "resistance_weekly_26w": 688.88,
+  "volume_trend_10d": 0.596438889485045
+}

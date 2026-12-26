@@ -1,0 +1,18 @@
+{
+  "ticker": "GHNI",
+  "as_of": "2026-12-24",
+  "last_price": 1098.38,
+  "sma50": 1144.4286,
+  "sma200": 1014.9363405,
+  "rsi14": 40.72804022526268,
+  "macd": -21.740169355180797,
+  "macd_signal": -14.332251442382397,
+  "macd_hist": -7.4079179127984,
+  "support_daily_20d": 1025.2,
+  "resistance_daily_20d": 1222.23,
+  "support_daily_60d": 935.0,
+  "resistance_daily_60d": 1298.0,
+  "support_weekly_26w": 935.0,
+  "resistance_weekly_26w": 1371.99,
+  "volume_trend_10d": 0.6978425277518828
+}

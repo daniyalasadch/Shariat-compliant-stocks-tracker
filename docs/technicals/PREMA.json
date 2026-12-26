@@ -1,0 +1,18 @@
+{
+  "ticker": "PREMA",
+  "as_of": "2026-12-24",
+  "last_price": 29.5,
+  "sma50": 30.8614,
+  "sma200": 32.31755,
+  "rsi14": 36.987235747019604,
+  "macd": -0.5041614468504605,
+  "macd_signal": -0.34334882184227355,
+  "macd_hist": -0.16081262500818694,
+  "support_daily_20d": 28.85,
+  "resistance_daily_20d": 31.98,
+  "support_daily_60d": 28.85,
+  "resistance_daily_60d": 35.35,
+  "support_weekly_26w": 28.85,
+  "resistance_weekly_26w": 44.0,
+  "volume_trend_10d": 0.6067826707044116
+}

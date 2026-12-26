@@ -1,0 +1,18 @@
+{
+  "ticker": "SGF",
+  "as_of": "2026-12-24",
+  "last_price": 101.32,
+  "sma50": 105.608,
+  "sma200": 108.713492,
+  "rsi14": 36.44252876488654,
+  "macd": -1.2021945217565104,
+  "macd_signal": -0.40203744204479547,
+  "macd_hist": -0.800157079711715,
+  "support_daily_20d": 99.51,
+  "resistance_daily_20d": 111.85,
+  "support_daily_60d": 99.25,
+  "resistance_daily_60d": 113.49,
+  "support_weekly_26w": 99.25,
+  "resistance_weekly_26w": 127.01,
+  "volume_trend_10d": 2.4038080084287934
+}

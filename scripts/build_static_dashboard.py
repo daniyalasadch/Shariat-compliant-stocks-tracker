@@ -53,6 +53,22 @@ TEMPLATE = """<!doctype html>
   .rationale-item .notes-list {{ margin: 4px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.5; }}
   .rationale-item .notes-list li {{ margin-bottom: 3px; }}
   .entry-ref {{ background: #15181c; border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; margin: 10px 0; font-size: 13px; }}
+  nav.topnav {{ font-size: 13px; }}
+  nav.topnav a {{ margin-right: 14px; }}
+  .chart-controls {{ display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 14px; }}
+  .chart-controls label {{ font-size: 13px; color: var(--fg-muted); display: flex; align-items: center; gap: 8px; }}
+  .chart-controls select {{ background: var(--bg); color: var(--fg); border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; font-size: 13px; }}
+  .toggle-group {{ display: inline-flex; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }}
+  .toggle-btn {{ background: var(--bg); color: var(--fg-muted); border: none; padding: 6px 14px; font-size: 13px; cursor: pointer; }}
+  .toggle-btn[aria-pressed="true"] {{ background: var(--accent); color: #0b0c0e; }}
+  .legend {{ display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; font-size: 12px; color: var(--fg-muted); }}
+  .legend span {{ display: flex; align-items: center; gap: 6px; }}
+  .swatch {{ display: inline-block; width: 12px; height: 12px; border-radius: 2px; }}
+  .swatch.up {{ background: #3fb950; }}
+  .swatch.down {{ background: #e5534b; }}
+  .swatch.line {{ width: 16px; height: 0; border-top: 2px dashed; border-radius: 0; }}
+  .swatch.line.support {{ border-color: #3fb950; }}
+  .swatch.line.resistance {{ border-color: #e5534b; }}
   .scroll420 {{ max-height: 420px; overflow-y: auto; }}
   details {{ font-size: 13px; color: var(--fg-muted); }}
   a {{ color: var(--accent); }}
@@ -66,6 +82,7 @@ TEMPLATE = """<!doctype html>
 <div class="wrap">
 
   <header>
+    <nav class="topnav"><a href="index.html">Dashboard</a><a href="faq.html">FAQ — what do these terms mean?</a></nav>
     <h1>KMI Stock Tracker — Top 5</h1>
     <p class="subtitle" id="subtitle"></p>
   </header>
@@ -108,6 +125,33 @@ TEMPLATE = """<!doctype html>
   </section>
 
   <section>
+    <h2>Price chart with support &amp; resistance</h2>
+    <div class="chart-card">
+      <div class="chart-controls">
+        <label>Company
+          <select id="chart-ticker-select"></select>
+        </label>
+        <div class="toggle-group" role="group" aria-label="Candle timeframe">
+          <button type="button" class="toggle-btn" data-timeframe="daily" aria-pressed="true">Daily</button>
+          <button type="button" class="toggle-btn" data-timeframe="weekly" aria-pressed="false">Weekly</button>
+        </div>
+      </div>
+      <div id="candle-status" class="notes" style="margin-bottom:8px;"></div>
+      <div id="candle-chart-box" style="position:relative;">
+        <svg id="candlechart" style="width:100%; display:block;"></svg>
+        <div class="bar-tooltip" id="candle-tooltip"></div>
+      </div>
+      <div class="legend">
+        <span><i class="swatch up"></i> Up day/week</span>
+        <span><i class="swatch down"></i> Down day/week</span>
+        <span><i class="swatch line support"></i> Support</span>
+        <span><i class="swatch line resistance"></i> Resistance</span>
+      </div>
+      <p class="notes" style="margin-top:10px;">Support and resistance here are recent price levels (last 60 trading days for the daily view, last 26 weeks for the weekly view) where the price has previously turned — not predictions and not buy/sell signals. See the <a href="faq.html#support-resistance">FAQ</a> for what these terms mean.</p>
+    </div>
+  </section>
+
+  <section>
     <h2>All {candidate_count} Stage-1 candidates, ranked</h2>
     <div class="table-wrap scroll420">
       <table>
@@ -134,6 +178,7 @@ TEMPLATE = """<!doctype html>
 <script>
 const TOP5 = {top5_json};
 const FULL_RANKING = {full_ranking_json};
+const CHART_TICKERS = {chart_tickers_json};
 
 function fmtNum(n, digits) {{
   if (n === null || n === undefined || Number.isNaN(n)) return '—';
@@ -249,10 +294,197 @@ for (const d of TOP5) {{
   render();
   window.addEventListener('resize', render);
 }})();
+
+(function candleChart() {{
+  const select = document.getElementById('chart-ticker-select');
+  const statusEl = document.getElementById('candle-status');
+  const box = document.getElementById('candle-chart-box');
+  const tooltip = document.getElementById('candle-tooltip');
+  const svg = d3.select('#candlechart');
+  const toggleBtns = Array.from(document.querySelectorAll('.toggle-btn'));
+
+  if (!CHART_TICKERS.length) {{
+    statusEl.textContent = 'No deep-screened candidates with price history yet.';
+    return;
+  }}
+
+  for (const t of CHART_TICKERS.slice().sort((a, b) => a.ticker.localeCompare(b.ticker))) {{
+    const opt = document.createElement('option');
+    opt.value = t.ticker;
+    opt.textContent = t.ticker + ' — ' + t.name;
+    select.appendChild(opt);
+  }}
+  const top5Tickers = new Set(TOP5.map(d => d.ticker));
+  const defaultTicker = CHART_TICKERS.find(t => top5Tickers.has(t.ticker)) || CHART_TICKERS[0];
+  select.value = defaultTicker.ticker;
+
+  let timeframe = 'daily';
+  const cache = {{}};
+
+  function toWeekKey(dateStr) {{
+    const d = new Date(dateStr + 'T00:00:00Z');
+    const day = d.getUTCDay();
+    const diff = (day === 0 ? -6 : 1) - day; // back to Monday
+    d.setUTCDate(d.getUTCDate() + diff);
+    return d.toISOString().slice(0, 10);
+  }}
+
+  function aggregateWeekly(rows) {{
+    const byWeek = new Map();
+    for (const r of rows) {{
+      const key = toWeekKey(r.date);
+      if (!byWeek.has(key)) {{
+        byWeek.set(key, {{ date: key, open: r.open, high: r.high, low: r.low, close: r.close }});
+      }} else {{
+        const w = byWeek.get(key);
+        w.high = Math.max(w.high, r.high);
+        w.low = Math.min(w.low, r.low);
+        w.close = r.close;
+      }}
+    }}
+    return Array.from(byWeek.values()).sort((a, b) => a.date.localeCompare(b.date));
+  }}
+
+  async function loadTicker(ticker) {{
+    if (cache[ticker]) return cache[ticker];
+    statusEl.textContent = 'Loading ' + ticker + '…';
+    const [priceRes, techRes] = await Promise.all([
+      fetch('prices/' + ticker + '.json'),
+      fetch('technicals/' + ticker + '.json'),
+    ]);
+    const prices = await priceRes.json();
+    const technicals = await techRes.json();
+    const data = {{ prices, technicals }};
+    cache[ticker] = data;
+    return data;
+  }}
+
+  function render(data) {{
+    const rows = timeframe === 'weekly'
+      ? aggregateWeekly(data.prices).slice(-52)
+      : data.prices.slice(-120);
+    const support = timeframe === 'weekly'
+      ? data.technicals.support_weekly_26w
+      : data.technicals.support_daily_60d;
+    const resistance = timeframe === 'weekly'
+      ? data.technicals.resistance_weekly_26w
+      : data.technicals.resistance_daily_60d;
+
+    statusEl.textContent = rows.length + ' ' + timeframe + ' candles'
+      + (support && resistance
+          ? ' — support ~PKR ' + fmtNum(support, 2) + ', resistance ~PKR ' + fmtNum(resistance, 2)
+          : '');
+
+    const width = box.clientWidth || 700;
+    const height = 320;
+    const margin = {{ top: 16, right: 50, bottom: 32, left: 10 }};
+    const innerW = width - margin.left - margin.right;
+    const innerH = height - margin.top - margin.bottom;
+
+    svg.attr('viewBox', '0 0 ' + width + ' ' + height).attr('height', height);
+    svg.selectAll('*').remove();
+    const g = svg.append('g').attr('transform', 'translate(' + margin.left + ',' + margin.top + ')');
+
+    const x = d3.scaleBand().domain(rows.map(d => d.date)).range([0, innerW]).padding(0.25);
+    let lo = d3.min(rows, d => d.low);
+    let hi = d3.max(rows, d => d.high);
+    if (support) lo = Math.min(lo, support);
+    if (resistance) hi = Math.max(hi, resistance);
+    const pad = (hi - lo) * 0.08 || 1;
+    const y = d3.scaleLinear().domain([lo - pad, hi + pad]).range([innerH, 0]);
+
+    g.append('g').attr('color', '#2d2f33')
+      .call(d3.axisLeft(y).ticks(5).tickSize(-innerW).tickFormat(''))
+      .call(sel => sel.select('.domain').remove());
+
+    g.append('g').attr('transform', 'translate(' + innerW + ',0)')
+      .call(d3.axisRight(y).ticks(5).tickFormat(d => fmtNum(d, 0)))
+      .call(sel => sel.select('.domain').remove());
+
+    const everyNth = Math.ceil(rows.length / 8);
+    g.append('g').attr('transform', 'translate(0,' + innerH + ')')
+      .call(d3.axisBottom(x).tickValues(rows.map(d => d.date).filter((_, i) => i % everyNth === 0)).tickSize(0));
+
+    if (support) {{
+      g.append('line').attr('x1', 0).attr('x2', innerW).attr('y1', y(support)).attr('y2', y(support))
+        .attr('stroke', '#3fb950').attr('stroke-dasharray', '4,3');
+    }}
+    if (resistance) {{
+      g.append('line').attr('x1', 0).attr('x2', innerW).attr('y1', y(resistance)).attr('y2', y(resistance))
+        .attr('stroke', '#e5534b').attr('stroke-dasharray', '4,3');
+    }}
+
+    const candle = g.selectAll('g.candle').data(rows).enter().append('g').attr('class', 'candle')
+      .attr('transform', d => 'translate(' + x(d.date) + ',0)');
+
+    candle.append('line')
+      .attr('x1', x.bandwidth() / 2).attr('x2', x.bandwidth() / 2)
+      .attr('y1', d => y(d.high)).attr('y2', d => y(d.low))
+      .attr('stroke', d => d.close >= d.open ? '#3fb950' : '#e5534b');
+
+    candle.append('rect')
+      .attr('x', 0).attr('width', x.bandwidth())
+      .attr('y', d => y(Math.max(d.open, d.close)))
+      .attr('height', d => Math.max(1, Math.abs(y(d.open) - y(d.close))))
+      .attr('fill', d => d.close >= d.open ? '#3fb950' : '#e5534b')
+      .on('mouseenter', (event, d) => {{
+        tooltip.innerHTML = d.date + '<br>O ' + fmtNum(d.open, 2) + ' H ' + fmtNum(d.high, 2)
+          + ' L ' + fmtNum(d.low, 2) + ' C ' + fmtNum(d.close, 2);
+        tooltip.style.opacity = 1;
+      }})
+      .on('mousemove', (event) => {{
+        const rect = box.getBoundingClientRect();
+        tooltip.style.left = (event.clientX - rect.left + 8) + 'px';
+        tooltip.style.top = (event.clientY - rect.top + 8) + 'px';
+      }})
+      .on('mouseleave', () => {{ tooltip.style.opacity = 0; }});
+  }}
+
+  async function refresh() {{
+    const data = await loadTicker(select.value);
+    render(data);
+  }}
+
+  select.addEventListener('change', refresh);
+  for (const btn of toggleBtns) {{
+    btn.addEventListener('click', () => {{
+      timeframe = btn.dataset.timeframe;
+      for (const b of toggleBtns) b.setAttribute('aria-pressed', String(b === btn));
+      refresh();
+    }});
+  }}
+  window.addEventListener('resize', () => {{ if (cache[select.value]) render(cache[select.value]); }});
+
+  refresh();
+}})();
 </script>
 </body>
 </html>
 """
+
+
+def export_chart_data(full_ranking):
+    """Copy OHLCV + technicals for every screened ticker into docs/prices/ and
+    docs/technicals/, fetched on demand by the candlestick chart. Keeps the
+    main page light instead of embedding ~1MB+ of price history inline."""
+    prices_dir = DOCS / "prices"
+    technicals_dir = DOCS / "technicals"
+    prices_dir.mkdir(parents=True, exist_ok=True)
+    technicals_dir.mkdir(parents=True, exist_ok=True)
+
+    exported = []
+    for row in full_ranking:
+        if not row.get("screened"):
+            continue
+        ticker = row["ticker"]
+        price_src = DATA / "price_cache" / f"{ticker}.json"
+        tech_src = DATA / "technicals_cache" / f"{ticker}.json"
+        if not price_src.exists() or not tech_src.exists():
+            continue
+        (prices_dir / f"{ticker}.json").write_text(price_src.read_text())
+        (technicals_dir / f"{ticker}.json").write_text(tech_src.read_text())
+        exported.append({"ticker": ticker, "name": row.get("name"), "sector": row.get("sector")})
+    return exported
 
 
 def main():
@@ -260,6 +492,8 @@ def main():
     full_doc = json.loads((DATA / "kmi_full_ranking_dataset.json").read_text())
     top5 = top5_doc["top5"]
     full_ranking = full_doc["rows"]
+
+    chart_tickers = export_chart_data(full_ranking)
 
     screened_count = sum(1 for r in full_ranking if r.get("screened"))
     pending_tickers = [r["ticker"] for r in full_ranking if not r.get("screened")]
@@ -274,6 +508,7 @@ def main():
         avg_composite=avg_composite,
         top5_json=json.dumps(top5),
         full_ranking_json=json.dumps(full_ranking),
+        chart_tickers_json=json.dumps(chart_tickers),
     )
 
     DOCS.mkdir(parents=True, exist_ok=True)

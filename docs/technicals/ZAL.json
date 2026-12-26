@@ -1,0 +1,18 @@
+{
+  "ticker": "ZAL",
+  "as_of": "2026-12-24",
+  "last_price": 27.41,
+  "sma50": 31.871199999999998,
+  "sma200": 39.91795,
+  "rsi14": 30.232488427774882,
+  "macd": -1.2232646629724648,
+  "macd_signal": -1.2532873283436639,
+  "macd_hist": 0.03002266537119902,
+  "support_daily_20d": 26.55,
+  "resistance_daily_20d": 31.5,
+  "support_daily_60d": 26.55,
+  "resistance_daily_60d": 43.75,
+  "support_weekly_26w": 26.55,
+  "resistance_weekly_26w": 46.74,
+  "volume_trend_10d": 0.9842038047938957
+}

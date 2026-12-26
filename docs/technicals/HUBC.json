@@ -1,0 +1,18 @@
+{
+  "ticker": "HUBC",
+  "as_of": "2026-12-24",
+  "last_price": 207.3,
+  "sma50": 202.948556,
+  "sma200": 201.59545549999999,
+  "rsi14": 47.98221568597121,
+  "macd": 0.6561171882036376,
+  "macd_signal": 1.6147764695409308,
+  "macd_hist": -0.9586592813372932,
+  "support_daily_20d": 205.16,
+  "resistance_daily_20d": 214.78,
+  "support_daily_60d": 186.1,
+  "resistance_daily_60d": 215.1,
+  "support_weekly_26w": 186.1,
+  "resistance_weekly_26w": 236.8,
+  "volume_trend_10d": 0.5574674532957765
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — KMI Stock Tracker</title>
+<style>
+  :root {
+    --fg: #e8e8e8; --fg-muted: #9a9a9a; --bg: #111214; --panel: #1b1c1f;
+    --border: #2d2f33; --warn: #d9a441; --accent: #5ba8ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; display: flex; flex-direction: column; gap: 28px; }
+  nav.topnav { font-size: 13px; }
+  nav.topnav a { margin-right: 14px; color: var(--accent); }
+  h1 { font-weight: 500; font-size: 28px; margin: 18px 0 0; }
+  .subtitle { color: var(--fg-muted); font-size: 15px; margin: 6px 0 0; }
+  h2 { font-size: 19px; font-weight: 600; margin: 0 0 4px; scroll-margin-top: 20px; }
+  h3 { font-size: 15px; font-weight: 600; margin: 18px 0 4px; }
+  p, li { font-size: 14.5px; line-height: 1.6; color: #cfcfcf; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 18px 20px; }
+  code { background: #15181c; border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 13px; }
+  .example { background: #15181c; border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-size: 13px; font-family: ui-monospace, Menlo, monospace; color: #b8b8b8; white-space: pre-wrap; }
+  table.terms { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 8px; }
+  table.terms th, table.terms td { text-align: left; padding: 8px 10px; vertical-align: top; }
+  table.terms th { color: var(--fg-muted); font-weight: 500; font-size: 12px; border-bottom: 1px solid var(--border); }
+  table.terms td { border-bottom: 1px solid var(--border); }
+  .toc { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px; font-size: 14px; }
+  .toc a { color: var(--accent); }
+  .toc ul { margin: 6px 0 0; padding-left: 20px; }
+  footer { color: var(--fg-muted); font-size: 12px; border-top: 1px solid var(--border); padding-top: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <nav class="topnav"><a href="index.html">Dashboard</a><a href="faq.html">FAQ</a></nav>
+    <h1>FAQ — what does all this mean?</h1>
+    <p class="subtitle">Plain-English explanations of every term, score, and chart on the dashboard — and what the "deep research" step actually does.</p>
+  </header>
+
+  <div class="toc">
+    Jump to:
+    <ul>
+      <li><a href="#composite-score">What is the composite score?</a></li>
+      <li><a href="#fundamentals">What do the fundamental notes mean?</a></li>
+      <li><a href="#technicals">What do the technical notes mean?</a></li>
+      <li><a href="#support-resistance">What are support and resistance?</a></li>
+      <li><a href="#deep-research">What does "deep-screened" / the deep research actually involve?</a></li>
+      <li><a href="#two-stage">Why two stages? What's a "candidate"?</a></li>
+      <li><a href="#universe">What does "KMI All Shares" / "Shariah-compliant" mean here?</a></li>
+      <li><a href="#old-example">Translating an old-style raw note (worked example)</a></li>
+      <li><a href="#not-advice">Is this telling me what to buy?</a></li>
+    </ul>
+  </div>
+
+  <section class="card" id="composite-score">
+    <h2>What is the composite score?</h2>
+    <p>Every candidate gets one number from 0–100 that ranks it against the others: the <strong>composite score</strong>.</p>
+    <p><code>composite = 0.6 &times; fundamental score + 0.4 &times; technical score</code></p>
+    <p>Fundamentals (the company's financial health and trend) count for 60% of the decision; technicals (the stock's recent price behaviour) count for 40%. That weighting reflects that this is meant to find companies worth holding, not just ones with a nice-looking chart — but the chart still matters for timing. The top 5 are also capped at 2 picks per sector, so the list isn't, say, five cement companies.</p>
+  </section>
+
+  <section class="card" id="fundamentals">
+    <h2>What do the fundamental notes mean?</h2>
+    <p>These come from the company's actual quarterly financial statements (income statement and balance sheet), going back up to 12 quarters (3 years). Each one becomes a sentence:</p>
+    <table class="terms">
+      <tr><th>Term</th><th>What it means</th></tr>
+      <tr><td><strong>Revenue CAGR / growth</strong></td><td>How fast the company's sales have grown, averaged per year, over the quarters available. CAGR = "Compound Annual Growth Rate" — if revenue grew 10% a year on average, next year's revenue (all else equal) would be about 10% higher than this year's.</td></tr>
+      <tr><td><strong>Net profit margin</strong></td><td>Net income &divide; revenue — how much of every rupee of sales actually becomes profit after all costs and taxes. "Improving" means that share has been going up over recent quarters; "worsening" means it's shrinking.</td></tr>
+      <tr><td><strong>Debt relative to total assets</strong></td><td>Total liabilities &divide; total assets — roughly, how much of the company is financed by debt vs. its own equity. A falling ratio means the company is relying less on debt over time, generally a good sign.</td></tr>
+      <tr><td><strong>Dividend yield</strong></td><td>Annual dividend per share &divide; share price — the cash return you'd get just from holding the stock, before any price change. Treated as a bonus, not a requirement.</td></tr>
+      <tr><td><strong>Net loss / red flag</strong></td><td>If the company posted a net loss in any of the last 4 quarters, its fundamental score is capped low regardless of other factors — recent losses are taken seriously.</td></tr>
+    </table>
+  </section>
+
+  <section class="card" id="technicals">
+    <h2>What do the technical notes mean?</h2>
+    <p>These come from the stock's own price and volume history on PSX — they say nothing about the company's finances, only about how its stock has been trading recently.</p>
+    <table class="terms">
+      <tr><th>Term</th><th>What it means</th></tr>
+      <tr><td><strong>SMA50 / SMA200 (moving averages)</strong></td><td>The average closing price over the last 50 or 200 trading days. Price above both is called an "uptrend" (recent prices are higher than the longer-run average); price below both is a "downtrend."</td></tr>
+      <tr><td><strong>RSI (Relative Strength Index)</strong></td><td>A 0–100 gauge of how fast and how far the price has moved recently. Above 70 is often called "overbought" (may be due for a pullback); below 30 is "oversold" (may be due for a bounce, or signalling real trouble). 40–65 is considered a calmer, more "normal" reading.</td></tr>
+      <tr><td><strong>Support / Resistance</strong></td><td>See the dedicated section below — it's used often enough to deserve its own explanation.</td></tr>
+      <tr><td><strong>Volume trend</strong></td><td>How this stock's recent 10-day average trading volume compares to the 10 days before that. Rising volume on an uptrend is generally read as more conviction behind the move.</td></tr>
+    </table>
+  </section>
+
+  <section class="card" id="support-resistance">
+    <h2>What are support and resistance?</h2>
+    <p><strong>Support</strong> is a price level where, in the recent past (the last 60 trading days for the daily chart, the last 26 weeks for the weekly chart), the stock has tended to stop falling and bounce back up. <strong>Resistance</strong> is the opposite: a level where the stock has tended to stop rising and pull back.</p>
+    <p>They are read off the actual lowest and highest prices reached in that window — not a prediction, a formula from a textbook, or anything forward-looking. A stock can fall straight through "support" or jump straight through "resistance" with no warning; these levels describe where the price has already been, not where it will go.</p>
+    <p>On the dashboard's candlestick chart, support is the dashed green line and resistance is the dashed red line. The "room to resistance" figure (used in scoring) is just: how much of the gap between support and resistance is still between the current price and resistance — a rough way of saying whether a stock looks "cheap" or "expensive" relative to its own recent range.</p>
+  </section>
+
+  <section class="card" id="deep-research">
+    <h2>What does "deep-screened" / the deep research actually involve?</h2>
+    <p>For each candidate that makes it past Stage 1 (see below), the tracker:</p>
+    <ul>
+      <li>Pulls up to 12 quarters (3 years) of actual income-statement and balance-sheet data reported by the company, via EODHD's financial data (sourced from the company's own filings).</li>
+      <li>Computes the revenue, margin, and debt trends described above from that real data — not estimated, not guessed.</li>
+      <li>Pulls the stock's own daily price history (typically the last 9–12 months) and computes the moving averages, RSI, support/resistance, and volume trend from those actual prices.</li>
+      <li>Combines both into the composite score, and writes out the plain-English notes you see — each sentence is generated directly from the numbers above it, not written freehand.</li>
+    </ul>
+    <p>This is "deep" only relative to Stage 1 (which just checks price and trading volume): it is still automated analysis of public financial and price data, not a human analyst's judgment call, and not a substitute for reading the company's own financial statements and news yourself before making any decision.</p>
+  </section>
+
+  <section class="card" id="two-stage">
+    <h2>Why two stages? What's a "candidate"?</h2>
+    <p>The Shariah-compliant universe (KMI All Shares) has 300+ companies. Running the full 12-quarter fundamentals + technicals analysis on all of them, every week, would be slow and expensive to repeat regularly. So the tracker runs in two stages:</p>
+    <ul>
+      <li><strong>Stage 1 (cheap filter):</strong> a quick liquidity/volume check across the whole 300+ universe, using free or low-cost price data, to drop obviously illiquid or untradeable names. Survivors become "candidates" — currently about 60.</li>
+      <li><strong>Stage 2 (deep screen):</strong> only those ~60 candidates get the full fundamentals + technicals treatment described above, and are ranked by composite score. The top 5 (max 2 per sector) become the current picks.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="universe">
+    <h2>What does "KMI All Shares" / "Shariah-compliant" mean here?</h2>
+    <p>KMI All Shares Islamic Index is the Pakistan Stock Exchange's official list of companies that pass its Shariah-compliance screen (run twice a year, with input from a Shariah advisory partner), based on criteria like how much debt a company carries, how much of its income/investments are in non-compliant activities, and similar ratios. The tracker only considers tickers that PSX's own, most recent notice lists as "Compliant" — it never adds a name on its own judgment. If PSX's status for a company changes, always treat PSX's own published notice as the final word over anything shown here.</p>
+  </section>
+
+  <section class="card" id="old-example">
+    <h2>Translating an old-style raw note (worked example)</h2>
+    <p>Earlier versions of this dashboard showed raw scoring fragments like this one, for FCCL:</p>
+    <div class="example">Fundamentals: revenue CAGR ~10.0% over 12q -> 65, net margin trend slope sign +0.66 -> 83, latest margin 19.0%, debt/assets trend slope sign -1.00 -> 100, latest 44.1%
+Technicals: price 57.36 vs SMA50 57.31 / SMA200 52.05 -> 90, RSI14 44.8 -> 85, support 49.06 / resistance 63.86, room-to-resistance 44% -> 44, 10d volume trend x0.61 -> 31</div>
+    <p>Here's what each fragment meant (the dashboard now shows this directly in plain English, but in case you still have an old copy or export):</p>
+    <table class="terms">
+      <tr><th>Raw fragment</th><th>Plain meaning</th></tr>
+      <tr><td><code>revenue CAGR ~10.0% over 12q -> 65</code></td><td>Revenue grew about 10% a year on average over the last 12 quarters; that trend alone scored 65/100 on the growth sub-score.</td></tr>
+      <tr><td><code>net margin trend slope sign +0.66 -> 83, latest margin 19.0%</code></td><td>Profit margin has been clearly improving (a positive trend); that scored 83/100, and the latest quarter's margin was 19% of revenue.</td></tr>
+      <tr><td><code>debt/assets trend slope sign -1.00 -> 100, latest 44.1%</code></td><td>Debt relative to assets has been clearly falling (fully negative trend, the best possible reading here); that scored 100/100, with the latest ratio at 44.1% of assets.</td></tr>
+      <tr><td><code>price 57.36 vs SMA50 57.31 / SMA200 52.05 -> 90</code></td><td>Current price (57.36) was above both the 50-day average (57.31) and the 200-day average (52.05) — an uptrend, scoring 90/100.</td></tr>
+      <tr><td><code>RSI14 44.8 -> 85</code></td><td>14-day RSI of 44.8 is a calm, "normal" reading (not overbought or oversold), scoring 85/100.</td></tr>
+      <tr><td><code>support 49.06 / resistance 63.86, room-to-resistance 44% -> 44</code></td><td>Recent trading range: support near 49.06, resistance near 63.86. The price had about 44% of that range left before hitting resistance, scoring 44/100 on this sub-measure.</td></tr>
+      <tr><td><code>10d volume trend x0.61 -> 31</code></td><td>The last 10 days traded at about 61% of the volume of the 10 days before — quieter trading, which scored a modest 31/100.</td></tr>
+    </table>
+    <p>Each of those sub-scores is averaged into the fundamental score (82.7) and technical score (62.4), which combine into the composite score (74.6) shown on the dashboard.</p>
+  </section>
+
+  <section class="card" id="not-advice">
+    <h2>Is this telling me what to buy?</h2>
+    <p><strong>No.</strong> This tracker only researches and ranks Shariah-compliant stocks using public financial and price data — it never places a trade, and nothing here is a recommendation, a target price, or an instruction to buy or sell. The support/resistance figures are historical reference points, not predictions. Always do your own research (or consult someone qualified) before making any investment decision, and double-check a company's current Shariah status against PSX's own published notices.</p>
+  </section>
+
+  <footer>
+    From <a href="https://github.com/daniyalasadch/shariat-compliant-stocks-tracker">daniyalasadch/shariat-compliant-stocks-tracker</a>. See <a href="https://github.com/daniyalasadch/shariat-compliant-stocks-tracker/blob/main/docs/METHODOLOGY.md">docs/METHODOLOGY.md</a> for the full scoring methodology.
+  </footer>
+
+</div>
+</body>
+</html>
