@@ -49,6 +49,10 @@ TEMPLATE = """<!doctype html>
   .rationale-item .ticker {{ font-weight: 500; }}
   .rationale-item .score {{ color: var(--fg-muted); font-variant-numeric: tabular-nums; }}
   .rationale-item .notes {{ font-size: 12.5px; color: var(--fg-muted); margin-top: 6px; }}
+  .rationale-item .notes-heading {{ font-size: 12px; color: var(--fg); font-weight: 600; margin-top: 10px; }}
+  .rationale-item .notes-list {{ margin: 4px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.5; }}
+  .rationale-item .notes-list li {{ margin-bottom: 3px; }}
+  .entry-ref {{ background: #15181c; border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; margin: 10px 0; font-size: 13px; }}
   .scroll420 {{ max-height: 420px; overflow-y: auto; }}
   details {{ font-size: 13px; color: var(--fg-muted); }}
   a {{ color: var(--accent); }}
@@ -81,7 +85,7 @@ TEMPLATE = """<!doctype html>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th class="num">Price (PKR)</th><th class="num">Composite</th><th class="num">Fundamental</th><th class="num">Technical</th></tr>
+          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th class="num">Price (PKR)</th><th class="num">Support</th><th class="num">Resistance</th><th class="num">Composite</th><th class="num">Fundamental</th><th class="num">Technical</th></tr>
         </thead>
         <tbody id="top5-rows"></tbody>
       </table>
@@ -149,6 +153,8 @@ for (const d of TOP5) {{
     '<td>' + d.name + '</td>' +
     '<td>' + (d.sector || '—') + '</td>' +
     '<td class="num">' + fmtNum(d.price, 2) + '</td>' +
+    '<td class="num">' + (d.entry_reference ? fmtNum(d.entry_reference.near_term_support, 2) : '—') + '</td>' +
+    '<td class="num">' + (d.entry_reference ? fmtNum(d.entry_reference.near_term_resistance, 2) : '—') + '</td>' +
     '<td class="num">' + fmtNum(d.composite_score, 1) + '</td>' +
     '<td class="num">' + fmtNum(d.fundamental_score, 1) + '</td>' +
     '<td class="num">' + fmtNum(d.technical_score, 1) + '</td>';
@@ -167,15 +173,29 @@ for (const d of FULL_RANKING) {{
   rankBody.appendChild(tr);
 }}
 
+function bulletList(items) {{
+  if (!items || !items.length) return '<span class="notes">—</span>';
+  return '<ul class="notes-list">' + items.map(t => '<li>' + t + '</li>').join('') + '</ul>';
+}}
+
 const rationale = document.getElementById('rationale');
 for (const d of TOP5) {{
   const div = document.createElement('div');
   div.className = 'rationale-item';
+  const entry = d.entry_reference;
+  const entryHtml = entry
+    ? '<div class="entry-ref"><strong>Reference range:</strong> current PKR ' + fmtNum(entry.current_price, 2) +
+      ' &nbsp;|&nbsp; support ~PKR ' + fmtNum(entry.near_term_support, 2) +
+      ' &nbsp;|&nbsp; resistance ~PKR ' + fmtNum(entry.near_term_resistance, 2) +
+      '<div class="notes" style="margin-top:4px;">' + entry.note + '</div></div>'
+    : '';
   div.innerHTML =
     '<div class="head"><span class="ticker">' + d.ticker + ' — ' + d.name + '</span>' +
-    '<span class="score">composite ' + fmtNum(d.composite_score, 1) + '</span></div>' +
-    '<div class="notes">Fundamentals: ' + (d.fundamental_notes || '—') + '</div>' +
-    '<div class="notes">Technicals: ' + (d.technical_notes || '—') + '</div>';
+    '<span class="score">composite ' + fmtNum(d.composite_score, 1) +
+    ' (fundamental ' + fmtNum(d.fundamental_score, 1) + ', technical ' + fmtNum(d.technical_score, 1) + ')</span></div>' +
+    entryHtml +
+    '<div class="notes-heading">Fundamentals</div>' + bulletList(d.fundamental_notes) +
+    '<div class="notes-heading">Technicals</div>' + bulletList(d.technical_notes);
   rationale.appendChild(div);
 }}
 

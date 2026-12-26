@@ -15,16 +15,22 @@
       "technical_score": 62.4,
       "composite_score": 74.6,
       "fundamental_notes": [
-        "revenue CAGR ~10.0% over 12q -> 65",
-        "net margin trend slope sign +0.66 -> 83, latest margin 19.0%",
-        "debt/assets trend slope sign -1.00 -> 100, latest 44.1%"
+        "Revenue has been growing at roughly +10% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 19% of revenue.",
+        "Debt relative to total assets is falling, currently about 44%."
       ],
       "technical_notes": [
-        "price 57.36 vs SMA50 57.31 / SMA200 52.05 -> 90",
-        "RSI14 44.8 -> 85",
-        "support 49.06 / resistance 63.86, room-to-resistance 44% -> 44",
-        "10d volume trend x0.61 -> 31"
+        "Price (PKR 57.36) is above both its 50-day (PKR 57.31) and 200-day (PKR 52.05) moving averages \u2014 an uptrend.",
+        "RSI is 45 \u2014 a healthy, neither overbought nor oversold reading.",
+        "Recent 60-day range: support near PKR 49.06, resistance near PKR 63.86 \u2014 about 44% of that range left before hitting resistance.",
+        "10-day trading volume is falling (x0.61 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 57.36,
+        "near_term_support": 49.06,
+        "near_term_resistance": 63.86,
+        "note": "Recent 60-day trading range: support ~PKR 49.06, resistance ~PKR 63.86. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -40,16 +46,22 @@
       "technical_score": 58.7,
       "composite_score": 71.7,
       "fundamental_notes": [
-        "revenue CAGR ~135.5% over 12q -> 100",
-        "net margin trend slope sign +0.80 -> 90, latest margin 13.7%",
-        "debt/assets trend slope sign -0.02 -> 51, latest 48.1%"
+        "Revenue has been growing at roughly +135% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 14% of revenue.",
+        "Debt relative to total assets is roughly stable, currently about 48%."
       ],
       "technical_notes": [
-        "price 1098.38 vs SMA50 1144.43 / SMA200 1014.94 -> 60",
-        "RSI14 40.7 -> 85",
-        "support 935.00 / resistance 1298.00, room-to-resistance 55% -> 55",
-        "10d volume trend x0.70 -> 35"
+        "Price (PKR 1098.38) is above one moving average but not both (50-day PKR 1144.43, 200-day PKR 1014.94) \u2014 a mixed trend.",
+        "RSI is 41 \u2014 a healthy, neither overbought nor oversold reading.",
+        "Recent 60-day range: support near PKR 935.00, resistance near PKR 1298.00 \u2014 about 55% of that range left before hitting resistance.",
+        "10-day trading volume is falling (x0.70 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 1098.38,
+        "near_term_support": 935.0,
+        "near_term_resistance": 1298.0,
+        "note": "Recent 60-day trading range: support ~PKR 935.00, resistance ~PKR 1298.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -65,16 +77,22 @@
       "technical_score": 43.0,
       "composite_score": 66.2,
       "fundamental_notes": [
-        "revenue CAGR ~13.6% over 12q -> 70",
-        "net margin trend slope sign +0.59 -> 79, latest margin 10.5%",
-        "debt/assets trend slope sign -0.90 -> 95, latest 40.2%"
+        "Revenue has been growing at roughly +14% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 11% of revenue.",
+        "Debt relative to total assets is falling, currently about 40%."
       ],
       "technical_notes": [
-        "price 191.02 vs SMA50 195.11 / SMA200 194.08 -> 25",
-        "RSI14 38.5 -> 60",
-        "support 173.15 / resistance 215.31, room-to-resistance 58% -> 58",
-        "10d volume trend x0.59 -> 29"
+        "Price (PKR 191.02) is below both its 50-day (PKR 195.11) and 200-day (PKR 194.08) moving averages \u2014 a downtrend.",
+        "RSI is 38 \u2014 within a normal range.",
+        "Recent 60-day range: support near PKR 173.15, resistance near PKR 215.31 \u2014 about 58% of that range left before hitting resistance.",
+        "10-day trading volume is falling (x0.59 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 191.02,
+        "near_term_support": 173.15,
+        "near_term_resistance": 215.31,
+        "note": "Recent 60-day trading range: support ~PKR 173.15, resistance ~PKR 215.31. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -90,16 +108,22 @@
       "technical_score": 56.6,
       "composite_score": 65.6,
       "fundamental_notes": [
-        "revenue CAGR ~9.0% over 12q -> 64",
-        "net margin trend slope sign +0.03 -> 51, latest margin 44.2%",
-        "debt/assets trend slope sign -1.00 -> 100, latest 16.4%"
+        "Revenue has been growing at roughly +9% a year, based on the last 12 quarters.",
+        "Net profit margin is roughly flat, currently about 44% of revenue.",
+        "Debt relative to total assets is falling, currently about 16%."
       ],
       "technical_notes": [
-        "price 279.12 vs SMA50 301.61 / SMA200 310.79 -> 25",
-        "RSI14 27.5 -> 60",
-        "support 271.95 / resistance 321.40, room-to-resistance 86% -> 86",
-        "10d volume trend x1.11 -> 56"
+        "Price (PKR 279.12) is below both its 50-day (PKR 301.61) and 200-day (PKR 310.79) moving averages \u2014 a downtrend.",
+        "RSI is 27 \u2014 within a normal range.",
+        "Recent 60-day range: support near PKR 271.95, resistance near PKR 321.40 \u2014 about 86% of that range left before hitting resistance.",
+        "10-day trading volume is rising (x1.11 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 279.12,
+        "near_term_support": 271.95,
+        "near_term_resistance": 321.4,
+        "note": "Recent 60-day trading range: support ~PKR 271.95, resistance ~PKR 321.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -115,16 +139,22 @@
       "technical_score": 63.0,
       "composite_score": 63.8,
       "fundamental_notes": [
-        "revenue CAGR ~33.8% over 12q -> 100",
-        "net margin trend slope sign +0.55 -> 78, latest margin 7.9%",
-        "debt/assets trend slope sign +0.69 -> 16, latest 39.3%"
+        "Revenue has been growing at roughly +34% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 8% of revenue.",
+        "Debt relative to total assets is rising, currently about 39%."
       ],
       "technical_notes": [
-        "price 28.25 vs SMA50 32.84 / SMA200 37.90 -> 25",
-        "RSI14 15.3 -> 30",
-        "support 28.01 / resistance 36.40, room-to-resistance 97% -> 97",
-        "10d volume trend x2.49 -> 100"
+        "Price (PKR 28.25) is below both its 50-day (PKR 32.84) and 200-day (PKR 37.90) moving averages \u2014 a downtrend.",
+        "RSI is 15 \u2014 deeply oversold, a possible distress signal.",
+        "Recent 60-day range: support near PKR 28.01, resistance near PKR 36.40 \u2014 about 97% of that range left before hitting resistance.",
+        "10-day trading volume is rising (x2.49 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 28.25,
+        "near_term_support": 28.01,
+        "near_term_resistance": 36.4,
+        "note": "Recent 60-day trading range: support ~PKR 28.01, resistance ~PKR 36.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     }
@@ -142,16 +172,22 @@
       "technical_score": 53.0,
       "composite_score": 61.9,
       "fundamental_notes": [
-        "revenue CAGR ~0.9% over 12q -> 51",
-        "net margin trend slope sign +0.05 -> 52, latest margin 33.8%",
-        "debt/assets trend slope sign -1.00 -> 100, latest 23.8%"
+        "Revenue has been growing at roughly +1% a year, based on the last 12 quarters.",
+        "Net profit margin is roughly flat, currently about 34% of revenue.",
+        "Debt relative to total assets is falling, currently about 24%."
       ],
       "technical_notes": [
-        "price 199.51 vs SMA50 214.93 / SMA200 222.99 -> 25",
-        "RSI14 33.2 -> 60",
-        "support 192.62 / resistance 232.10, room-to-resistance 83% -> 83",
-        "10d volume trend x0.89 -> 45"
+        "Price (PKR 199.51) is below both its 50-day (PKR 214.93) and 200-day (PKR 222.99) moving averages \u2014 a downtrend.",
+        "RSI is 33 \u2014 within a normal range.",
+        "Recent 60-day range: support near PKR 192.62, resistance near PKR 232.10 \u2014 about 83% of that range left before hitting resistance.",
+        "10-day trading volume is falling (x0.89 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 199.51,
+        "near_term_support": 192.62,
+        "near_term_resistance": 232.1,
+        "note": "Recent 60-day trading range: support ~PKR 192.62, resistance ~PKR 232.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -167,16 +203,22 @@
       "technical_score": 49.6,
       "composite_score": 61.7,
       "fundamental_notes": [
-        "revenue CAGR ~5.9% over 12q -> 59",
-        "net margin trend slope sign +0.24 -> 62, latest margin 15.8%",
-        "debt/assets trend slope sign -0.77 -> 89, latest 37.1%"
+        "Revenue has been growing at roughly +6% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 16% of revenue.",
+        "Debt relative to total assets is falling, currently about 37%."
       ],
       "technical_notes": [
-        "price 12.15 vs SMA50 13.03 / SMA200 15.33 -> 25",
-        "RSI14 35.9 -> 60",
-        "support 11.51 / resistance 15.06, room-to-resistance 82% -> 82",
-        "10d volume trend x0.63 -> 31"
+        "Price (PKR 12.15) is below both its 50-day (PKR 13.03) and 200-day (PKR 15.33) moving averages \u2014 a downtrend.",
+        "RSI is 36 \u2014 within a normal range.",
+        "Recent 60-day range: support near PKR 11.51, resistance near PKR 15.06 \u2014 about 82% of that range left before hitting resistance.",
+        "10-day trading volume is falling (x0.63 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 12.15,
+        "near_term_support": 11.51,
+        "near_term_resistance": 15.06,
+        "note": "Recent 60-day trading range: support ~PKR 11.51, resistance ~PKR 15.06. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -192,16 +234,22 @@
       "technical_score": 57.4,
       "composite_score": 61.0,
       "fundamental_notes": [
-        "revenue CAGR ~-15.2% over 12q -> 27",
-        "net margin trend slope sign +0.26 -> 63, latest margin 80.6%",
-        "debt/assets trend slope sign -1.00 -> 100, latest 38.9%"
+        "Revenue has been shrinking at roughly -15% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 81% of revenue.",
+        "Debt relative to total assets is falling, currently about 39%."
       ],
       "technical_notes": [
-        "price 207.30 vs SMA50 202.95 / SMA200 201.60 -> 90",
-        "RSI14 48.0 -> 85",
-        "support 186.10 / resistance 215.10, room-to-resistance 27% -> 27",
-        "10d volume trend x0.56 -> 28"
+        "Price (PKR 207.30) is above both its 50-day (PKR 202.95) and 200-day (PKR 201.60) moving averages \u2014 an uptrend.",
+        "RSI is 48 \u2014 a healthy, neither overbought nor oversold reading.",
+        "Recent 60-day range: support near PKR 186.10, resistance near PKR 215.10 \u2014 about 27% of that range left before hitting resistance.",
+        "10-day trading volume is falling (x0.56 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 207.3,
+        "near_term_support": 186.1,
+        "near_term_resistance": 215.1,
+        "note": "Recent 60-day trading range: support ~PKR 186.10, resistance ~PKR 215.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -217,16 +265,22 @@
       "technical_score": 49.7,
       "composite_score": 60.5,
       "fundamental_notes": [
-        "revenue CAGR ~11.0% over 12q -> 67",
-        "net margin trend slope sign +0.24 -> 62, latest margin 13.6%",
-        "debt/assets trend slope sign -0.49 -> 74, latest 35.6%"
+        "Revenue has been growing at roughly +11% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 14% of revenue.",
+        "Debt relative to total assets is falling, currently about 36%."
       ],
       "technical_notes": [
-        "price 826.00 vs SMA50 967.01 / SMA200 960.44 -> 25",
-        "RSI14 16.4 -> 30",
-        "support 819.00 / resistance 1250.00, room-to-resistance 98% -> 98",
-        "10d volume trend x0.91 -> 46"
+        "Price (PKR 826.00) is below both its 50-day (PKR 967.01) and 200-day (PKR 960.44) moving averages \u2014 a downtrend.",
+        "RSI is 16 \u2014 deeply oversold, a possible distress signal.",
+        "Recent 60-day range: support near PKR 819.00, resistance near PKR 1250.00 \u2014 about 98% of that range left before hitting resistance.",
+        "10-day trading volume is steady (x0.91 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 826.0,
+        "near_term_support": 819.0,
+        "near_term_resistance": 1250.0,
+        "note": "Recent 60-day trading range: support ~PKR 819.00, resistance ~PKR 1250.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     },
@@ -242,16 +296,22 @@
       "technical_score": 59.6,
       "composite_score": 60.1,
       "fundamental_notes": [
-        "revenue CAGR ~1.4% over 12q -> 52",
-        "net margin trend slope sign +0.85 -> 93, latest margin 32.0%",
-        "debt/assets trend slope sign +0.26 -> 37, latest 94.3%"
+        "Revenue has been growing at roughly +1% a year, based on the last 12 quarters.",
+        "Net profit margin is improving, currently about 32% of revenue.",
+        "Debt relative to total assets is rising, currently about 94%."
       ],
       "technical_notes": [
-        "price 535.67 vs SMA50 543.08 / SMA200 525.57 -> 60",
-        "RSI14 43.5 -> 85",
-        "support 516.06 / resistance 585.00, room-to-resistance 72% -> 72",
-        "10d volume trend x0.44 -> 22"
+        "Price (PKR 535.67) is above one moving average but not both (50-day PKR 543.08, 200-day PKR 525.57) \u2014 a mixed trend.",
+        "RSI is 43 \u2014 a healthy, neither overbought nor oversold reading.",
+        "Recent 60-day range: support near PKR 516.06, resistance near PKR 585.00 \u2014 about 72% of that range left before hitting resistance.",
+        "10-day trading volume is falling (x0.44 vs the prior 10 days)."
       ],
+      "entry_reference": {
+        "current_price": 535.67,
+        "near_term_support": 516.06,
+        "near_term_resistance": 585.0,
+        "note": "Recent 60-day trading range: support ~PKR 516.06, resistance ~PKR 585.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
+      },
       "has_fundamentals": true,
       "has_technicals": true
     }

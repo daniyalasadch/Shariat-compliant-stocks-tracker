@@ -60,7 +60,7 @@ def linreg_slope_sign(values):
 def fundamental_score(fundamentals):
     notes = []
     if not fundamentals:
-        return 40.0, ["no fundamentals data — neutral-low default score"]
+        return 40.0, ["No fundamentals data available yet — scored neutral-low by default."]
 
     financials = fundamentals.get("Financials", {})
     income_q = (financials.get("Income_Statement") or {}).get("quarterly", {})
@@ -78,9 +78,11 @@ def fundamental_score(fundamentals):
             cagr = (newest / oldest) ** (4 / periods) - 1
             growth_score = max(0.0, min(100.0, 50 + cagr * 150))
             sub_scores.append(growth_score)
-            notes.append(f"revenue CAGR ~{cagr:.1%} over {len(revenue)}q -> {growth_score:.0f}")
+            direction = "growing" if cagr > 0 else "shrinking"
+            notes.append(f"Revenue has been {direction} at roughly {cagr:+.0%} a year, "
+                          f"based on the last {len(revenue)} quarters.")
     else:
-        notes.append("insufficient revenue history")
+        notes.append("Not enough quarters of revenue history to judge a trend yet.")
 
     margins = []
     for (d1, rev), (d2, ni) in zip(revenue, net_income):
@@ -90,10 +92,10 @@ def fundamental_score(fundamentals):
         slope = linreg_slope_sign(margins)
         margin_score = 50 + slope * 50
         sub_scores.append(margin_score)
-        notes.append(f"net margin trend slope sign {slope:+.2f} -> {margin_score:.0f}, "
-                      f"latest margin {margins[-1]:.1%}")
+        direction = "improving" if slope > 0.1 else "worsening" if slope < -0.1 else "roughly flat"
+        notes.append(f"Net profit margin is {direction}, currently about {margins[-1]:.0%} of revenue.")
     else:
-        notes.append("insufficient margin history")
+        notes.append("Not enough quarters to judge the margin trend yet.")
 
     total_assets = quarterly_series(balance_q, "totalAssets")
     total_liab = quarterly_series(balance_q, "totalLiab")
@@ -105,21 +107,21 @@ def fundamental_score(fundamentals):
         slope = linreg_slope_sign(debt_ratios)
         debt_score = 50 - slope * 50  # rising debt ratio is bad
         sub_scores.append(debt_score)
-        notes.append(f"debt/assets trend slope sign {slope:+.2f} -> {debt_score:.0f}, "
-                      f"latest {debt_ratios[-1]:.1%}")
+        direction = "falling" if slope < -0.1 else "rising" if slope > 0.1 else "roughly stable"
+        notes.append(f"Debt relative to total assets is {direction}, currently about {debt_ratios[-1]:.0%}.")
     else:
-        notes.append("insufficient balance-sheet history for debt trend")
+        notes.append("Not enough balance-sheet history to judge the debt trend yet.")
 
     dividend_yield = (fundamentals.get("Highlights") or {}).get("DividendYield")
     try:
         if dividend_yield and float(dividend_yield) > 0:
             sub_scores.append(min(100.0, 50 + float(dividend_yield) * 500))
-            notes.append(f"dividend yield {float(dividend_yield):.1%} (bonus)")
+            notes.append(f"Pays a dividend, currently yielding about {float(dividend_yield):.1%} (a plus, not required).")
     except (TypeError, ValueError):
         pass
 
     if net_income and any(v < 0 for _, v in net_income[-4:]):
-        notes.append("red flag: negative net income in a recent quarter — capped")
+        notes.append("Red flag: posted a net loss in at least one of the last 4 quarters — fundamental score capped low.")
         return min(35.0, sum(sub_scores) / len(sub_scores) if sub_scores else 35.0), notes
 
     score = sum(sub_scores) / len(sub_scores) if sub_scores else 40.0
@@ -129,30 +131,40 @@ def fundamental_score(fundamentals):
 def technical_score(technicals, price):
     notes = []
     if not technicals or technicals.get("error"):
-        return 40.0, ["no technical data — neutral-low default score"]
+        return 40.0, ["No technical data available yet — scored neutral-low by default."]
 
     sub_scores = []
     sma50, sma200 = technicals.get("sma50"), technicals.get("sma200")
     if sma50 and sma200 and price:
         if price > sma50 > sma200:
             trend_score = 90
+            notes.append(f"Price (PKR {price:.2f}) is above both its 50-day (PKR {sma50:.2f}) "
+                          f"and 200-day (PKR {sma200:.2f}) moving averages — an uptrend.")
         elif price > sma50 or price > sma200:
             trend_score = 60
+            notes.append(f"Price (PKR {price:.2f}) is above one moving average but not both "
+                         f"(50-day PKR {sma50:.2f}, 200-day PKR {sma200:.2f}) — a mixed trend.")
         else:
             trend_score = 25
+            notes.append(f"Price (PKR {price:.2f}) is below both its 50-day (PKR {sma50:.2f}) "
+                          f"and 200-day (PKR {sma200:.2f}) moving averages — a downtrend.")
         sub_scores.append(trend_score)
-        notes.append(f"price {price:.2f} vs SMA50 {sma50:.2f} / SMA200 {sma200:.2f} -> {trend_score}")
 
     rsi14 = technicals.get("rsi14")
     if rsi14 is not None:
         if 40 <= rsi14 <= 65:
             rsi_score = 85
-        elif rsi14 > 75 or rsi14 < 20:
+            notes.append(f"RSI is {rsi14:.0f} — a healthy, neither overbought nor oversold reading.")
+        elif rsi14 > 75:
             rsi_score = 30
+            notes.append(f"RSI is {rsi14:.0f} — overbought, a pullback risk.")
+        elif rsi14 < 20:
+            rsi_score = 30
+            notes.append(f"RSI is {rsi14:.0f} — deeply oversold, a possible distress signal.")
         else:
             rsi_score = 60
+            notes.append(f"RSI is {rsi14:.0f} — within a normal range.")
         sub_scores.append(rsi_score)
-        notes.append(f"RSI14 {rsi14:.1f} -> {rsi_score}")
 
     support = technicals.get("support_daily_60d")
     resistance = technicals.get("resistance_daily_60d")
@@ -160,17 +172,40 @@ def technical_score(technicals, price):
         room_to_resistance = (resistance - price) / (resistance - support)
         sr_score = max(0.0, min(100.0, room_to_resistance * 100))
         sub_scores.append(sr_score)
-        notes.append(f"support {support:.2f} / resistance {resistance:.2f}, "
-                      f"room-to-resistance {room_to_resistance:.0%} -> {sr_score:.0f}")
+        notes.append(f"Recent 60-day range: support near PKR {support:.2f}, resistance near "
+                      f"PKR {resistance:.2f} — about {room_to_resistance:.0%} of that range left "
+                      f"before hitting resistance.")
 
     vol_trend = technicals.get("volume_trend_10d")
     if vol_trend is not None:
         vol_score = max(0.0, min(100.0, 50 + (vol_trend - 1) * 50))
         sub_scores.append(vol_score)
-        notes.append(f"10d volume trend x{vol_trend:.2f} -> {vol_score:.0f}")
+        direction = "rising" if vol_trend > 1.1 else "falling" if vol_trend < 0.9 else "steady"
+        notes.append(f"10-day trading volume is {direction} (x{vol_trend:.2f} vs the prior 10 days).")
 
     score = sum(sub_scores) / len(sub_scores) if sub_scores else 40.0
     return round(score, 1), notes
+
+
+def entry_reference(technicals, price):
+    """A plain support/resistance reference range for this pick — informational
+    only, not a buy/sell instruction. Never used to place a trade."""
+    if not technicals or technicals.get("error") or not price:
+        return None
+    support = technicals.get("support_daily_60d")
+    resistance = technicals.get("resistance_daily_60d")
+    if not support or not resistance:
+        return None
+    return {
+        "current_price": round(price, 2),
+        "near_term_support": round(support, 2),
+        "near_term_resistance": round(resistance, 2),
+        "note": (f"Recent 60-day trading range: support ~PKR {support:.2f}, "
+                 f"resistance ~PKR {resistance:.2f}. Price near support has historically "
+                 f"offered a better entry point and more room to the upside than price near "
+                 f"resistance — this is a reference range from past prices, not a target or "
+                 f"a recommendation to buy or sell."),
+    }
 
 
 def main():
@@ -188,6 +223,7 @@ def main():
         f_score, f_notes = fundamental_score(fundamentals)
         t_score, t_notes = technical_score(technicals, cand.get("price"))
         composite = round(FUNDAMENTAL_WEIGHT * f_score + TECHNICAL_WEIGHT * t_score, 1)
+        entry = entry_reference(technicals, cand.get("price"))
 
         sector = cand.get("sector")
         if fundamentals:
@@ -201,6 +237,7 @@ def main():
             "composite_score": composite,
             "fundamental_notes": f_notes,
             "technical_notes": t_notes,
+            "entry_reference": entry,
             "has_fundamentals": fundamentals is not None,
             "has_technicals": technicals is not None and not technicals.get("error"),
         })
