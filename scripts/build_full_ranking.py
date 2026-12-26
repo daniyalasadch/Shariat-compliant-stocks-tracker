@@ -6,7 +6,12 @@ candidates, ranked" table. No network calls.
 import json
 from pathlib import Path
 
-from score import load_group_affiliations, load_json, score_all_candidates
+from score import (
+    load_group_affiliations,
+    load_json,
+    load_sector_policy_notes,
+    score_all_candidates,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -20,8 +25,9 @@ def main():
     market_snapshot = load_json(DATA / "market_snapshot.json") or {"rows": []}
     market_by_ticker = {r["ticker"]: r for r in market_snapshot["rows"]}
     ticker_to_groups = load_group_affiliations()
+    ticker_to_policy = load_sector_policy_notes()
 
-    rows = score_all_candidates(candidates, market_by_ticker, ticker_to_groups)
+    rows = score_all_candidates(candidates, market_by_ticker, ticker_to_groups, ticker_to_policy)
     screened_count = sum(1 for r in rows if r["screened"])
 
     out = {

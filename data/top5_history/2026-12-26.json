@@ -32,6 +32,7 @@
         "note": "Recent 60-day trading range: support ~PKR 49.06, resistance ~PKR 63.86. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 8.69,
+      "price_to_book": 1.43,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 8.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
@@ -43,8 +44,15 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "last_close": 57.36,
+      "last_volume": 2601075,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Favorable",
+      "signal_reason": "Composite score of 74.6 from fundamentals+technicals; sector policy backdrop is mixed."
     },
     {
       "ticker": "GHNI",
@@ -75,6 +83,7 @@
         "note": "Recent 60-day trading range: support ~PKR 935.00, resistance ~PKR 1298.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.76,
+      "price_to_book": 2.09,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 6.8, versus a 5.0 median among its screened sector peers -- about 35% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
@@ -86,8 +95,15 @@
           "group_name": "Bibojee Group"
         }
       ],
+      "last_close": 1098.38,
+      "last_volume": 15328,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Favorable",
+      "signal_reason": "Composite score of 71.7 from fundamentals+technicals; sector has a pending policy tailwind; trading expensive vs. sector peers."
     },
     {
       "ticker": "DGKC",
@@ -118,14 +134,22 @@
         "note": "Recent 60-day trading range: support ~PKR 173.15, resistance ~PKR 215.31. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 9.65,
+      "price_to_book": 0.69,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 9.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Growth"
       ],
       "groups": [],
+      "last_close": 191.02,
+      "last_volume": 1092485,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Favorable",
+      "signal_reason": "Composite score of 66.2 from fundamentals+technicals; sector policy backdrop is mixed."
     },
     {
       "ticker": "OGDC",
@@ -156,6 +180,7 @@
         "note": "Recent 60-day trading range: support ~PKR 271.95, resistance ~PKR 321.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 4.95,
+      "price_to_book": 0.76,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 5.0, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
@@ -163,8 +188,15 @@
         "Growth"
       ],
       "groups": [],
+      "last_close": 279.12,
+      "last_volume": 2781458,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Mixed",
+      "signal_reason": "Composite score of 65.6 from fundamentals+technicals; sector facing negative policy/regulatory pressure."
     },
     {
       "ticker": "PAEL",
@@ -195,14 +227,22 @@
         "note": "Recent 60-day trading range: support ~PKR 28.01, resistance ~PKR 36.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.79,
+      "price_to_book": 0.49,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 6.8, versus a 5.0 median among its screened sector peers -- about 36% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 28.25,
+      "last_volume": 2559479,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Favorable",
+      "signal_reason": "Composite score of 63.8 from fundamentals+technicals; sector has a pending policy tailwind; trading expensive vs. sector peers."
     }
   ],
   "runner_up": [
@@ -235,14 +275,22 @@
         "note": "Recent 60-day trading range: support ~PKR 192.62, resistance ~PKR 232.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 5.9,
+      "price_to_book": 0.67,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 5.9, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 199.51,
+      "last_volume": 1413717,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Unfavorable",
+      "signal_reason": "Composite score of 61.9 from fundamentals+technicals; sector facing negative policy/regulatory pressure."
     },
     {
       "ticker": "PIBTL",
@@ -273,14 +321,22 @@
         "note": "Recent 60-day trading range: support ~PKR 11.51, resistance ~PKR 15.06. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.43,
+      "price_to_book": 1.1,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 6.4, close to the 6.4 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 12.15,
+      "last_volume": 1681956,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Mixed",
+      "signal_reason": "Composite score of 61.7 from fundamentals+technicals."
     },
     {
       "ticker": "HUBC",
@@ -311,14 +367,22 @@
         "note": "Recent 60-day trading range: support ~PKR 186.10, resistance ~PKR 215.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 5.42,
+      "price_to_book": 1.0,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 5.4, close to the 5.4 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 207.3,
+      "last_volume": 972222,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Mixed",
+      "signal_reason": "Composite score of 61.0 from fundamentals+technicals; sector policy backdrop is mixed."
     },
     {
       "ticker": "ATRL",
@@ -349,6 +413,7 @@
         "note": "Recent 60-day trading range: support ~PKR 819.00, resistance ~PKR 1250.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 3.98,
+      "price_to_book": 0.46,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 4.0, versus a 5.2 median among its screened sector peers -- about 23% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
@@ -360,8 +425,15 @@
           "group_name": "Attock Group (Pharaon family / Attock Oil Company)"
         }
       ],
+      "last_close": 826,
+      "last_volume": 161580,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Unfavorable",
+      "signal_reason": "Composite score of 60.5 from fundamentals+technicals; sector facing negative policy/regulatory pressure; trading cheap vs. sector peers."
     },
     {
       "ticker": "MEBL",
@@ -392,14 +464,22 @@
         "note": "Recent 60-day trading range: support ~PKR 516.06, resistance ~PKR 585.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 10.83,
+      "price_to_book": 3.35,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 10.8, close to the 10.8 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 535.67,
+      "last_volume": 423866,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
-      "has_technicals": true
+      "has_technicals": true,
+      "screened": true,
+      "signal": "Mixed",
+      "signal_reason": "Composite score of 60.1 from fundamentals+technicals."
     }
   ],
   "concentration_warnings": []

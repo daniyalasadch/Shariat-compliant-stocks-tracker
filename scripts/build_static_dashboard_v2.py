@@ -64,6 +64,12 @@ TEMPLATE = """<!doctype html>
   .filter-bar button {{ background: var(--panel); border: 1px solid var(--border); border-radius: 6px; color: var(--fg); padding: 7px 12px; font-size: 13px; cursor: pointer; }}
   .filter-bar button:hover {{ border-color: var(--fg-muted); }}
   .filter-count {{ font-size: 12.5px; color: var(--fg-muted); }}
+  .signal-badge {{ display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 10px; border: 1px solid; cursor: default; }}
+  .signal-favorable {{ color: #4ade80; border-color: #4ade8055; background: #4ade8014; }}
+  .signal-mixed {{ color: #facc15; border-color: #facc1555; background: #facc1514; }}
+  .signal-unfavorable {{ color: #f87171; border-color: #f8717155; background: #f8717114; }}
+  .signal-pending {{ color: var(--fg-muted); border-color: var(--border); background: var(--panel); }}
+  .signal-line {{ margin: 8px 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }}
   .context-tag {{ font-size: 11px; font-weight: 400; color: var(--fg-muted); background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 2px 9px; margin-left: 8px; vertical-align: middle; }}
   .macro-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }}
   .macro-card {{ background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }}
@@ -203,7 +209,7 @@ TEMPLATE = """<!doctype html>
 
   <section>
     <h2>All {candidate_count} Stage-1 candidates, ranked</h2>
-    <p class="notes">Price, volume and P/B added, plus filters by style, valuation and P/E &mdash; see the <a href="faq.html#price-volume-pb">FAQ</a>.</p>
+    <p class="notes">Price, volume, P/B and a Signal added, plus filters by style, valuation, P/E and signal &mdash; see the <a href="faq.html#price-volume-pb">FAQ</a> and <a href="faq.html#signal">what Signal means</a>.</p>
     <div class="filter-bar">
       <label>Style
         <select id="filter-style">
@@ -223,6 +229,15 @@ TEMPLATE = """<!doctype html>
           <option value="expensive">Expensive</option>
         </select>
       </label>
+      <label>Signal
+        <select id="filter-signal">
+          <option value="">All</option>
+          <option value="Favorable">Favorable</option>
+          <option value="Mixed">Mixed</option>
+          <option value="Unfavorable">Unfavorable</option>
+          <option value="Pending">Pending</option>
+        </select>
+      </label>
       <label>P/E min
         <input type="number" id="filter-pe-min" step="0.1" placeholder="any">
       </label>
@@ -235,7 +250,7 @@ TEMPLATE = """<!doctype html>
     <div class="table-wrap scroll420">
       <table>
         <thead>
-          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th>Style</th><th class="num">Price</th><th class="num">Volume</th><th class="num">P/E</th><th class="num">P/B</th><th>vs. peers</th><th class="num">Composite</th><th>Deep-screened?</th></tr>
+          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th>Style</th><th class="num">Price</th><th class="num">Volume</th><th class="num">P/E</th><th class="num">P/B</th><th>vs. peers</th><th title="This tool's own research synthesis -- not financial advice or an instruction to buy/sell. See FAQ.">Signal&nbsp;&#9432;</th><th class="num">Composite</th><th>Deep-screened?</th></tr>
         </thead>
         <tbody id="ranking-rows"></tbody>
       </table>
@@ -318,9 +333,15 @@ const rankBody = document.getElementById('ranking-rows');
 const filterCount = document.getElementById('filter-count');
 const styleSel = document.getElementById('filter-style');
 const valSel = document.getElementById('filter-valuation');
+const signalSel = document.getElementById('filter-signal');
 const peMinInput = document.getElementById('filter-pe-min');
 const peMaxInput = document.getElementById('filter-pe-max');
 const filterResetBtn = document.getElementById('filter-reset');
+
+function signalHtml(d) {{
+  if (!d.signal) return '—';
+  return '<span class="signal-badge signal-' + d.signal.toLowerCase() + '" title="' + (d.signal_reason || '').replace(/"/g, '&quot;') + '">' + d.signal + '</span>';
+}}
 
 function renderRankingRows(rows) {{
   rankBody.innerHTML = '';
@@ -336,6 +357,7 @@ function renderRankingRows(rows) {{
       '<td class="num">' + (d.pe_ratio ? fmtNum(d.pe_ratio, 1) : '—') + '</td>' +
       '<td class="num">' + (d.price_to_book ? fmtNum(d.price_to_book, 2) : '—') + '</td>' +
       '<td>' + valuationHtml(d) + '</td>' +
+      '<td>' + signalHtml(d) + '</td>' +
       '<td class="num">' + fmtNum(d.composite_score, 1) + '</td>' +
       '<td>' + (d.screened ? 'Yes' : 'Pending') + '</td>';
     rankBody.appendChild(tr);
@@ -350,9 +372,11 @@ function applyFilters() {{
   const valuation = valSel.value;
   const peMin = peMinInput.value === '' ? null : Number(peMinInput.value);
   const peMax = peMaxInput.value === '' ? null : Number(peMaxInput.value);
+  const signal = signalSel.value;
   const filtered = FULL_RANKING.filter(d => {{
     if (style && !(d.style_tags || []).includes(style)) return false;
     if (valuation && d.valuation_read !== valuation) return false;
+    if (signal && d.signal !== signal) return false;
     if (peMin !== null && (d.pe_ratio === null || d.pe_ratio === undefined || d.pe_ratio < peMin)) return false;
     if (peMax !== null && (d.pe_ratio === null || d.pe_ratio === undefined || d.pe_ratio > peMax)) return false;
     return true;
@@ -360,10 +384,11 @@ function applyFilters() {{
   renderRankingRows(filtered);
 }}
 
-[styleSel, valSel, peMinInput, peMaxInput].forEach(el => el.addEventListener('input', applyFilters));
+[styleSel, valSel, signalSel, peMinInput, peMaxInput].forEach(el => el.addEventListener('input', applyFilters));
 filterResetBtn.addEventListener('click', () => {{
   styleSel.value = '';
   valSel.value = '';
+  signalSel.value = '';
   peMinInput.value = '';
   peMaxInput.value = '';
   applyFilters();
@@ -391,10 +416,15 @@ for (const d of TOP5) {{
     ? '<div class="group-note">Group: ' + d.groups.map(g => g.group_name).join(', ') + '</div>'
     : '';
   const valHtml = d.valuation_note ? '<div class="notes" style="margin-top:6px;">' + d.valuation_note + '</div>' : '';
+  const signalHtml = d.signal
+    ? '<div class="signal-line"><span class="signal-badge signal-' + d.signal.toLowerCase() + '">' + d.signal + '</span>' +
+      '<span class="notes">' + (d.signal_reason || '') + '</span></div>'
+    : '';
   div.innerHTML =
     '<div class="head"><span class="ticker">' + d.ticker + ' — ' + d.name + ' ' + styleTagsHtml(d.style_tags) + '</span>' +
     '<span class="score">composite ' + fmtNum(d.composite_score, 1) +
     ' (fundamental ' + fmtNum(d.fundamental_score, 1) + ', technical ' + fmtNum(d.technical_score, 1) + ')</span></div>' +
+    signalHtml +
     groupHtml +
     entryHtml +
     valHtml +

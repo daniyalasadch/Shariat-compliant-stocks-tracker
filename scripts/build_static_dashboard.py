@@ -52,6 +52,12 @@ TEMPLATE = """<!doctype html>
   .rationale-item .notes-heading {{ font-size: 12px; color: var(--fg); font-weight: 600; margin-top: 10px; }}
   .rationale-item .notes-list {{ margin: 4px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.5; }}
   .rationale-item .notes-list li {{ margin-bottom: 3px; }}
+  .signal-badge {{ display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 10px; border: 1px solid; cursor: default; }}
+  .signal-favorable {{ color: #4ade80; border-color: #4ade8055; background: #4ade8014; }}
+  .signal-mixed {{ color: #facc15; border-color: #facc1555; background: #facc1514; }}
+  .signal-unfavorable {{ color: #f87171; border-color: #f8717155; background: #f8717114; }}
+  .signal-pending {{ color: var(--fg-muted); border-color: var(--border); background: var(--panel); }}
+  .signal-line {{ margin: 8px 0; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }}
   .entry-ref {{ background: #15181c; border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; margin: 10px 0; font-size: 13px; }}
   nav.topnav {{ font-size: 13px; }}
   nav.topnav a {{ margin-right: 14px; }}
@@ -156,7 +162,7 @@ TEMPLATE = """<!doctype html>
     <div class="table-wrap scroll420">
       <table>
         <thead>
-          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th class="num">Composite</th><th>Deep-screened?</th></tr>
+          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th title="This tool's own research synthesis -- not financial advice or an instruction to buy/sell. See FAQ.">Signal&nbsp;&#9432;</th><th class="num">Composite</th><th>Deep-screened?</th></tr>
         </thead>
         <tbody id="ranking-rows"></tbody>
       </table>
@@ -206,6 +212,11 @@ for (const d of TOP5) {{
   top5Body.appendChild(tr);
 }}
 
+function signalHtml(d) {{
+  if (!d.signal) return '—';
+  return '<span class="signal-badge signal-' + d.signal.toLowerCase() + '" title="' + (d.signal_reason || '').replace(/"/g, '&quot;') + '">' + d.signal + '</span>';
+}}
+
 const rankBody = document.getElementById('ranking-rows');
 for (const d of FULL_RANKING) {{
   const tr = document.createElement('tr');
@@ -213,6 +224,7 @@ for (const d of FULL_RANKING) {{
     '<td>' + d.ticker + '</td>' +
     '<td>' + d.name + '</td>' +
     '<td>' + (d.sector || '—') + '</td>' +
+    '<td>' + signalHtml(d) + '</td>' +
     '<td class="num">' + fmtNum(d.composite_score, 1) + '</td>' +
     '<td>' + (d.screened ? 'Yes' : 'Pending') + '</td>';
   rankBody.appendChild(tr);
@@ -234,10 +246,15 @@ for (const d of TOP5) {{
       ' &nbsp;|&nbsp; resistance ~PKR ' + fmtNum(entry.near_term_resistance, 2) +
       '<div class="notes" style="margin-top:4px;">' + entry.note + '</div></div>'
     : '';
+  const signalLineHtml = d.signal
+    ? '<div class="signal-line"><span class="signal-badge signal-' + d.signal.toLowerCase() + '">' + d.signal + '</span>' +
+      '<span class="notes">' + (d.signal_reason || '') + '</span></div>'
+    : '';
   div.innerHTML =
     '<div class="head"><span class="ticker">' + d.ticker + ' — ' + d.name + '</span>' +
     '<span class="score">composite ' + fmtNum(d.composite_score, 1) +
     ' (fundamental ' + fmtNum(d.fundamental_score, 1) + ', technical ' + fmtNum(d.technical_score, 1) + ')</span></div>' +
+    signalLineHtml +
     entryHtml +
     '<div class="notes-heading">Fundamentals</div>' + bulletList(d.fundamental_notes) +
     '<div class="notes-heading">Technicals</div>' + bulletList(d.technical_notes);

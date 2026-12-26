@@ -265,6 +265,73 @@ def style_tags(fundamental_score, technical_score, dividend_yield, valuation_rea
     return tags
 
 
+POLICY_DIRECTION_BUCKET = {
+    "positive": "positive", "positive_if_implemented": "positive",
+    "negative": "negative", "negative_pressure_pending": "negative",
+    "mixed": "mixed", "mixed_improving": "mixed",
+}
+
+
+def load_sector_policy_notes():
+    path = DATA / "sector_policy_notes.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text())
+    ticker_to_policy = {}
+    for key, entry in data.get("sectors", {}).items():
+        for ticker in entry.get("tickers", []):
+            ticker_to_policy[ticker] = {"key": key, "direction": entry.get("direction"), "note": entry.get("note")}
+    return ticker_to_policy
+
+
+def signal_for_candidate(ticker, composite_score, screened, valuation_read, ticker_to_policy):
+    """A plain-English Favorable/Mixed/Unfavorable/Pending synthesis -- NOT
+    financial advice or an instruction to buy/sell, just this tool's own
+    research (deep-screen score + sector policy direction + valuation vs.
+    peers) condensed into one line. A candidate not yet fundamentally
+    deep-screened gets "Pending", never a fabricated call from a placeholder
+    score. Per-company news sentiment isn't folded in -- that's only fetched
+    for the current top 5 (see data/daily/), not all 150 candidates; macro
+    context is market-wide, not stock-specific, so it's shown separately
+    rather than swinging an individual call."""
+    if not screened:
+        return "Pending", "Not yet fundamentally deep-screened -- no signal until 12 quarters of fundamentals and technicals are fetched."
+
+    if composite_score >= 65:
+        call = "Favorable"
+    elif composite_score >= 45:
+        call = "Mixed"
+    else:
+        call = "Unfavorable"
+
+    reasons = [f"composite score of {composite_score:.1f} from fundamentals+technicals"]
+
+    policy = ticker_to_policy.get(ticker)
+    if policy:
+        bucket = POLICY_DIRECTION_BUCKET.get(policy["direction"])
+        if bucket == "negative":
+            reasons.append("sector facing negative policy/regulatory pressure")
+            if call == "Favorable":
+                call = "Mixed"
+            elif call == "Mixed":
+                call = "Unfavorable"
+        elif bucket == "positive":
+            reasons.append("sector has a pending policy tailwind")
+            if call == "Unfavorable":
+                call = "Mixed"
+            elif call == "Mixed":
+                call = "Favorable"
+        elif bucket == "mixed":
+            reasons.append("sector policy backdrop is mixed")
+
+    if valuation_read == "expensive":
+        reasons.append("trading expensive vs. sector peers")
+    elif valuation_read == "cheap":
+        reasons.append("trading cheap vs. sector peers")
+
+    return call, "; ".join(reasons).capitalize() + "."
+
+
 def load_group_affiliations():
     path = DATA / "group_affiliations.json"
     if not path.exists():
@@ -279,12 +346,13 @@ def load_group_affiliations():
     return ticker_to_group
 
 
-def score_all_candidates(candidates, market_by_ticker, ticker_to_groups):
+def score_all_candidates(candidates, market_by_ticker, ticker_to_groups, ticker_to_policy=None):
     """Score every Stage 1 candidate (not just the top 5). Returns a list
     sorted by composite_score desc, each entry carrying `screened` (True if
     fundamentals were available) so a caller can tell a real score from the
     neutral placeholder used for a candidate still in Phase A (price/chart
     only, fundamentals not fetched yet)."""
+    ticker_to_policy = ticker_to_policy or {}
     # Pass 1: fundamentals/technicals/sector per candidate (needed before we
     # can compute sector P/E medians across the whole candidate set).
     prepared = []
@@ -332,6 +400,9 @@ def score_all_candidates(candidates, market_by_ticker, ticker_to_groups):
         if last_volume is None:
             last_volume = cand.get("volume")  # 52-week average, best we have
 
+        signal_call, signal_reason = signal_for_candidate(
+            ticker, composite, fundamentals is not None, val_read, ticker_to_policy)
+
         scored.append({
             **cand,
             "sector": sector,
@@ -354,6 +425,8 @@ def score_all_candidates(candidates, market_by_ticker, ticker_to_groups):
             "has_fundamentals": fundamentals is not None,
             "has_technicals": technicals is not None and not technicals.get("error"),
             "screened": fundamentals is not None,
+            "signal": signal_call,
+            "signal_reason": signal_reason,
         })
 
     scored.sort(key=lambda s: s["composite_score"], reverse=True)
@@ -369,8 +442,9 @@ def main():
     market_snapshot = load_json(DATA / "market_snapshot.json") or {"rows": []}
     market_by_ticker = {r["ticker"]: r for r in market_snapshot["rows"]}
     ticker_to_groups = load_group_affiliations()
+    ticker_to_policy = load_sector_policy_notes()
 
-    scored = score_all_candidates(candidates, market_by_ticker, ticker_to_groups)
+    scored = score_all_candidates(candidates, market_by_ticker, ticker_to_groups, ticker_to_policy)
 
     picked, sector_counts = [], {}
     for s in scored:

@@ -53,6 +53,8 @@
       <li><a href="#volume">What does the volume subplot show?</a> <span class="new-tag">new</span></li>
       <li><a href="#style-tags">What do Growth / Value / Dividend / Momentum mean?</a> <span class="new-tag">new</span></li>
       <li><a href="#valuation">What does "cheap" / "expensive vs. peers" mean?</a> <span class="new-tag">new</span></li>
+      <li><a href="#price-volume-pb">What are the Price, Volume, and P/B columns, and the filters?</a> <span class="new-tag">new</span></li>
+      <li><a href="#signal">What's the "Signal" column?</a> <span class="new-tag">new</span></li>
       <li><a href="#groups">What's a "group" tag, and the concentration warning?</a> <span class="new-tag">new</span></li>
       <li><a href="#policy">What are the sector policy notes?</a> <span class="new-tag">new</span></li>
       <li><a href="#macro">What's in the macro snapshot?</a> <span class="new-tag">new</span></li>
@@ -129,7 +131,13 @@
   <section class="card" id="price-volume-pb">
     <h2>What are the Price, Volume, and P/B columns, and the filters? <span class="new-tag">new in v2</span></h2>
     <p><strong>Price</strong> is the latest close. <strong>Volume</strong> is that same latest trading day's shares traded for a company that's been deep-screened (its chart data has daily history); for a "Pending" company that hasn't been deep-screened yet, it's a 52-week average instead, marked <code>(avg)</code> so it's never confused with a real daily figure. <strong>P/B</strong> is price-to-book (share price &divide; book value per share) — a lower number means you're paying less relative to the company's accounting net worth, similar in spirit to P/E but against assets rather than earnings.</p>
-    <p>The filter bar above the full ranking table narrows it by Style, by cheap/in-line/expensive vs. peers, or by a P/E range — all client-side, instant, no new data fetched.</p>
+    <p>The filter bar above the full ranking table narrows it by Style, by cheap/in-line/expensive vs. peers, by Signal, or by a P/E range — all client-side, instant, no new data fetched.</p>
+  </section>
+
+  <section class="card" id="signal">
+    <h2>What's the "Signal" column? <span class="new-tag">new in v2</span></h2>
+    <p><strong>Favorable / Mixed / Unfavorable</strong> is a one-line synthesis of this tool's own research for a single company: its composite score (fundamentals + technicals), whether its sector is currently facing a policy/regulatory headwind or tailwind (see the sector policy notes below), and whether it's trading cheap or expensive vs. its sector peers. A company not yet fundamentally deep-screened shows <strong>Pending</strong> — it's never given a real signal based on a placeholder score. Filter the full ranking table by Signal using the filter bar above it.</p>
+    <p><strong>This is still not financial advice.</strong> It's a condensed label for research that's already on the page, not a personalized recommendation, doesn't account for your own risk tolerance or portfolio, and isn't based on real-time news sentiment (that's only gathered for the current top 5 via same-day news search, not all 150 candidates). The macro snapshot is shown separately above, as context, since it doesn't differ by company and so doesn't swing an individual Signal. Treat it the same way as everything else here: one input among many, not an instruction.</p>
   </section>
 
   <section class="card" id="groups">

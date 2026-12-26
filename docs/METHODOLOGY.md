@@ -121,6 +121,19 @@ changing the composite score formula itself:
   sector, and a periodic SBP-rate/inflation/PKR-USD/IMF-program snapshot. Both are
   context, not scored inputs, and both are explicitly not legal/tax/investment
   advice.
+- **Price/Volume/P-B + filters**: the full ranking table shows current price, the
+  actual latest trading day's volume for a deep-screened candidate (a 52-week
+  average, marked `(avg)`, for one still pending), and price-to-book, plus
+  client-side filters by style, valuation-vs-peers, signal, and a P/E range.
+- **Signal** (`scripts/score.py::signal_for_candidate`): Favorable / Mixed /
+  Unfavorable / Pending, a condensed synthesis of the composite score, the
+  candidate's sector policy direction (if tracked), and its valuation vs. peers.
+  Deliberately not "Buy: Yes/No" wording -- same hard rule as everywhere else in
+  this project, just a label for research already shown on the page, not an
+  instruction. A candidate without fundamentals yet is always "Pending," never a
+  signal derived from the neutral placeholder score. Per-company news sentiment
+  is not folded in (only fetched for the current top 5); macro context is shown
+  separately since it doesn't differ by company.
 - **Backtest log** (`data/backtest_log/<date>.json`, written by
   `scripts/log_backtest.py`): every week's top-5 picks and price-at-pick, starting
   2026-12-26. No realized-return reporting yet — there isn't enough history. This

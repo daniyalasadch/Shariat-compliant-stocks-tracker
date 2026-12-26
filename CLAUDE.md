@@ -7,7 +7,11 @@ read that first if anything below is ambiguous.
 **Hard rule: never place trades, never connect to a brokerage, never give this as
 financial advice framed as an instruction to buy/sell. This is research and ranking
 only.** Universe is restricted to PSX's KMI All Shares "Compliant" list — never
-recommend a name that isn't on it.
+recommend a name that isn't on it. The per-candidate **Signal** (Favorable/Mixed/
+Unfavorable/Pending, `scripts/score.py`'s `signal_for_candidate()`) is a condensed
+label for research already on the page -- composite score + sector policy direction
++ valuation vs. peers -- never reframe it or its wording as literal buy/sell advice;
+every surface showing it also carries a "not financial advice" disclaimer.
 
 **Two live dashboards, both built from the same `data/` files, both static (no live
 queries, no API keys — everything is baked in at build time):**
@@ -16,10 +20,11 @@ queries, no API keys — everything is baked in at build time):**
 - **v2**: https://daniyalasadch.github.io/Shariat-compliant-stocks-tracker/v2/ — built
   by `scripts/build_static_dashboard_v2.py` → `docs/v2/index.html`. Adds volume on the
   candlestick chart, style tags, P/E-vs-sector-peers, group/concentration warnings,
-  weekly sector policy notes, a macro snapshot, the backtest log, and (full ranking
-  table) Price/Volume/P-B columns plus client-side filters by style, valuation and
-  P/E. **Rebuild both every run** — they share the same underlying data, just render
-  differently.
+  weekly sector policy notes, a macro snapshot, the backtest log, (full ranking
+  table) Price/Volume/P-B columns plus client-side filters by style, valuation, signal
+  and P/E, and the Signal line on each top-5 rationale card. v1 also shows Signal (top
+  5 rationale + full ranking column) but has no filter bar. **Rebuild both every
+  run** — they share the same underlying data, just render differently.
 
 (There is also an older Claude Artifact "Data"-type dashboard from the very first run,
 slug/URL in `data/dashboard_artifact.json`. It's no longer the priority — the user
