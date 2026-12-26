@@ -1,0 +1,1814 @@
+{
+  "fetched_at": "2026-11-30",
+  "source": "PSX KMI All Share Islamic Index recomposition notice",
+  "total_rows_seen": 463,
+  "compliant_count": 301,
+  "companies": [
+    {
+      "ticker": "AABS",
+      "name": "Al-Abbas Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ABOT",
+      "name": "Abbott Lab (Pakistan) Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ACPL",
+      "name": "Attock Cement Pakistan Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ADAMS",
+      "name": "Adam Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "AGIL",
+      "name": "Agriauto Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "AGP",
+      "name": "AGP Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "AGTL",
+      "name": "Al-Ghazi Tractors Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "AHTM",
+      "name": "Ahmed Hassan Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ALNRS",
+      "name": "Al-Noor Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ANL",
+      "name": "Azgard Nine Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ANTM",
+      "name": "AN Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "APL",
+      "name": "Attock Petroleum Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ARCTM",
+      "name": "Arctic Textile Mills Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ARPL",
+      "name": "Archroma Pakistan Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ASC",
+      "name": "Al Shaheer Corporation Ltd ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ASHT",
+      "name": "Ashfaq Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ASL",
+      "name": "Aisha Steel Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ASTM",
+      "name": "Asim Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ATBA",
+      "name": "Atlas Battery Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ATRL",
+      "name": "Attock Refinery Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "AVN",
+      "name": "Avanceon Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "AWTX",
+      "name": "Allawasaya Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BAFS",
+      "name": "Baba Farid Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BBFL",
+      "name": "Big Bird Foods Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BCL",
+      "name": "Bolan Castings Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BECO",
+      "name": "Beco Steel Limited (Ravi Textile)",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BERG",
+      "name": "Berger Paints Pakistan Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BFAGRO",
+      "name": "Barkat Frisian Agro Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BFBIO",
+      "name": "BF Biosciences Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BFMOD",
+      "name": "B.F. Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BHAT",
+      "name": "Bhanero Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BIFO",
+      "name": "Biafo Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BIPL",
+      "name": "BankIslami Pakistan Ltd **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BLUEX",
+      "name": "Blue-Ex Limited ##",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BNL",
+      "name": "Bunnys Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BNWM",
+      "name": "Bannu Woollen Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BPL",
+      "name": "Burshane LPG (Pakistan) Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BTL",
+      "name": "Blessed Textiles Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BUXL",
+      "name": "Buxly Paints Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "BWHL",
+      "name": "Baluchistan Wheels Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CCM",
+      "name": "Crescent Cotton Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CEPB",
+      "name": "Century Paper &amp; Board Mills",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CFL",
+      "name": "Crescent Fibres Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CHCC",
+      "name": "Cherat Cement Co. Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CLOV",
+      "name": "Clover Pakistan Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CNERGY",
+      "name": "Cnergyico PK Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "COLG",
+      "name": "Colgate Palmolive (Pakistan)",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CPHL",
+      "name": "Citi Pharma Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CPPL",
+      "name": "Cherat Packaging Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CRTM",
+      "name": "Crescent Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CSAP",
+      "name": "Crescent Steel &amp; Allied Products",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "CWHC",
+      "name": "Crestwell Healthcare Services Ltd (Formerly, SG Power Ltd)",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DAAG",
+      "name": "Data Agro Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DADX",
+      "name": "Dadex Eternit Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DBSL",
+      "name": "Dadabhoy Sack Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DCL",
+      "name": "Dewan Cement Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DCR",
+      "name": "Dolmen City REIT",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DFSM",
+      "name": "Dewan Farooque Spinning Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DGKC",
+      "name": "D.G. Khan Cement Co. Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DINT",
+      "name": "Din Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DMC",
+      "name": "D.M. Corporation Ltd (Formerly D.M. Textile Mills Ltd )",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DOL",
+      "name": "Descon Oxychem Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "DYNO",
+      "name": "Dynea Pakistan Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ECOP",
+      "name": "EcoPack Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "EEFT",
+      "name": "Expo Textile Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "EFERT",
+      "name": "Engro Fertilizers Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ELCM",
+      "name": "Elahi Cotton Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "EMCO",
+      "name": "EMCO Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ENGROH",
+      "name": "Engro Holdings Limited (Dawood Hercules Corporation) *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "EPCL",
+      "name": "Engro Polymer &amp; Chemicals *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "EPQL",
+      "name": "Engro Powergen Qadirpur Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "EXIDE",
+      "name": "Exide Pakistan Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FABL",
+      "name": "Faysal Bank Ltd **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FANM",
+      "name": "First Al Noor Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FATIMA",
+      "name": "Fatima Fertilizer Co. Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FCCL",
+      "name": "Fauji Cement Co. Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FCEPL",
+      "name": "Frieslandcampina Engro Pakistan Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FCL",
+      "name": "Fast Cables Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FCONM",
+      "name": "First Constellation Modaraba",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FECM",
+      "name": "First Elite Capital Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FECTC",
+      "name": "Fecto Cement Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FEM",
+      "name": "First Equity Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FEROZ",
+      "name": "Ferozons Laboratories Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FFC",
+      "name": "Fauji Fertilizer Company Ltd * **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FFL",
+      "name": "Fauji Foods Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FFLM",
+      "name": "First Fidelity Leasing Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FHAM",
+      "name": "First Habib Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FIBLM",
+      "name": "First IBL Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FIL",
+      "name": "Fateh Industries Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FIM",
+      "name": "First Investec Modaraba",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FIMM",
+      "name": "First Imrooz Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FLYNG",
+      "name": "Flying Cement Co. Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FML",
+      "name": "Feroze1888 Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FNBM",
+      "name": "First National Bank Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FPJM",
+      "name": "First Punjab Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FPRM",
+      "name": "First Paramount Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FRCL",
+      "name": "Frontier Ceramics Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FRSM",
+      "name": "Faran Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FTMM",
+      "name": "First Treet Manufacturing Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FTSM",
+      "name": "First Tri-Star Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "FZCM",
+      "name": "Fazal Cloth Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GADT",
+      "name": "Gadoon Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GAL",
+      "name": "Ghandhara Automobiles Ltd (Ghandhara Nissan Ltd)",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GAMON",
+      "name": "Gammon Pakistan Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GATI",
+      "name": "Gatron (Industries) Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GATM",
+      "name": "Gul Ahmed Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GCIL",
+      "name": "Ghani Chemical Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GCWL",
+      "name": "Ghani Chemworld Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GDL",
+      "name": "Ghani Dairies Limited ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GEMBCEM",
+      "name": "Burj Clean Energy Modaraba(GEM) **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GEMMEL",
+      "name": "Mughal Energy Limited (GEM)",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GEMPACRA",
+      "name": "The Pakistan Credit Rating Agency Ltd ##",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GEMPAPL",
+      "name": "Pak Agro Packaging Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GFCL",
+      "name": "Ghatirahal International Ltd ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GFIL",
+      "name": "Ghazi Fabrics International Ltd ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GGGL",
+      "name": "Ghani Global Glass Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GGL",
+      "name": "Ghani Global Holdings Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GHGL",
+      "name": "Ghani Glass Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GHNI",
+      "name": "Ghandhara Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GIL",
+      "name": "Goodluck Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GLAXO",
+      "name": "GlaxoSmithKline Pakistan *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GOC",
+      "name": "GOC (Pakistan) Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GTYR",
+      "name": "Ghandhara Tyre &amp; Rubber Co.",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GVGL",
+      "name": "Ghani Value Glass Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "GWLC",
+      "name": "Gharibwal Cement Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HAEL",
+      "name": "Hala Enterprises Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HALEON",
+      "name": "Haleon Pakistan Ltd (Glaxo SmithKline Consumer Healthcare) *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HATM",
+      "name": "Hamid Textile Mills Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HCAR",
+      "name": "Honda Atlas Cars (Pakistan) Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HINO",
+      "name": "Hinopak Motors Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HINOON",
+      "name": "Highnoon Laboratories Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HPL",
+      "name": "Hoechst Pakistan Limited (Sanofi Aventis) *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HRPL",
+      "name": "Habib Rice Products Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HTL",
+      "name": "Hi-Tech Lubricants Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "HUBC",
+      "name": "Hub Power Company Ltd #",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "IBFL",
+      "name": "Ibrahim Fibres Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "IBLHL",
+      "name": "IBL HealthCare Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ICCI",
+      "name": "ICC Industries Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ICL",
+      "name": "Ittehad Chemicals Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "IDEAL",
+      "name": "Ideal Spinning Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "IDRT",
+      "name": "Idrees Textile Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ILP",
+      "name": "Interloop Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "IMAGE",
+      "name": "Image Pakistan Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "INIL",
+      "name": "International Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "IPAK",
+      "name": "International Packaging Films Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "IREIT",
+      "name": "Image Reit",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ISIL",
+      "name": "Ismail Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ISL",
+      "name": "International Steels Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ITANZ",
+      "name": "Itanz Technologies Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ITTEFAQ",
+      "name": "Ittefaq Iron Industries",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "JATM",
+      "name": "J. A. Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "JDMT",
+      "name": "Janana De Malucho Textile",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "JSML",
+      "name": "Jauharabad Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "JUBS",
+      "name": "Jubilee Spinning &amp; Weaving Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "JVDC",
+      "name": "Javedan Corporation Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KCL",
+      "name": "Karam Ceramics Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KHYT",
+      "name": "Khyber Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KOHE",
+      "name": "Kohinoor Energy Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KOHTM",
+      "name": "Kohat Textile Mills Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KPUS",
+      "name": "Khairpur Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KSBP",
+      "name": "K.S.B. Pumps Company Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KSTM",
+      "name": "Khalid Siraj Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "KTML",
+      "name": "Kohinoor Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "LCI",
+      "name": "Lucky Core Industries Limited (ICI Pakistan)",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "LEUL",
+      "name": "Leather-Up Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "LIVEN",
+      "name": "Liven Pharma Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "LOADS",
+      "name": "Loads Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "LOTCHEM",
+      "name": "Lotte Chemical Pakistan Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "LPGL",
+      "name": "Leiner Pak Gelatine Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "LUCK",
+      "name": "Lucky Cement Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MACFL",
+      "name": "MACPAC Films Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MARI",
+      "name": "Mari Energies Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MASTER",
+      "name": "Master International Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MEBL",
+      "name": "Meezan Bank Ltd **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MERIT",
+      "name": "Merit Packaging Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MFFL",
+      "name": "Mitchell's Fruit Farms Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MIRKS",
+      "name": "Mirpurkhas Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MLCF",
+      "name": "Maple Leaf Cement Factory",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MRNS",
+      "name": "Mehran Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MSCL",
+      "name": "Metropolitan Steel Corporation",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MSOT",
+      "name": "Masood Textile Mills",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MTL",
+      "name": "Millat Tractors Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MUBT",
+      "name": "Mubarak Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MUGHAL",
+      "name": "Mughal Iron &amp; Steel Industries",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "MWMP",
+      "name": "Mandwiwala Mauser Plastic Industries",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NCML",
+      "name": "Nazir Cotton Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NCPL",
+      "name": "Nishat Chunian Power Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NESTLE",
+      "name": "Nestle Pakistan Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NETSOL",
+      "name": "Netsol Technologies Ltd ##",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NML",
+      "name": "Nishat Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NNAR",
+      "name": "Naya Nazimabad Apartment REIT",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NRL",
+      "name": "National Refinery Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NRSL",
+      "name": "Nimir Resins Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "NSRM",
+      "name": "The National Silk &amp; Rayon Mills",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "OCTOPUS",
+      "name": "Octopus Digital Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "OGDC",
+      "name": "Oil &amp; Gas Development Co. Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "OLPM",
+      "name": "OLP Modaraba (Orix Modaraba) **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "OML",
+      "name": "Olympia Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ORM",
+      "name": "Orient Rental Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "OTSU",
+      "name": "Otsuka Pakistan Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PAEL",
+      "name": "Pak Elektron Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PAKD",
+      "name": "Pak DataCom Ltd \\#\\#",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PAKOXY",
+      "name": "Pakistan Oxygen Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PAKQATAR",
+      "name": "Pak Qatar Family Takaful Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PASL",
+      "name": "Pervez Ahmed Consultancy Services Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PECO",
+      "name": "Pakistan Engineering Co. Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PIBTL",
+      "name": "Pakistan International Bulk Terminal Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PICT",
+      "name": "Pakistan International Container Terminal *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PIM",
+      "name": "Popular Islamic Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PIOC",
+      "name": "Pioneer Cement Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PKGS",
+      "name": "Packages Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "POML",
+      "name": "Punjab Oil Mills Ltd ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "POWER",
+      "name": "Power Cement Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PPL",
+      "name": "Pakistan Petroleum Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PPP",
+      "name": "Pakistan paper products Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PQGTL",
+      "name": "Pak Qatar General Takaful Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PREMA",
+      "name": "At-Tahur Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PRL",
+      "name": "Pakistan Refinery Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PSO",
+      "name": "Pakistan State Oil Co. Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PSYL",
+      "name": "Pakistan Synthetics Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "PTL",
+      "name": "Panthar Tyres Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "QTECH",
+      "name": "Quantum Data Technologies Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "QUET",
+      "name": "Quetta Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "QUICE",
+      "name": "Quice Food Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "REDCO",
+      "name": "Redco Textiles Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "REWM",
+      "name": "Reliance Weaving Mills",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "RMPL",
+      "name": "Rafhan Maize Products Company Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "RPL",
+      "name": "Roshan Packages Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "RUBY",
+      "name": "Ruby Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "RUPL",
+      "name": "Rupali Polyester Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SANSM",
+      "name": "Sanghar Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SAPT",
+      "name": "Sapphire Textile Mills",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SARC",
+      "name": "Sardar Chemical Industries",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SASML",
+      "name": "Sindh Abadgar's Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SAZEW",
+      "name": "Sazgar Engineering Works",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SEARL",
+      "name": "Searle Company Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SEL",
+      "name": "Sitara Energy Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SERT",
+      "name": "Service Industries Textiles Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SGABL",
+      "name": "SG.Allied Businesses Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SGF",
+      "name": "Service Global Footwear Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SHCM",
+      "name": "Shadman Cotton Mills",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SHDT",
+      "name": "Shadab Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SHEZ",
+      "name": "Shezan International Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SHFA",
+      "name": "Shifa International Hospitals",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SHSML",
+      "name": "Shahmurad Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SIEM",
+      "name": "Siemens (Pakistan) Engineering ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SINDM",
+      "name": "Sindh Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SITC",
+      "name": "Sitara Chemical Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SKRS",
+      "name": "Sakrand Sugar Mills Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SLGL",
+      "name": "Secure Logistics Group Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SLM",
+      "name": "Service Long March Tyres Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SMCPL",
+      "name": "Safe Mix Concrete Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SML",
+      "name": "Shakarganj Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SNAI",
+      "name": "Sana Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SNGP",
+      "name": "Sui Northern Gas Pipelines Ltd ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SOYASUP",
+      "name": "Agro Processors &amp; Atmospheric Gases Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SPEL",
+      "name": "SPEL Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SPL",
+      "name": "Sitara Peroxide Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SPSL",
+      "name": "Sitara Petroleum Service Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SRR",
+      "name": "Signature Residency Reit",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SRVI",
+      "name": "Service Industries Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SSGC",
+      "name": "Sui Southern Gas Co. Ltd ^",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SSML",
+      "name": "Saritow Spinning Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SSOM",
+      "name": "S.S. Oil Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "STCL",
+      "name": "Shabbir Tiles &amp; Ceramics Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "STJT",
+      "name": "Shahtaj Textile Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "STL",
+      "name": "Supernet Technologies Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "STYLERS",
+      "name": "Stylers International Limited (AEL Textile Limited)",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SUHJ",
+      "name": "Suhail Jute Mills Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SURC",
+      "name": "Suraj Cotton Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SWL",
+      "name": "Standard Worldwide Ltd (Formerly, Standard Insurance Company Ltd) *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SYM",
+      "name": "Symmetry Group Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SYS",
+      "name": "Systems Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "SZTM",
+      "name": "Shahzad textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TATM",
+      "name": "TATA Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TCORP",
+      "name": "Tariq Corporation Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TELE",
+      "name": "Telecard Limited \\#",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TGL",
+      "name": "Tariq Glass Industries Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "THCCL",
+      "name": "Thatta Cement Company",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TICL",
+      "name": "Thal Industries Corp *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TISL",
+      "name": "Tasdeeq Information Services Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TOMCL",
+      "name": "The Organic Meat Company",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TOWL",
+      "name": "Towellers Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TPLRF1",
+      "name": "TPL REIT Fund 1 *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TREET",
+      "name": "Treet Corporation Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "TRSM",
+      "name": "Trust Modaraba **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "UBDL",
+      "name": "United Brands Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "UCAPM",
+      "name": "Unicap Modaraba",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "UDLI",
+      "name": "UDL International Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "UDPL",
+      "name": "United Distributors (Pakistan) Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "UPFL",
+      "name": "Unilever Pakistan Foods Ltd *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "WAFI",
+      "name": "Wafi Energy Pakistan Limited (Shell Pakistan Ltd) *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "WAHDAT",
+      "name": "Wahdat Poultry Farm Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "WAHN",
+      "name": "Wah-Noble Chemicals Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "WASL",
+      "name": "Wast Mobility Modaraba (First Prudential Modaraba) **",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "WAVES",
+      "name": "Waves Corporation Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "WAVESAPP",
+      "name": "Waves Home Appliances Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ZAHID",
+      "name": "Zahidjee Textile Mills Ltd",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ZAL",
+      "name": "Zarea Limited",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ZIL",
+      "name": "ZIL Limited *",
+      "sector": null,
+      "status": "Compliant"
+    },
+    {
+      "ticker": "ZTL",
+      "name": "Zephyr Textiles Ltd.",
+      "sector": null,
+      "status": "Compliant"
+    }
+  ]
+}

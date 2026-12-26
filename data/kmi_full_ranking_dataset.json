@@ -1,0 +1,610 @@
+{
+  "rows": [
+    {
+      "ticker": "FCCL",
+      "name": "Fauji Cement Co. Ltd",
+      "sector": "Basic Materials",
+      "price": 57.36,
+      "composite_score": 74.6,
+      "fundamental_score": 82.7,
+      "technical_score": 62.4,
+      "screened": true
+    },
+    {
+      "ticker": "GHNI",
+      "name": "Ghandhara Industries Ltd",
+      "sector": "Consumer Cyclical",
+      "price": 1098.38,
+      "composite_score": 71.7,
+      "fundamental_score": 80.4,
+      "technical_score": 58.7,
+      "screened": true
+    },
+    {
+      "ticker": "DGKC",
+      "name": "D.G. Khan Cement Co. Ltd",
+      "sector": "Basic Materials",
+      "price": 191.02,
+      "composite_score": 66.2,
+      "fundamental_score": 81.6,
+      "technical_score": 43.0,
+      "screened": true
+    },
+    {
+      "ticker": "OGDC",
+      "name": "Oil &amp; Gas Development Co. Ltd",
+      "sector": "Energy",
+      "price": 279.12,
+      "composite_score": 65.6,
+      "fundamental_score": 71.6,
+      "technical_score": 56.6,
+      "screened": true
+    },
+    {
+      "ticker": "PAEL",
+      "name": "Pak Elektron Ltd *",
+      "sector": "Consumer Cyclical",
+      "price": 28.25,
+      "composite_score": 63.8,
+      "fundamental_score": 64.4,
+      "technical_score": 63.0,
+      "screened": true
+    },
+    {
+      "ticker": "PPL",
+      "name": "Pakistan Petroleum Limited",
+      "sector": "Energy",
+      "price": 199.51,
+      "composite_score": 61.9,
+      "fundamental_score": 67.8,
+      "technical_score": 53.0,
+      "screened": true
+    },
+    {
+      "ticker": "PIBTL",
+      "name": "Pakistan International Bulk Terminal Ltd",
+      "sector": "Industrials",
+      "price": 12.15,
+      "composite_score": 61.7,
+      "fundamental_score": 69.8,
+      "technical_score": 49.6,
+      "screened": true
+    },
+    {
+      "ticker": "HUBC",
+      "name": "Hub Power Company Ltd #",
+      "sector": "Utilities",
+      "price": 207.3,
+      "composite_score": 61.0,
+      "fundamental_score": 63.4,
+      "technical_score": 57.4,
+      "screened": true
+    },
+    {
+      "ticker": "ATRL",
+      "name": "Attock Refinery Ltd",
+      "sector": "Energy",
+      "price": 826.0,
+      "composite_score": 60.5,
+      "fundamental_score": 67.7,
+      "technical_score": 49.7,
+      "screened": true
+    },
+    {
+      "ticker": "MEBL",
+      "name": "Meezan Bank Ltd **",
+      "sector": "Financials",
+      "price": 535.67,
+      "composite_score": 60.1,
+      "fundamental_score": 60.5,
+      "technical_score": 59.6,
+      "screened": true
+    },
+    {
+      "ticker": "LUCK",
+      "name": "Lucky Cement Ltd",
+      "sector": "Basic Materials",
+      "price": 402.33,
+      "composite_score": 60.0,
+      "fundamental_score": 67.6,
+      "technical_score": 48.6,
+      "screened": true
+    },
+    {
+      "ticker": "MARI",
+      "name": "Mari Energies Ltd",
+      "sector": "Energy",
+      "price": 672.22,
+      "composite_score": 58.3,
+      "fundamental_score": 60.9,
+      "technical_score": 54.3,
+      "screened": true
+    },
+    {
+      "ticker": "NML",
+      "name": "Nishat Mills Ltd",
+      "sector": "Consumer Cyclical",
+      "price": 120.28,
+      "composite_score": 57.6,
+      "fundamental_score": 59.0,
+      "technical_score": 55.6,
+      "screened": true
+    },
+    {
+      "ticker": "SNGP",
+      "name": "Sui Northern Gas Pipelines Ltd ^",
+      "sector": "Utilities",
+      "price": 79.66,
+      "composite_score": 55.0,
+      "fundamental_score": 60.6,
+      "technical_score": 46.6,
+      "screened": true
+    },
+    {
+      "ticker": "MLCF",
+      "name": "Maple Leaf Cement Factory",
+      "sector": "Basic Materials",
+      "price": 98.24,
+      "composite_score": 54.8,
+      "fundamental_score": 60.0,
+      "technical_score": 46.9,
+      "screened": true
+    },
+    {
+      "ticker": "FATIMA",
+      "name": "Fatima Fertilizer Co. Ltd *",
+      "sector": "Basic Materials",
+      "price": 146.87,
+      "composite_score": 53.3,
+      "fundamental_score": 55.8,
+      "technical_score": 49.5,
+      "screened": true
+    },
+    {
+      "ticker": "FFC",
+      "name": "Fauji Fertilizer Company Ltd * **",
+      "sector": "Basic Materials",
+      "price": 575.4,
+      "composite_score": 52.7,
+      "fundamental_score": 48.5,
+      "technical_score": 58.9,
+      "screened": true
+    },
+    {
+      "ticker": "MUGHAL",
+      "name": "Mughal Iron &amp; Steel Industries",
+      "sector": "Basic Materials",
+      "price": 57.84,
+      "composite_score": 52.6,
+      "fundamental_score": 50.9,
+      "technical_score": 55.2,
+      "screened": true
+    },
+    {
+      "ticker": "SAZEW",
+      "name": "Sazgar Engineering Works",
+      "sector": "Consumer Cyclical",
+      "price": 1260.67,
+      "composite_score": 51.3,
+      "fundamental_score": 40.0,
+      "technical_score": 68.3,
+      "screened": true
+    },
+    {
+      "ticker": "SGF",
+      "name": "Service Global Footwear Limited *",
+      "sector": null,
+      "price": 101.32,
+      "composite_score": 51.0,
+      "fundamental_score": 40.0,
+      "technical_score": 67.6,
+      "screened": true
+    },
+    {
+      "ticker": "SYS",
+      "name": "Systems Limited *",
+      "sector": "Other",
+      "price": 114.04,
+      "composite_score": 50.3,
+      "fundamental_score": 54.8,
+      "technical_score": 43.5,
+      "screened": true
+    },
+    {
+      "ticker": "TOMCL",
+      "name": "The Organic Meat Company",
+      "sector": "Consumer Non-Cyclicals",
+      "price": 27.47,
+      "composite_score": 50.3,
+      "fundamental_score": 40.0,
+      "technical_score": 65.7,
+      "screened": true
+    },
+    {
+      "ticker": "PRL",
+      "name": "Pakistan Refinery Ltd",
+      "sector": "Energy",
+      "price": 72.29,
+      "composite_score": 49.3,
+      "fundamental_score": 40.0,
+      "technical_score": 63.2,
+      "screened": true
+    },
+    {
+      "ticker": "NCPL",
+      "name": "Nishat Chunian Power Ltd",
+      "sector": "Utilities",
+      "price": 40.3,
+      "composite_score": 49.0,
+      "fundamental_score": 47.8,
+      "technical_score": 50.8,
+      "screened": true
+    },
+    {
+      "ticker": "ENGROH",
+      "name": "Engro Holdings Limited (Dawood Hercules Corporation) *",
+      "sector": null,
+      "price": 296.91,
+      "composite_score": 47.0,
+      "fundamental_score": 40.0,
+      "technical_score": 57.4,
+      "screened": true
+    },
+    {
+      "ticker": "ZAL",
+      "name": "Zarea Limited",
+      "sector": null,
+      "price": 27.41,
+      "composite_score": 46.9,
+      "fundamental_score": 40.0,
+      "technical_score": 57.3,
+      "screened": true
+    },
+    {
+      "ticker": "FCL",
+      "name": "Fast Cables Limited",
+      "sector": null,
+      "price": 23.04,
+      "composite_score": 46.6,
+      "fundamental_score": 40.0,
+      "technical_score": 56.5,
+      "screened": true
+    },
+    {
+      "ticker": "THCCL",
+      "name": "Thatta Cement Company",
+      "sector": "Basic Materials",
+      "price": 68.73,
+      "composite_score": 46.4,
+      "fundamental_score": 40.0,
+      "technical_score": 55.9,
+      "screened": true
+    },
+    {
+      "ticker": "CNERGY",
+      "name": "Cnergyico PK Limited",
+      "sector": null,
+      "price": 10.33,
+      "composite_score": 46.1,
+      "fundamental_score": 40.0,
+      "technical_score": 55.2,
+      "screened": true
+    },
+    {
+      "ticker": "QUICE",
+      "name": "Quice Food Industries Ltd",
+      "sector": "Consumer Non-Cyclicals",
+      "price": 25.89,
+      "composite_score": 44.6,
+      "fundamental_score": 40.0,
+      "technical_score": 51.5,
+      "screened": true
+    },
+    {
+      "ticker": "PREMA",
+      "name": "At-Tahur Limited",
+      "sector": "Consumer Non-Cyclicals",
+      "price": 29.5,
+      "composite_score": 44.5,
+      "fundamental_score": 40.0,
+      "technical_score": 51.3,
+      "screened": true
+    },
+    {
+      "ticker": "GAL",
+      "name": "Ghandhara Automobiles Ltd (Ghandhara Nissan Ltd)",
+      "sector": null,
+      "price": 496.06,
+      "composite_score": 44.1,
+      "fundamental_score": 40.0,
+      "technical_score": 50.3,
+      "screened": true
+    },
+    {
+      "ticker": "SEARL",
+      "name": "Searle Company Ltd",
+      "sector": "Healthcare",
+      "price": 73.22,
+      "composite_score": 43.5,
+      "fundamental_score": 35.0,
+      "technical_score": 56.2,
+      "screened": true
+    },
+    {
+      "ticker": "ASL",
+      "name": "Aisha Steel Ltd",
+      "sector": "Basic Materials",
+      "price": 13.84,
+      "composite_score": 42.8,
+      "fundamental_score": 35.0,
+      "technical_score": 54.6,
+      "screened": true
+    },
+    {
+      "ticker": "PSO",
+      "name": "Pakistan State Oil Co. Ltd",
+      "sector": "Energy",
+      "price": 342.24,
+      "composite_score": 42.6,
+      "fundamental_score": 35.0,
+      "technical_score": 54.1,
+      "screened": true
+    },
+    {
+      "ticker": "SSGC",
+      "name": "Sui Southern Gas Co. Ltd ^",
+      "sector": "Utilities",
+      "price": 22.87,
+      "composite_score": 42.6,
+      "fundamental_score": 35.0,
+      "technical_score": 54.1,
+      "screened": true
+    },
+    {
+      "ticker": "NRL",
+      "name": "National Refinery Ltd",
+      "sector": "Energy",
+      "price": 400.8,
+      "composite_score": 42.3,
+      "fundamental_score": 35.0,
+      "technical_score": 53.3,
+      "screened": true
+    },
+    {
+      "ticker": "EPCL",
+      "name": "Engro Polymer &amp; Chemicals *",
+      "sector": "Basic Materials",
+      "price": 33.22,
+      "composite_score": 42.2,
+      "fundamental_score": 35.0,
+      "technical_score": 53.0,
+      "screened": true
+    },
+    {
+      "ticker": "EFERT",
+      "name": "Engro Fertilizers Ltd *",
+      "sector": "Basic Materials",
+      "price": 224.02,
+      "composite_score": 41.3,
+      "fundamental_score": 33.9,
+      "technical_score": 52.3,
+      "screened": true
+    },
+    {
+      "ticker": "FCEPL",
+      "name": "Frieslandcampina Engro Pakistan Limited *",
+      "sector": null,
+      "price": 143.2,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "JVDC",
+      "name": "Javedan Corporation Ltd",
+      "sector": null,
+      "price": 131.57,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "TISL",
+      "name": "Tasdeeq Information Services Limited *",
+      "sector": null,
+      "price": 5.22,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "TREET",
+      "name": "Treet Corporation Ltd",
+      "sector": null,
+      "price": 23.93,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "FABL",
+      "name": "Faysal Bank Ltd **",
+      "sector": null,
+      "price": 90.86,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "HCAR",
+      "name": "Honda Atlas Cars (Pakistan) Ltd",
+      "sector": null,
+      "price": 188.17,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "GCIL",
+      "name": "Ghani Chemical Industries Ltd",
+      "sector": null,
+      "price": 30.31,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "SLM",
+      "name": "Service Long March Tyres Limited",
+      "sector": null,
+      "price": 20.14,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "PIOC",
+      "name": "Pioneer Cement Ltd",
+      "sector": null,
+      "price": 255.79,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "FFL",
+      "name": "Fauji Foods Ltd *",
+      "sector": null,
+      "price": 14.06,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "NETSOL",
+      "name": "Netsol Technologies Ltd ##",
+      "sector": null,
+      "price": 110.25,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "SPSL",
+      "name": "Sitara Petroleum Service Limited",
+      "sector": null,
+      "price": 11.52,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "CPHL",
+      "name": "Citi Pharma Limited",
+      "sector": null,
+      "price": 59.96,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "GLAXO",
+      "name": "GlaxoSmithKline Pakistan *",
+      "sector": null,
+      "price": 327.93,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "ILP",
+      "name": "Interloop Limited",
+      "sector": null,
+      "price": 97.99,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "CHCC",
+      "name": "Cherat Cement Co. Ltd",
+      "sector": null,
+      "price": 280.5,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "MACFL",
+      "name": "MACPAC Films Ltd",
+      "sector": null,
+      "price": 44.18,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "AGP",
+      "name": "AGP Limited *",
+      "sector": null,
+      "price": 146.67,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "ITANZ",
+      "name": "Itanz Technologies Limited",
+      "sector": null,
+      "price": 35.67,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "MTL",
+      "name": "Millat Tractors Ltd",
+      "sector": null,
+      "price": 295.9,
+      "composite_score": 40.0,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "screened": false
+    },
+    {
+      "ticker": "CSAP",
+      "name": "Crescent Steel &amp; Allied Products",
+      "sector": "Basic Materials",
+      "price": 78.35,
+      "composite_score": 39.4,
+      "fundamental_score": 29.476381643103405,
+      "technical_score": 54.3,
+      "screened": true
+    }
+  ],
+  "meta": [
+    {
+      "label": "note",
+      "value": "All 60 Stage-1 candidates; 40 have been fundamentally deep-screened so far (screened=true), 20 are pending (screened=false, shown with default neutral-low scores)."
+    }
+  ]
+}

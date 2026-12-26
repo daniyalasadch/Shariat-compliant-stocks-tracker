@@ -1,0 +1,18 @@
+{
+  "ticker": "PPL",
+  "as_of": "2026-12-24",
+  "last_price": 199.51,
+  "sma50": 214.925,
+  "sma200": 222.985,
+  "rsi14": 33.212370944312184,
+  "macd": -5.521152396970621,
+  "macd_signal": -4.715015331835568,
+  "macd_hist": -0.8061370651350526,
+  "support_daily_20d": 192.62,
+  "resistance_daily_20d": 223.65,
+  "support_daily_60d": 192.62,
+  "resistance_daily_60d": 232.1,
+  "support_weekly_26w": 192.62,
+  "resistance_weekly_26w": 254.49,
+  "volume_trend_10d": 0.8909402157526433
+}

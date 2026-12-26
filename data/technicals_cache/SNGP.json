@@ -1,0 +1,18 @@
+{
+  "ticker": "SNGP",
+  "as_of": "2026-12-24",
+  "last_price": 79.66,
+  "sma50": 89.32639999999999,
+  "sma200": 97.4483,
+  "rsi14": 16.958243353059643,
+  "macd": -2.952832021737521,
+  "macd_signal": -2.332183032677297,
+  "macd_hist": -0.620648989060224,
+  "support_daily_20d": 78.65,
+  "resistance_daily_20d": 93.79,
+  "support_daily_60d": 78.65,
+  "resistance_daily_60d": 97.0,
+  "support_weekly_26w": 78.65,
+  "resistance_weekly_26w": 124.0,
+  "volume_trend_10d": 0.7384816299129772
+}

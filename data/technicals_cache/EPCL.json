@@ -1,0 +1,18 @@
+{
+  "ticker": "EPCL",
+  "as_of": "2026-12-24",
+  "last_price": 33.03,
+  "sma50": 32.5974,
+  "sma200": 33.3535,
+  "rsi14": 50.9382805256137,
+  "macd": 0.04991389099862431,
+  "macd_signal": 0.07380360782300244,
+  "macd_hist": -0.023889716824378127,
+  "support_daily_20d": 32.35,
+  "resistance_daily_20d": 34.0,
+  "support_daily_60d": 30.2,
+  "resistance_daily_60d": 34.0,
+  "support_weekly_26w": 30.2,
+  "resistance_weekly_26w": 37.0,
+  "volume_trend_10d": 0.9294755797382043
+}

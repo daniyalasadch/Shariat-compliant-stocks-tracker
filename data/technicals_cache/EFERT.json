@@ -1,0 +1,18 @@
+{
+  "ticker": "EFERT",
+  "as_of": "2026-12-24",
+  "last_price": 224.02,
+  "sma50": 211.07559999999998,
+  "sma200": 199.73775,
+  "rsi14": 64.00605990843692,
+  "macd": 3.2245103610039223,
+  "macd_signal": 3.5578201233107096,
+  "macd_hist": -0.3333097623067873,
+  "support_daily_20d": 215.1,
+  "resistance_daily_20d": 226.1,
+  "support_daily_60d": 189.8,
+  "resistance_daily_60d": 226.1,
+  "support_weekly_26w": 180.01,
+  "resistance_weekly_26w": 226.1,
+  "volume_trend_10d": 0.5663151854482356
+}

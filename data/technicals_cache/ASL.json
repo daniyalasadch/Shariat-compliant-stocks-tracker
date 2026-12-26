@@ -1,0 +1,18 @@
+{
+  "ticker": "ASL",
+  "as_of": "2026-12-24",
+  "last_price": 13.84,
+  "sma50": 14.5212,
+  "sma200": 13.419749999999999,
+  "rsi14": 36.672143749547836,
+  "macd": -0.22190950849441649,
+  "macd_signal": -0.1159104217536334,
+  "macd_hist": -0.10599908674078308,
+  "support_daily_20d": 13.51,
+  "resistance_daily_20d": 16.2,
+  "support_daily_60d": 13.2,
+  "resistance_daily_60d": 17.55,
+  "support_weekly_26w": 12.02,
+  "resistance_weekly_26w": 18.4,
+  "volume_trend_10d": 0.26355519748076695
+}

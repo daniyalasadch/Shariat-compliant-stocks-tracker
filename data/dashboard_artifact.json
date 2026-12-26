@@ -1,0 +1,5 @@
+{
+  "slug": "116016ad-9777-42b3-85e4-809e535f02aa",
+  "url": "https://claude.ai/artifact/39SjkuSC8aCMRAF4f92CE5",
+  "note": "Dashboard artifact (Data type). Republish via db_write on datasets/top5, datasets/full_ranking (re-upload new blobs with upload_asset, then update each dataset's source.url and updated.at) and files/index.html if the page itself changes. Do not create a new artifact."
+}

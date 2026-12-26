@@ -1,0 +1,18 @@
+{
+  "ticker": "QUICE",
+  "as_of": "2026-12-24",
+  "last_price": 25.89,
+  "sma50": 27.0432,
+  "sma200": 28.70355,
+  "rsi14": 44.63910952866542,
+  "macd": -0.46270338174407755,
+  "macd_signal": -0.34783323804405686,
+  "macd_hist": -0.11487014370002069,
+  "support_daily_20d": 25.02,
+  "resistance_daily_20d": 34.5,
+  "support_daily_60d": 25.0,
+  "resistance_daily_60d": 34.5,
+  "support_weekly_26w": 23.6,
+  "resistance_weekly_26w": 36.75,
+  "volume_trend_10d": 0.10962183374100155
+}

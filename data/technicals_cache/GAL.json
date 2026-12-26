@@ -1,0 +1,18 @@
+{
+  "ticker": "GAL",
+  "as_of": "2026-12-24",
+  "last_price": 496.06,
+  "sma50": 518.643,
+  "sma200": 507.10839999999996,
+  "rsi14": 37.13272745399901,
+  "macd": -8.785386801642858,
+  "macd_signal": -6.787405668562203,
+  "macd_hist": -1.9979811330806552,
+  "support_daily_20d": 484.4,
+  "resistance_daily_20d": 536.45,
+  "support_daily_60d": 468.8,
+  "resistance_daily_60d": 584.0,
+  "support_weekly_26w": 468.8,
+  "resistance_weekly_26w": 672.97,
+  "volume_trend_10d": 0.7966301811481096
+}

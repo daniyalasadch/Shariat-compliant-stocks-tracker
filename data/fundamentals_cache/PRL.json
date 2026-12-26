@@ -1,0 +1,83 @@
+{
+  "General": {
+    "Code": "PRL",
+    "Type": "Common Stock",
+    "Name": "Pakistan Refinery Ltd",
+    "Exchange": "KAR",
+    "OperatingMIC": "XKAR",
+    "CurrencyCode": "PKR",
+    "CurrencyName": "Pakistani rupee",
+    "CurrencySymbol": "\u20a8",
+    "CountryName": "Pakistan",
+    "CountryISO": "PK",
+    "OpenFigi": "BBG000BKBTM2",
+    "ISIN": "PK0004701014",
+    "LEI": null,
+    "PrimaryTicker": "PRL.KAR",
+    "CIK": null,
+    "EmployerIdNumber": null,
+    "FiscalYearEnd": null,
+    "IPODate": null,
+    "InternationalDomestic": null,
+    "Sector": "Energy",
+    "Industry": "Oil & Gas",
+    "GicSector": "Energy",
+    "GicGroup": "Energy",
+    "GicIndustry": "Oil, Gas & Consumable Fuels",
+    "GicSubIndustry": "Oil & Gas Exploration & Production",
+    "Description": null,
+    "Address": null,
+    "AddressData": null,
+    "Listings": {},
+    "Officers": {},
+    "Phone": null,
+    "WebURL": null,
+    "LogoURL": "",
+    "FullTimeEmployees": null,
+    "UpdatedAt": "2023-08-27"
+  },
+  "Highlights": {
+    "MarketCapitalization": null,
+    "MarketCapitalizationMln": null,
+    "EBITDA": null,
+    "PERatio": null,
+    "PEGRatio": null,
+    "WallStreetTargetPrice": null,
+    "BookValue": null,
+    "DividendShare": null,
+    "DividendYield": null,
+    "EarningsShare": null,
+    "EPSEstimateCurrentYear": 0,
+    "EPSEstimateNextYear": 0,
+    "EPSEstimateNextQuarter": null,
+    "EPSEstimateCurrentQuarter": 0,
+    "MostRecentQuarter": null,
+    "ProfitMargin": 0,
+    "OperatingMarginTTM": 0,
+    "ReturnOnAssetsTTM": 0,
+    "ReturnOnEquityTTM": 0,
+    "RevenueTTM": 0,
+    "RevenuePerShareTTM": 0,
+    "QuarterlyRevenueGrowthYOY": 0,
+    "GrossProfitTTM": 0,
+    "DilutedEpsTTM": 0,
+    "QuarterlyEarningsGrowthYOY": 0
+  },
+  "Financials": {
+    "Balance_Sheet": {
+      "currency_symbol": null,
+      "quarterly": {},
+      "yearly": {}
+    },
+    "Cash_Flow": {
+      "currency_symbol": null,
+      "quarterly": {},
+      "yearly": {}
+    },
+    "Income_Statement": {
+      "currency_symbol": null,
+      "quarterly": {},
+      "yearly": {}
+    }
+  }
+}

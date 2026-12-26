@@ -1,0 +1,18 @@
+{
+  "ticker": "DGKC",
+  "as_of": "2026-12-24",
+  "last_price": 191.02,
+  "sma50": 195.11315599999998,
+  "sma200": 194.080113,
+  "rsi14": 38.469859291845104,
+  "macd": -1.5760270331239212,
+  "macd_signal": -0.25963399856809566,
+  "macd_hist": -1.3163930345558255,
+  "support_daily_20d": 190.31,
+  "resistance_daily_20d": 205.28,
+  "support_daily_60d": 173.15,
+  "resistance_daily_60d": 215.31,
+  "support_weekly_26w": 173.15,
+  "resistance_weekly_26w": 237.49,
+  "volume_trend_10d": 0.58589339889104
+}

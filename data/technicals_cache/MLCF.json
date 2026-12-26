@@ -1,0 +1,18 @@
+{
+  "ticker": "MLCF",
+  "as_of": "2026-12-24",
+  "last_price": 98.24,
+  "sma50": 99.61840000000001,
+  "sma200": 93.72295,
+  "rsi14": 39.85105442220913,
+  "macd": -0.8373766170511772,
+  "macd_signal": -0.008001045951242708,
+  "macd_hist": -0.8293755710999344,
+  "support_daily_20d": 96.7,
+  "resistance_daily_20d": 108.94,
+  "support_daily_60d": 85.5,
+  "resistance_daily_60d": 109.98,
+  "support_weekly_26w": 85.5,
+  "resistance_weekly_26w": 110.2,
+  "volume_trend_10d": 0.3917903113139663
+}

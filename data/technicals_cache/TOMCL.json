@@ -1,0 +1,18 @@
+{
+  "ticker": "TOMCL",
+  "as_of": "2026-12-24",
+  "last_price": 27.47,
+  "sma50": 28.345399999999998,
+  "sma200": 33.5313,
+  "rsi14": 45.67602526049316,
+  "macd": -0.5729078313386076,
+  "macd_signal": -0.4917627247336237,
+  "macd_hist": -0.08114510660498386,
+  "support_daily_20d": 25.21,
+  "resistance_daily_20d": 29.7,
+  "support_daily_60d": 25.21,
+  "resistance_daily_60d": 32.27,
+  "support_weekly_26w": 25.21,
+  "resistance_weekly_26w": 46.35,
+  "volume_trend_10d": 1.6973972145801421
+}

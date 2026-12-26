@@ -1,0 +1,2347 @@
+{
+  "fetched_at": "2026-12-26",
+  "source": "scstrade.com Shariah Compliant Stocks market valuations page",
+  "note": "volume is avg 52-week volume (liquidity proxy), not a single day's",
+  "rows": [
+    {
+      "ticker": "AABS",
+      "name": "AL- Abbas Sugar Mills Ltd.",
+      "price": 752.2,
+      "volume": 415.1,
+      "roe_snapshot": 15.13,
+      "roa_snapshot": 9.14,
+      "dividend_yield_snapshot": 6.65
+    },
+    {
+      "ticker": "ABOT",
+      "name": "Abbott Laboratories (Pak) Ltd.",
+      "price": 1030.31,
+      "volume": 27492.07,
+      "roe_snapshot": 25.19,
+      "roa_snapshot": 17.02,
+      "dividend_yield_snapshot": 3.88
+    },
+    {
+      "ticker": "ACPL",
+      "name": "Attock Cement Pakistan Ltd.",
+      "price": 245.0,
+      "volume": 104953.63,
+      "roe_snapshot": 13.83,
+      "roa_snapshot": 6.79,
+      "dividend_yield_snapshot": 0.2
+    },
+    {
+      "ticker": "ADAMS",
+      "name": "Adam Sugar Mills Ltd.",
+      "price": 89.06,
+      "volume": 20336.22,
+      "roe_snapshot": 0.91,
+      "roa_snapshot": 0.54,
+      "dividend_yield_snapshot": 4.49
+    },
+    {
+      "ticker": "AGIL",
+      "name": "Agriautos Industries Ltd.",
+      "price": 121.5,
+      "volume": 33727.95,
+      "roe_snapshot": 13.85,
+      "roa_snapshot": 9.2,
+      "dividend_yield_snapshot": 4.12
+    },
+    {
+      "ticker": "AGP",
+      "name": "AGP Ltd.",
+      "price": 146.67,
+      "volume": 505591.0,
+      "roe_snapshot": 18.27,
+      "roa_snapshot": 11.55,
+      "dividend_yield_snapshot": 5.45
+    },
+    {
+      "ticker": "AGTL",
+      "name": "AL-Ghazi Tractors Ltd.",
+      "price": 418.35,
+      "volume": 31178.71,
+      "roe_snapshot": 12.35,
+      "roa_snapshot": 6.88,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "AHTM",
+      "name": "Ahmad Hassan Textile Mills Ltd.",
+      "price": 82.48,
+      "volume": 1827.72,
+      "roe_snapshot": 3.47,
+      "roa_snapshot": 1.86,
+      "dividend_yield_snapshot": 0.91
+    },
+    {
+      "ticker": "AIRLINK",
+      "name": "Air Link Communication Ltd",
+      "price": 95.3,
+      "volume": 1298801.04,
+      "roe_snapshot": 23.1,
+      "roa_snapshot": 7.4,
+      "dividend_yield_snapshot": 2.1
+    },
+    {
+      "ticker": "ALNRS",
+      "name": "Al-Noor Sugar Mills Ltd.",
+      "price": 125.95,
+      "volume": 7670.21,
+      "roe_snapshot": 1.5,
+      "roa_snapshot": 0.66,
+      "dividend_yield_snapshot": 3.18
+    },
+    {
+      "ticker": "ANL",
+      "name": "Azgard Nine Ltd.",
+      "price": 9.0,
+      "volume": 846316.98,
+      "roe_snapshot": 5.56,
+      "roa_snapshot": 2.7,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "APL",
+      "name": "Attock Petroleum Ltd.",
+      "price": 563.45,
+      "volume": 70381.16,
+      "roe_snapshot": 22.47,
+      "roa_snapshot": 12.16,
+      "dividend_yield_snapshot": 10.65
+    },
+    {
+      "ticker": "ARPL",
+      "name": "Archroma Pakistan Ltd.",
+      "price": 370.61,
+      "volume": 19534.21,
+      "roe_snapshot": 45.11,
+      "roa_snapshot": 10.3,
+      "dividend_yield_snapshot": 12.14
+    },
+    {
+      "ticker": "ASC",
+      "name": "Al Shaheer Corporation Ltd. (NON-COMPLIANT)",
+      "price": 7.14,
+      "volume": 1375105.96,
+      "roe_snapshot": -93.24,
+      "roa_snapshot": -7.35,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ASL",
+      "name": "Aisha Steel Mills Ltd.",
+      "price": 13.84,
+      "volume": 3611487.89,
+      "roe_snapshot": 3.8,
+      "roa_snapshot": 1.89,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ASTM",
+      "name": "Asim Textile Mills Ltd.",
+      "price": 46.58,
+      "volume": 145375.67,
+      "roe_snapshot": 2.63,
+      "roa_snapshot": 0.93,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ATBA",
+      "name": "Atlas Battery Ltd.",
+      "price": 152.57,
+      "volume": 21719.7,
+      "roe_snapshot": -4.92,
+      "roa_snapshot": -1.68,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ATRL",
+      "name": "Attock Refinery Ltd.",
+      "price": 826.0,
+      "volume": 857558.17,
+      "roe_snapshot": 12.79,
+      "roa_snapshot": 7.96,
+      "dividend_yield_snapshot": 2.12
+    },
+    {
+      "ticker": "AVN",
+      "name": "Avanceon Ltd. Consolidated",
+      "price": 23.71,
+      "volume": 793981.72,
+      "roe_snapshot": 4.15,
+      "roa_snapshot": 2.13,
+      "dividend_yield_snapshot": 4.22
+    },
+    {
+      "ticker": "BBFL",
+      "name": "Big Bird Foods Limited",
+      "price": 33.02,
+      "volume": 808932.27,
+      "roe_snapshot": 11.1,
+      "roa_snapshot": 6.94,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BCL",
+      "name": "Bolan Casting Ltd.",
+      "price": 94.72,
+      "volume": 93512.96,
+      "roe_snapshot": 17.58,
+      "roa_snapshot": 8.95,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BECO",
+      "name": "Beco Steel Ltd.(Formerly Ravi Textile)",
+      "price": 3.9,
+      "volume": 6536324.42,
+      "roe_snapshot": 8.81,
+      "roa_snapshot": 4.08,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BERG",
+      "name": "Berger Paints Pakistan Ltd.",
+      "price": 95.28,
+      "volume": 302980.57,
+      "roe_snapshot": 7.09,
+      "roa_snapshot": 3.32,
+      "dividend_yield_snapshot": 5.25
+    },
+    {
+      "ticker": "BFAGRO",
+      "name": "Barkat Frisian Agro Limited",
+      "price": 27.26,
+      "volume": 485667.6,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BFBIO",
+      "name": "BF Biosciences Limited",
+      "price": 125.84,
+      "volume": 316459.13,
+      "roe_snapshot": 11.94,
+      "roa_snapshot": 6.89,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BHAT",
+      "name": "Bhanero Textile Mills Ltd.",
+      "price": 1025.24,
+      "volume": 531.59,
+      "roe_snapshot": 6.0,
+      "roa_snapshot": 2.91,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BIFO",
+      "name": "Biafo Industries Ltd.",
+      "price": 96.55,
+      "volume": 198343.67,
+      "roe_snapshot": 11.65,
+      "roa_snapshot": 9.93,
+      "dividend_yield_snapshot": 5.18
+    },
+    {
+      "ticker": "BIPL",
+      "name": "BankIslami Pakistan Limited",
+      "price": 23.83,
+      "volume": 669033.11,
+      "roe_snapshot": 12.35,
+      "roa_snapshot": 0.78,
+      "dividend_yield_snapshot": 11.54
+    },
+    {
+      "ticker": "BLUEX",
+      "name": "Blue-Ex Ltd. (Formerly GEMUNSL)",
+      "price": 5.45,
+      "volume": 1634312.52,
+      "roe_snapshot": -2.43,
+      "roa_snapshot": -1.62,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BNL",
+      "name": "Bunnys Ltd.",
+      "price": 5.43,
+      "volume": 3512620.49,
+      "roe_snapshot": 4.62,
+      "roa_snapshot": 2.64,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BNWM",
+      "name": "Bannu Woollen Mills Ltd.",
+      "price": 63.11,
+      "volume": 17943.34,
+      "roe_snapshot": -3.73,
+      "roa_snapshot": -2.9,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BPL",
+      "name": "Burshane LPG (Pak) Ltd.",
+      "price": 102.8,
+      "volume": 124658.36,
+      "roe_snapshot": 33.45,
+      "roa_snapshot": 13.16,
+      "dividend_yield_snapshot": 0.97
+    },
+    {
+      "ticker": "BTL",
+      "name": "Blessed Textile Mills Ltd.",
+      "price": 882.61,
+      "volume": 605.32,
+      "roe_snapshot": 4.87,
+      "roa_snapshot": 1.78,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BUXL",
+      "name": "Buxly Paints Ltd.",
+      "price": 295.54,
+      "volume": 31168.43,
+      "roe_snapshot": -23.36,
+      "roa_snapshot": -5.35,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "BWHL",
+      "name": "Baluchistan Wheels Ltd.",
+      "price": 220.94,
+      "volume": 47192.85,
+      "roe_snapshot": 13.03,
+      "roa_snapshot": 10.86,
+      "dividend_yield_snapshot": 9.05
+    },
+    {
+      "ticker": "CCM",
+      "name": "Crescent Cotton Mills Ltd.",
+      "price": 46.71,
+      "volume": 12614.02,
+      "roe_snapshot": 0.84,
+      "roa_snapshot": 0.67,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "CEPB",
+      "name": "Century Paper & Board Mills Ltd.",
+      "price": 21.5,
+      "volume": 1008573.04,
+      "roe_snapshot": -0.44,
+      "roa_snapshot": -0.18,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "CFL",
+      "name": "Crescent Fibres Ltd.",
+      "price": 87.49,
+      "volume": 5285.27,
+      "roe_snapshot": -16.05,
+      "roa_snapshot": -9.54,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "CHCC",
+      "name": "Cherat Cement Company Ltd.",
+      "price": 280.5,
+      "volume": 280304.63,
+      "roe_snapshot": 18.36,
+      "roa_snapshot": 13.87,
+      "dividend_yield_snapshot": 1.96
+    },
+    {
+      "ticker": "CLOV",
+      "name": "Clover Pakistan Ltd.",
+      "price": 5.47,
+      "volume": 3055798.35,
+      "roe_snapshot": 37.25,
+      "roa_snapshot": 16.29,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "CNERGY",
+      "name": "Cnergyico Pk Ltd. (Byco Petroleum)",
+      "price": 10.33,
+      "volume": 51270656.04,
+      "roe_snapshot": 5.05,
+      "roa_snapshot": 2.65,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "COLG",
+      "name": "Colgate Palmolive (Pak) Ltd.",
+      "price": 1304.25,
+      "volume": 9764.0,
+      "roe_snapshot": 44.77,
+      "roa_snapshot": 29.05,
+      "dividend_yield_snapshot": 4.91
+    },
+    {
+      "ticker": "CPHL",
+      "name": "Citi Pharma Ltd.",
+      "price": 59.96,
+      "volume": 1420066.96,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "CPPL",
+      "name": "Cherat Packaging Ltd.",
+      "price": 77.26,
+      "volume": 110271.54,
+      "roe_snapshot": 6.65,
+      "roa_snapshot": 3.39,
+      "dividend_yield_snapshot": 5.18
+    },
+    {
+      "ticker": "CRTM",
+      "name": "Crescent Textile Mills Ltd.",
+      "price": 60.15,
+      "volume": 285970.39,
+      "roe_snapshot": 0.34,
+      "roa_snapshot": 0.18,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "CSAP",
+      "name": "Crescent Steel and Allied Proudcts Ltd.",
+      "price": 78.35,
+      "volume": 641886.59,
+      "roe_snapshot": 13.36,
+      "roa_snapshot": 10.67,
+      "dividend_yield_snapshot": 7.02
+    },
+    {
+      "ticker": "CWHC",
+      "name": "Crestwell Healthcare Ltd (Formerly SGPL)",
+      "price": 17.11,
+      "volume": 2522813.32,
+      "roe_snapshot": -182.77,
+      "roa_snapshot": -62.66,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "DAAG",
+      "name": "Data Agro Ltd.",
+      "price": 152.23,
+      "volume": 17551.08,
+      "roe_snapshot": 2.63,
+      "roa_snapshot": 1.15,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "DADX",
+      "name": "Dadex Eternit Ltd.",
+      "price": 153.21,
+      "volume": 14150.09,
+      "roe_snapshot": 52.45,
+      "roa_snapshot": 16.13,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "DCL",
+      "name": "Dewan Cement Ltd.",
+      "price": 9.38,
+      "volume": 4033838.54,
+      "roe_snapshot": -0.51,
+      "roa_snapshot": -0.28,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "DCR",
+      "name": "Dolmen City Reit",
+      "price": 38.96,
+      "volume": 495992.13,
+      "roe_snapshot": 15.19,
+      "roa_snapshot": 15.01,
+      "dividend_yield_snapshot": 8.32
+    },
+    {
+      "ticker": "DGKC",
+      "name": "D. G. Khan Cement Company Ltd.",
+      "price": 191.02,
+      "volume": 4048002.14,
+      "roe_snapshot": 9.16,
+      "roa_snapshot": 5.94,
+      "dividend_yield_snapshot": 1.05
+    },
+    {
+      "ticker": "DOL",
+      "name": "Descon Oxychem Ltd.",
+      "price": 30.28,
+      "volume": 195355.85,
+      "roe_snapshot": 10.56,
+      "roa_snapshot": 6.64,
+      "dividend_yield_snapshot": 13.21
+    },
+    {
+      "ticker": "DYNO",
+      "name": "Dynea Pakistan Ltd.",
+      "price": 215.01,
+      "volume": 9472.76,
+      "roe_snapshot": 19.2,
+      "roa_snapshot": 12.3,
+      "dividend_yield_snapshot": 7.21
+    },
+    {
+      "ticker": "ECOP",
+      "name": "Ecopack Ltd.",
+      "price": 40.16,
+      "volume": 180492.99,
+      "roe_snapshot": 20.84,
+      "roa_snapshot": 9.12,
+      "dividend_yield_snapshot": 7.47
+    },
+    {
+      "ticker": "EFERT",
+      "name": "Engro Fertilizers Ltd.",
+      "price": 224.02,
+      "volume": 1484878.15,
+      "roe_snapshot": 52.87,
+      "roa_snapshot": 11.89,
+      "dividend_yield_snapshot": 6.7
+    },
+    {
+      "ticker": "EMCO",
+      "name": "EMCO Industries Ltd.",
+      "price": 38.84,
+      "volume": 124357.74,
+      "roe_snapshot": 2.02,
+      "roa_snapshot": 1.11,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ENGROH",
+      "name": "Engro Holding Ltd. Consolidated",
+      "price": 296.91,
+      "volume": 2540830.22,
+      "roe_snapshot": 18.36,
+      "roa_snapshot": 5.14,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "EPCL",
+      "name": "Engro Polymer & Chemicals Ltd.",
+      "price": 33.22,
+      "volume": 1543198.33,
+      "roe_snapshot": -12.0,
+      "roa_snapshot": -2.61,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "EPQL",
+      "name": "Engro Powergen Qadirpur Ltd.",
+      "price": 24.95,
+      "volume": 524574.63,
+      "roe_snapshot": 7.19,
+      "roa_snapshot": 5.31,
+      "dividend_yield_snapshot": 47.09
+    },
+    {
+      "ticker": "EXIDE",
+      "name": "Exide Pakistan Ltd.",
+      "price": 379.08,
+      "volume": 9650.51,
+      "roe_snapshot": 5.77,
+      "roa_snapshot": 3.06,
+      "dividend_yield_snapshot": 1.32
+    },
+    {
+      "ticker": "FABL",
+      "name": "Faysal Bank Ltd.",
+      "price": 90.86,
+      "volume": 1122150.22,
+      "roe_snapshot": 18.8,
+      "roa_snapshot": 1.22,
+      "dividend_yield_snapshot": 7.15
+    },
+    {
+      "ticker": "FANM",
+      "name": "First AL-Noor Modarba",
+      "price": 11.91,
+      "volume": 348262.35,
+      "roe_snapshot": -1.09,
+      "roa_snapshot": -1.02,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FATIMA",
+      "name": "Fatima Fertilizer Company Ltd.",
+      "price": 146.87,
+      "volume": 1213799.7,
+      "roe_snapshot": 19.55,
+      "roa_snapshot": 9.89,
+      "dividend_yield_snapshot": 4.09
+    },
+    {
+      "ticker": "FCCL",
+      "name": "Fauji Cement Company Ltd.",
+      "price": 57.36,
+      "volume": 7160543.14,
+      "roe_snapshot": 16.62,
+      "roa_snapshot": 9.22,
+      "dividend_yield_snapshot": 2.62
+    },
+    {
+      "ticker": "FCEPL",
+      "name": "Frieslandcampina Engro Pakistan Ltd.",
+      "price": 143.2,
+      "volume": 1212368.5,
+      "roe_snapshot": 15.86,
+      "roa_snapshot": 7.17,
+      "dividend_yield_snapshot": 2.44
+    },
+    {
+      "ticker": "FCL",
+      "name": "Fast Cables Ltd",
+      "price": 23.04,
+      "volume": 2064129.81,
+      "roe_snapshot": 12.91,
+      "roa_snapshot": 5.3,
+      "dividend_yield_snapshot": 6.51
+    },
+    {
+      "ticker": "FECTC",
+      "name": "Fecto Cement Ltd.",
+      "price": 84.94,
+      "volume": 284772.21,
+      "roe_snapshot": 12.97,
+      "roa_snapshot": 6.97,
+      "dividend_yield_snapshot": 4.71
+    },
+    {
+      "ticker": "FEM",
+      "name": "First Equity Modarba",
+      "price": 12.75,
+      "volume": 148253.53,
+      "roe_snapshot": -1.96,
+      "roa_snapshot": -1.76,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FEROZ",
+      "name": "Ferozsons Laboratories Ltd.",
+      "price": 345.03,
+      "volume": 33416.23,
+      "roe_snapshot": 6.58,
+      "roa_snapshot": 4.06,
+      "dividend_yield_snapshot": 1.59
+    },
+    {
+      "ticker": "FFC",
+      "name": "Fauji Fertilizer Company Ltd. Consolidated",
+      "price": 575.4,
+      "volume": 1713492.51,
+      "roe_snapshot": 31.41,
+      "roa_snapshot": 13.56,
+      "dividend_yield_snapshot": 6.43
+    },
+    {
+      "ticker": "FFL",
+      "name": "Fauji Foods Ltd.",
+      "price": 14.06,
+      "volume": 6418912.22,
+      "roe_snapshot": 11.45,
+      "roa_snapshot": 5.91,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FHAM",
+      "name": "First Habib Modarba Ltd.",
+      "price": 28.29,
+      "volume": 27699.9,
+      "roe_snapshot": 11.95,
+      "roa_snapshot": 1.79,
+      "dividend_yield_snapshot": 7.95
+    },
+    {
+      "ticker": "FIBLM",
+      "name": "First IBL Modaraba",
+      "price": 15.15,
+      "volume": 301022.45,
+      "roe_snapshot": 5.4,
+      "roa_snapshot": 4.95,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FIMM",
+      "name": "First Imrooz Modaraba",
+      "price": 246.47,
+      "volume": 262.55,
+      "roe_snapshot": 35.05,
+      "roa_snapshot": 9.75,
+      "dividend_yield_snapshot": 6.09
+    },
+    {
+      "ticker": "FLYNG",
+      "name": "Flying Cement Ltd.",
+      "price": 41.74,
+      "volume": 138139.58,
+      "roe_snapshot": 3.51,
+      "roa_snapshot": 1.64,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FML",
+      "name": "Feroze1888 Mills Ltd.",
+      "price": 38.74,
+      "volume": 92343.98,
+      "roe_snapshot": 2.33,
+      "roa_snapshot": 0.92,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FPJM",
+      "name": "First Punjab Modarba",
+      "price": 15.51,
+      "volume": 1125369.27,
+      "roe_snapshot": -11.26,
+      "roa_snapshot": -9.94,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FPRM",
+      "name": "First Paramount Modaraba",
+      "price": 16.61,
+      "volume": 458485.92,
+      "roe_snapshot": 8.73,
+      "roa_snapshot": 4.69,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FRCL",
+      "name": "Frontier Ceramics Ltd.",
+      "price": 107.35,
+      "volume": 8377.11,
+      "roe_snapshot": 8.3,
+      "roa_snapshot": 3.38,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FRSM",
+      "name": "Faran Sugar Mills Ltd.",
+      "price": 40.16,
+      "volume": 15224.19,
+      "roe_snapshot": 11.69,
+      "roa_snapshot": 4.26,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FTMM",
+      "name": "First Treet Mfg Modaraba",
+      "price": 24.71,
+      "volume": 45184.66,
+      "roe_snapshot": 4.26,
+      "roa_snapshot": 3.61,
+      "dividend_yield_snapshot": 6.07
+    },
+    {
+      "ticker": "FTSM",
+      "name": "First Tri-Star Modarba.",
+      "price": 30.05,
+      "volume": 70933.82,
+      "roe_snapshot": 1.8,
+      "roa_snapshot": 1.36,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "FZCM",
+      "name": "Fazal Cloth Mills Ltd.",
+      "price": 293.47,
+      "volume": 4504.82,
+      "roe_snapshot": 2.08,
+      "roa_snapshot": 1.18,
+      "dividend_yield_snapshot": 5.11
+    },
+    {
+      "ticker": "GADT",
+      "name": "Gadoon Textile Mills Ltd.",
+      "price": 288.24,
+      "volume": 25232.6,
+      "roe_snapshot": 9.83,
+      "roa_snapshot": 3.61,
+      "dividend_yield_snapshot": 1.73
+    },
+    {
+      "ticker": "GAL",
+      "name": "Ghandhara Automobiles Ltd. Consolidated",
+      "price": 496.06,
+      "volume": 557463.45,
+      "roe_snapshot": 31.15,
+      "roa_snapshot": 19.11,
+      "dividend_yield_snapshot": 2.42
+    },
+    {
+      "ticker": "GAMON",
+      "name": "Gammon Pakistan Ltd. (Non-Compliant)",
+      "price": 25.43,
+      "volume": 50834.82,
+      "roe_snapshot": 5.03,
+      "roa_snapshot": 4.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GATI",
+      "name": "Gatron Industries Ltd.",
+      "price": 85.57,
+      "volume": 57012.46,
+      "roe_snapshot": -2.93,
+      "roa_snapshot": -1.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GATM",
+      "name": "Gul Ahmed Textile Mills Ltd.",
+      "price": 21.26,
+      "volume": 951987.96,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GCIL",
+      "name": "Ghani Chemical Industries Ltd.(G3 Technologies)",
+      "price": 30.31,
+      "volume": 3199820.62,
+      "roe_snapshot": 21.91,
+      "roa_snapshot": 12.41,
+      "dividend_yield_snapshot": 1.98
+    },
+    {
+      "ticker": "GCWL",
+      "name": "Ghani Chemworld Limited",
+      "price": 10.17,
+      "volume": 1497703.6,
+      "roe_snapshot": 1.71,
+      "roa_snapshot": 0.94,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GDL",
+      "name": "Ghani Dairies Limited",
+      "price": 16.56,
+      "volume": 1114368.53,
+      "roe_snapshot": 12.8,
+      "roa_snapshot": 11.06,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GEMBCEM",
+      "name": "Burj Clean Energy Modaraba (Gem)",
+      "price": 13.63,
+      "volume": 5376.49,
+      "roe_snapshot": 8.09,
+      "roa_snapshot": 2.27,
+      "dividend_yield_snapshot": 4.4
+    },
+    {
+      "ticker": "GEMMEL",
+      "name": "Mughal Energy Ltd (GEM)",
+      "price": 74.98,
+      "volume": 1966.83,
+      "roe_snapshot": 0.23,
+      "roa_snapshot": 0.08,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GEMPACRA",
+      "name": "The Pakistan Credit Rating Agency Ltd (Gem)",
+      "price": 46.35,
+      "volume": 13966.23,
+      "roe_snapshot": 38.55,
+      "roa_snapshot": 26.32,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GEMPAPL",
+      "name": "Pak Agro Packaging Ltd.(Gem)",
+      "price": 11.0,
+      "volume": 26885.96,
+      "roe_snapshot": 1.91,
+      "roa_snapshot": 1.09,
+      "dividend_yield_snapshot": 4.55
+    },
+    {
+      "ticker": "GGGL",
+      "name": "Ghani Global Glass Ltd.",
+      "price": 7.52,
+      "volume": 845387.54,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GGL",
+      "name": "Ghani Global Holdings Ltd. Consolidated",
+      "price": 19.02,
+      "volume": 1814789.01,
+      "roe_snapshot": 7.87,
+      "roa_snapshot": 4.71,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GHGL",
+      "name": "Ghani Glass Ltd.",
+      "price": 36.97,
+      "volume": 412836.56,
+      "roe_snapshot": 15.18,
+      "roa_snapshot": 11.26,
+      "dividend_yield_snapshot": 4.06
+    },
+    {
+      "ticker": "GHNI",
+      "name": "Ghandhara Industries Ltd.",
+      "price": 1098.38,
+      "volume": 273401.85,
+      "roe_snapshot": 30.98,
+      "roa_snapshot": 14.97,
+      "dividend_yield_snapshot": 1.09
+    },
+    {
+      "ticker": "GLAXO",
+      "name": "Glaxosmithkline (Pak) Ltd.",
+      "price": 327.93,
+      "volume": 255789.53,
+      "roe_snapshot": 29.77,
+      "roa_snapshot": 19.78,
+      "dividend_yield_snapshot": 5.18
+    },
+    {
+      "ticker": "GOC",
+      "name": "GOC Pakistan Ltd.",
+      "price": 186.06,
+      "volume": 12126.25,
+      "roe_snapshot": 7.26,
+      "roa_snapshot": 6.49,
+      "dividend_yield_snapshot": 1.07
+    },
+    {
+      "ticker": "GTYR",
+      "name": "Ghandhara Tyre & Rubber Co. Ltd.",
+      "price": 22.84,
+      "volume": 533965.73,
+      "roe_snapshot": -17.35,
+      "roa_snapshot": -5.25,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "GVGL",
+      "name": "Ghani Value Glass Ltd.",
+      "price": 44.98,
+      "volume": 11611.59,
+      "roe_snapshot": 18.77,
+      "roa_snapshot": 14.1,
+      "dividend_yield_snapshot": 4.45
+    },
+    {
+      "ticker": "GWLC",
+      "name": "Gharibwal Cement Ltd.",
+      "price": 41.96,
+      "volume": 350177.24,
+      "roe_snapshot": 8.53,
+      "roa_snapshot": 5.7,
+      "dividend_yield_snapshot": 2.38
+    },
+    {
+      "ticker": "HALEON",
+      "name": "Haleon Pakistan Ltd.(Formerly GSKCH Pak Ltd)",
+      "price": 668.48,
+      "volume": 51750.13,
+      "roe_snapshot": 43.07,
+      "roa_snapshot": 23.46,
+      "dividend_yield_snapshot": 4.49
+    },
+    {
+      "ticker": "HCAR",
+      "name": "Honda Atlas Cars (Pakistan) Ltd.",
+      "price": 188.17,
+      "volume": 541276.56,
+      "roe_snapshot": 12.71,
+      "roa_snapshot": 5.47,
+      "dividend_yield_snapshot": 4.78
+    },
+    {
+      "ticker": "HINO",
+      "name": "HinoPak Motors Ltd.",
+      "price": 301.57,
+      "volume": 14331.09,
+      "roe_snapshot": 8.92,
+      "roa_snapshot": 4.68,
+      "dividend_yield_snapshot": 3.62
+    },
+    {
+      "ticker": "HINOON",
+      "name": "Highnoon Laboratories Ltd.",
+      "price": 969.71,
+      "volume": 26011.26,
+      "roe_snapshot": 31.28,
+      "roa_snapshot": 22.37,
+      "dividend_yield_snapshot": 5.16
+    },
+    {
+      "ticker": "HPL",
+      "name": "Hoechst Pakistan Ltd.(Sanofi-Aventis)",
+      "price": 3954.0,
+      "volume": 579.43,
+      "roe_snapshot": 35.47,
+      "roa_snapshot": 20.06,
+      "dividend_yield_snapshot": 6.07
+    },
+    {
+      "ticker": "HRPL",
+      "name": "Habib Rice Products Ltd.",
+      "price": 21.85,
+      "volume": 102569.7,
+      "roe_snapshot": -12.4,
+      "roa_snapshot": -5.8,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "HTL",
+      "name": "Hi-Tech Lubricants Ltd",
+      "price": 35.19,
+      "volume": 386651.39,
+      "roe_snapshot": 10.0,
+      "roa_snapshot": 4.99,
+      "dividend_yield_snapshot": 3.27
+    },
+    {
+      "ticker": "HUBC",
+      "name": "The Hub Power Company Ltd. Consolidated",
+      "price": 207.3,
+      "volume": 4257988.12,
+      "roe_snapshot": 19.24,
+      "roa_snapshot": 11.75,
+      "dividend_yield_snapshot": 9.65
+    },
+    {
+      "ticker": "IBFL",
+      "name": "Ibrahim Fibre Ltd.",
+      "price": 241.05,
+      "volume": 1110.18,
+      "roe_snapshot": 1.62,
+      "roa_snapshot": 0.96,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "IBLHL",
+      "name": "IBL HealthCare Ltd.",
+      "price": 39.09,
+      "volume": 363518.57,
+      "roe_snapshot": 8.67,
+      "roa_snapshot": 5.46,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ICL",
+      "name": "Ittehad Chemicals Ltd.",
+      "price": 127.74,
+      "volume": 78745.82,
+      "roe_snapshot": 13.37,
+      "roa_snapshot": 6.74,
+      "dividend_yield_snapshot": 3.13
+    },
+    {
+      "ticker": "IDEAL",
+      "name": "Ideal Dynamics Ltd. (Formerly Ideal Spinning)",
+      "price": 86.36,
+      "volume": 13303.93,
+      "roe_snapshot": -0.53,
+      "roa_snapshot": -0.25,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "IDRT",
+      "name": "Idrees Textile Mills Ltd. (NON-COMPLIANT)",
+      "price": 32.99,
+      "volume": 75126.54,
+      "roe_snapshot": -7.76,
+      "roa_snapshot": -2.76,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ILP",
+      "name": "Interloop Limited",
+      "price": 97.99,
+      "volume": 806841.49,
+      "roe_snapshot": 20.38,
+      "roa_snapshot": 7.01,
+      "dividend_yield_snapshot": 4.08
+    },
+    {
+      "ticker": "IMAGE",
+      "name": "Image Pakistan Ltd.",
+      "price": 21.04,
+      "volume": 764878.73,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 4.75
+    },
+    {
+      "ticker": "INIL",
+      "name": "International Industries Ltd. Consolidated",
+      "price": 138.45,
+      "volume": 155953.22,
+      "roe_snapshot": 6.33,
+      "roa_snapshot": 3.44,
+      "dividend_yield_snapshot": 5.06
+    },
+    {
+      "ticker": "IPAK",
+      "name": "International Packaging Films Ltd",
+      "price": 28.76,
+      "volume": 698390.94,
+      "roe_snapshot": 8.38,
+      "roa_snapshot": 5.31,
+      "dividend_yield_snapshot": 6.95
+    },
+    {
+      "ticker": "IREIT",
+      "name": "Image Reit",
+      "price": 7.88,
+      "volume": 526496.67,
+      "roe_snapshot": 23.77,
+      "roa_snapshot": 23.66,
+      "dividend_yield_snapshot": 3.68
+    },
+    {
+      "ticker": "ISIL",
+      "name": "Ismail Industries Ltd.",
+      "price": 1708.18,
+      "volume": 177.83,
+      "roe_snapshot": 12.08,
+      "roa_snapshot": 3.72,
+      "dividend_yield_snapshot": 0.29
+    },
+    {
+      "ticker": "ISL",
+      "name": "International Steels Ltd.",
+      "price": 80.25,
+      "volume": 436598.67,
+      "roe_snapshot": 13.7,
+      "roa_snapshot": 6.61,
+      "dividend_yield_snapshot": 6.23
+    },
+    {
+      "ticker": "ITANZ",
+      "name": "Itanz Technologies Ltd. (Formerly Zahur Cotton)",
+      "price": 35.67,
+      "volume": 2059813.55,
+      "roe_snapshot": 65.89,
+      "roa_snapshot": 36.71,
+      "dividend_yield_snapshot": 2.8
+    },
+    {
+      "ticker": "ITTEFAQ",
+      "name": "Ittefaq Iron Industries Ltd.",
+      "price": 7.67,
+      "volume": 1348892.67,
+      "roe_snapshot": -10.15,
+      "roa_snapshot": -5.88,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "JATM",
+      "name": "J. A. Textile Mills Ltd.",
+      "price": 52.62,
+      "volume": 86198.17,
+      "roe_snapshot": 4.62,
+      "roa_snapshot": 2.8,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "JDMT",
+      "name": "Janana-de-Malucho Textile Mills Ltd.",
+      "price": 118.71,
+      "volume": 64294.75,
+      "roe_snapshot": -6.4,
+      "roa_snapshot": -4.5,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "JSML",
+      "name": "Jauharabad Sugar Mills Ltd.",
+      "price": 52.03,
+      "volume": 206659.07,
+      "roe_snapshot": 0.02,
+      "roa_snapshot": 0.01,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "JVDC",
+      "name": "Javedan Corporation Ltd.",
+      "price": 131.57,
+      "volume": 1153419.81,
+      "roe_snapshot": 12.78,
+      "roa_snapshot": 8.48,
+      "dividend_yield_snapshot": 4.56
+    },
+    {
+      "ticker": "KCL",
+      "name": "Karam Ceramices Ltd.",
+      "price": 228.72,
+      "volume": 223.44,
+      "roe_snapshot": -7.85,
+      "roa_snapshot": -5.19,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "KOHE",
+      "name": "Kohinoor Energy Ltd.",
+      "price": 14.66,
+      "volume": 263748.97,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "KOHTM",
+      "name": "Kohat Textile Mills Ltd.",
+      "price": 89.11,
+      "volume": 202751.52,
+      "roe_snapshot": 5.99,
+      "roa_snapshot": 2.73,
+      "dividend_yield_snapshot": 1.68
+    },
+    {
+      "ticker": "KSBP",
+      "name": "KSB Pumps Company Ltd.",
+      "price": 214.07,
+      "volume": 113535.29,
+      "roe_snapshot": 5.02,
+      "roa_snapshot": 2.25,
+      "dividend_yield_snapshot": 0.47
+    },
+    {
+      "ticker": "KTML",
+      "name": "Kohinoor Textile Mills Ltd.",
+      "price": 41.49,
+      "volume": 456876.76,
+      "roe_snapshot": 13.79,
+      "roa_snapshot": 9.04,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "LCI",
+      "name": "Lucky Core Industries Ltd. I.C.I Pakistan Consolid",
+      "price": 172.41,
+      "volume": 120636.86,
+      "roe_snapshot": 16.4,
+      "roa_snapshot": 8.77,
+      "dividend_yield_snapshot": 6.09
+    },
+    {
+      "ticker": "LEUL",
+      "name": "Leather Up Ltd.",
+      "price": 258.8,
+      "volume": 77620.42,
+      "roe_snapshot": -42.28,
+      "roa_snapshot": -20.37,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "LIVEN",
+      "name": "Liven Pharma Ltd. (Formerly LMSM)",
+      "price": 41.29,
+      "volume": 233273.69,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "LOADS",
+      "name": "Loads Ltd.",
+      "price": 11.07,
+      "volume": 3330383.76,
+      "roe_snapshot": 8.91,
+      "roa_snapshot": 6.09,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "LPGL",
+      "name": "Leiner Pak Gelatine Ltd.",
+      "price": 96.92,
+      "volume": 26908.75,
+      "roe_snapshot": 0.03,
+      "roa_snapshot": 0.01,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "LUCK",
+      "name": "Lucky Cement Ltd. Consolidated",
+      "price": 402.33,
+      "volume": 1813348.01,
+      "roe_snapshot": 18.79,
+      "roa_snapshot": 11.22,
+      "dividend_yield_snapshot": 1.24
+    },
+    {
+      "ticker": "MACFL",
+      "name": "MACPAC Films Ltd.",
+      "price": 44.18,
+      "volume": 1776929.35,
+      "roe_snapshot": 5.6,
+      "roa_snapshot": 2.08,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MACTER",
+      "name": "Macter International Ltd.",
+      "price": 43.76,
+      "volume": 22711.78,
+      "roe_snapshot": 15.82,
+      "roa_snapshot": 8.77,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MARI",
+      "name": "Mari Energies Limited.",
+      "price": 672.22,
+      "volume": 935022.63,
+      "roe_snapshot": 27.0,
+      "roa_snapshot": 18.51,
+      "dividend_yield_snapshot": 4.02
+    },
+    {
+      "ticker": "MEBL",
+      "name": "Meezan Bank Ltd.",
+      "price": 535.67,
+      "volume": 1356003.67,
+      "roe_snapshot": 31.89,
+      "roa_snapshot": 1.85,
+      "dividend_yield_snapshot": 5.23
+    },
+    {
+      "ticker": "MERIT",
+      "name": "Merit Packaging Ltd.",
+      "price": 8.19,
+      "volume": 344147.4,
+      "roe_snapshot": 5.16,
+      "roa_snapshot": 3.08,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MFFL",
+      "name": "Mitchells Fruit Farms Ltd.",
+      "price": 131.5,
+      "volume": 11879.31,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MIRKS",
+      "name": "Mirpurkhas Sugar Mills Ltd.",
+      "price": 28.77,
+      "volume": 91243.79,
+      "roe_snapshot": -8.95,
+      "roa_snapshot": -1.79,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MLCF",
+      "name": "Maple Leaf Cement Factory Ltd. Consolidated",
+      "price": 98.24,
+      "volume": 10226741.11,
+      "roe_snapshot": 12.62,
+      "roa_snapshot": 4.9,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MRNS",
+      "name": "Mehran Sugar Mills Ltd.",
+      "price": 57.77,
+      "volume": 52361.76,
+      "roe_snapshot": 45.6,
+      "roa_snapshot": 29.35,
+      "dividend_yield_snapshot": 9.52
+    },
+    {
+      "ticker": "MSCL",
+      "name": "Metropolitan Steel Corporation Ltd.",
+      "price": 21.64,
+      "volume": 221804.5,
+      "roe_snapshot": -2.27,
+      "roa_snapshot": -2.09,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MSOT",
+      "name": "Masood Textile Mills Ltd.",
+      "price": 123.16,
+      "volume": 100505.01,
+      "roe_snapshot": 3.46,
+      "roa_snapshot": 1.31,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "MTL",
+      "name": "Millat Tractors Ltd. Consolidated",
+      "price": 295.9,
+      "volume": 240355.26,
+      "roe_snapshot": 68.16,
+      "roa_snapshot": 18.13,
+      "dividend_yield_snapshot": 10.14
+    },
+    {
+      "ticker": "MUGHAL",
+      "name": "Mughal Iron & Steels Ind. Ltd.",
+      "price": 57.84,
+      "volume": 1083418.43,
+      "roe_snapshot": 6.87,
+      "roa_snapshot": 2.89,
+      "dividend_yield_snapshot": 3.46
+    },
+    {
+      "ticker": "NCPL",
+      "name": "Nishat Chunian Power Ltd.",
+      "price": 40.3,
+      "volume": 7860212.47,
+      "roe_snapshot": -14.53,
+      "roa_snapshot": -13.87,
+      "dividend_yield_snapshot": 17.37
+    },
+    {
+      "ticker": "NESTLE",
+      "name": "Nestle Pakistan Ltd.",
+      "price": 7114.68,
+      "volume": 499.78,
+      "roe_snapshot": 81.08,
+      "roa_snapshot": 18.37,
+      "dividend_yield_snapshot": 7.83
+    },
+    {
+      "ticker": "NETSOL",
+      "name": "NetSol Technologies Limited",
+      "price": 110.25,
+      "volume": 805837.11,
+      "roe_snapshot": 13.21,
+      "roa_snapshot": 9.48,
+      "dividend_yield_snapshot": 1.36
+    },
+    {
+      "ticker": "NML",
+      "name": "Nishat Mills Ltd. Consolidated",
+      "price": 120.28,
+      "volume": 2060507.53,
+      "roe_snapshot": 7.51,
+      "roa_snapshot": 4.53,
+      "dividend_yield_snapshot": 1.66
+    },
+    {
+      "ticker": "NNAR",
+      "name": "Naya Nazimabad Apartments Reit",
+      "price": 22.0,
+      "volume": 512690.97,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "NOVENTRA",
+      "name": "Noventra Limited (Formerly LOTCHEM)",
+      "price": 24.5,
+      "volume": 6294841.58,
+      "roe_snapshot": 4.75,
+      "roa_snapshot": 2.34,
+      "dividend_yield_snapshot": 20.41
+    },
+    {
+      "ticker": "NRL",
+      "name": "National Refinery Ltd.",
+      "price": 400.8,
+      "volume": 1805267.35,
+      "roe_snapshot": 10.92,
+      "roa_snapshot": 3.71,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "NRSL",
+      "name": "Nimir Resins Ltd.",
+      "price": 35.76,
+      "volume": 487011.8,
+      "roe_snapshot": 12.02,
+      "roa_snapshot": 6.1,
+      "dividend_yield_snapshot": 4.19
+    },
+    {
+      "ticker": "NSRM",
+      "name": "National Silk and Rayon Mills Ltd.",
+      "price": 210.35,
+      "volume": 1679.5,
+      "roe_snapshot": 4.11,
+      "roa_snapshot": 2.93,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "OCTOPUS",
+      "name": "Octopus Digital Limited",
+      "price": 22.73,
+      "volume": 425436.14,
+      "roe_snapshot": 3.08,
+      "roa_snapshot": 2.64,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "OGDC",
+      "name": "Oil & Gas Development Company Ltd.",
+      "price": 279.12,
+      "volume": 4514748.27,
+      "roe_snapshot": 15.95,
+      "roa_snapshot": 13.08,
+      "dividend_yield_snapshot": 6.09
+    },
+    {
+      "ticker": "OLPM",
+      "name": "OLP Modaraba(Formerly ORIX Modaraba",
+      "price": 25.8,
+      "volume": 35795.18,
+      "roe_snapshot": 11.69,
+      "roa_snapshot": 1.9,
+      "dividend_yield_snapshot": 9.69
+    },
+    {
+      "ticker": "ORM",
+      "name": "Orient Rental Modaraba",
+      "price": 13.89,
+      "volume": 284649.11,
+      "roe_snapshot": 6.94,
+      "roa_snapshot": 4.21,
+      "dividend_yield_snapshot": 8.64
+    },
+    {
+      "ticker": "OTSU",
+      "name": "Otsuka Pakistan Ltd.",
+      "price": 458.69,
+      "volume": 14791.39,
+      "roe_snapshot": 40.67,
+      "roa_snapshot": 15.62,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PAEL",
+      "name": "Pak Elektron Ltd.",
+      "price": 28.25,
+      "volume": 8461195.02,
+      "roe_snapshot": 7.78,
+      "roa_snapshot": 4.4,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PAKD",
+      "name": "Pak Datacom Ltd.",
+      "price": 109.0,
+      "volume": 23702.3,
+      "roe_snapshot": 10.25,
+      "roa_snapshot": 7.27,
+      "dividend_yield_snapshot": 5.5
+    },
+    {
+      "ticker": "PAKOXY",
+      "name": "Pakistan Oxygen Ltd.",
+      "price": 350.0,
+      "volume": 12893.45,
+      "roe_snapshot": 14.23,
+      "roa_snapshot": 8.1,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PAKQATAR",
+      "name": "Pak Qatar Family Takaful Limited",
+      "price": 15.38,
+      "volume": 1316961.98,
+      "roe_snapshot": 8.69,
+      "roa_snapshot": 7.11,
+      "dividend_yield_snapshot": 6.5
+    },
+    {
+      "ticker": "PIBTL",
+      "name": "Pakistan International Bulk Terminal Ltd.",
+      "price": 12.15,
+      "volume": 16361317.27,
+      "roe_snapshot": 17.9,
+      "roa_snapshot": 10.94,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PICT",
+      "name": "Pakistan International Container",
+      "price": 42.27,
+      "volume": 368349.86,
+      "roe_snapshot": -10.26,
+      "roa_snapshot": -3.46,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PIM",
+      "name": "Popular Islamic Modaraba",
+      "price": 113.81,
+      "volume": 22832.9,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.62
+    },
+    {
+      "ticker": "PIOC",
+      "name": "Pioneer Cement Ltd.",
+      "price": 255.79,
+      "volume": 376160.73,
+      "roe_snapshot": 13.32,
+      "roa_snapshot": 8.3,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PKGS",
+      "name": "Packages Ltd. Consolidated",
+      "price": 632.35,
+      "volume": 13801.94,
+      "roe_snapshot": -2.14,
+      "roa_snapshot": -0.69,
+      "dividend_yield_snapshot": 2.53
+    },
+    {
+      "ticker": "POML",
+      "name": "Punjab Oil Mills Ltd.",
+      "price": 205.64,
+      "volume": 7897.33,
+      "roe_snapshot": -1.43,
+      "roa_snapshot": -0.86,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "POWER",
+      "name": "Power Cement Ltd.",
+      "price": 19.66,
+      "volume": 2215048.35,
+      "roe_snapshot": 15.76,
+      "roa_snapshot": 7.98,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PPL",
+      "name": "Pakistan Petroleum Ltd.",
+      "price": 199.51,
+      "volume": 5904469.06,
+      "roe_snapshot": 13.04,
+      "roa_snapshot": 9.93,
+      "dividend_yield_snapshot": 3.76
+    },
+    {
+      "ticker": "PPP",
+      "name": "Pakistan Paper Prouducts Ltd.",
+      "price": 145.14,
+      "volume": 36805.53,
+      "roe_snapshot": 8.85,
+      "roa_snapshot": 6.94,
+      "dividend_yield_snapshot": 5.51
+    },
+    {
+      "ticker": "PQGTL",
+      "name": "Pak Qatar General Takaful Limited",
+      "price": 11.55,
+      "volume": 961535.53,
+      "roe_snapshot": 13.35,
+      "roa_snapshot": 8.68,
+      "dividend_yield_snapshot": 8.66
+    },
+    {
+      "ticker": "PREMA",
+      "name": "At-Tahur Ltd.",
+      "price": 29.5,
+      "volume": 2139255.57,
+      "roe_snapshot": 11.81,
+      "roa_snapshot": 7.83,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PRL",
+      "name": "Pakistan Refinery Ltd.",
+      "price": 72.29,
+      "volume": 15123740.39,
+      "roe_snapshot": 36.89,
+      "roa_snapshot": 12.07,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PSO",
+      "name": "Pakistan State Oil Company Ltd. Consolidated",
+      "price": 342.24,
+      "volume": 2651293.33,
+      "roe_snapshot": 8.78,
+      "roa_snapshot": 2.34,
+      "dividend_yield_snapshot": 2.92
+    },
+    {
+      "ticker": "PSYL",
+      "name": "Pakistan Synthetic Ltd.",
+      "price": 271.52,
+      "volume": 8832.09,
+      "roe_snapshot": 14.92,
+      "roa_snapshot": 6.41,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "PTL",
+      "name": "Panther Tyres Ltd.",
+      "price": 47.58,
+      "volume": 188487.48,
+      "roe_snapshot": 13.89,
+      "roa_snapshot": 4.94,
+      "dividend_yield_snapshot": 8.41
+    },
+    {
+      "ticker": "QTECH",
+      "name": "Quantum Data Technologies Ltd. (formerly Chakwal S",
+      "price": 32.69,
+      "volume": 1000919.09,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "QUET",
+      "name": "Quetta Textile Mills Ltd. (NON-COMPLIANT)",
+      "price": 19.55,
+      "volume": 29657.49,
+      "roe_snapshot": -100.65,
+      "roa_snapshot": -11.54,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "QUICE",
+      "name": "Quice Food Industries Ltd.",
+      "price": 25.89,
+      "volume": 1849985.0,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "REWM",
+      "name": "Reliance Weaving Mills Ltd.",
+      "price": 162.72,
+      "volume": 1151.42,
+      "roe_snapshot": 6.73,
+      "roa_snapshot": 2.01,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "RMPL",
+      "name": "Rafhan Maize Products Co. Ltd.",
+      "price": 8375.83,
+      "volume": 125.69,
+      "roe_snapshot": 22.41,
+      "roa_snapshot": 11.04,
+      "dividend_yield_snapshot": 5.73
+    },
+    {
+      "ticker": "RPL",
+      "name": "Roshan Packages Ltd.",
+      "price": 15.59,
+      "volume": 592231.77,
+      "roe_snapshot": 1.84,
+      "roa_snapshot": 1.12,
+      "dividend_yield_snapshot": 6.41
+    },
+    {
+      "ticker": "RUPL",
+      "name": "Rupali Polyester Ltd.",
+      "price": 25.8,
+      "volume": 30611.84,
+      "roe_snapshot": -3.29,
+      "roa_snapshot": -1.59,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SANSM",
+      "name": "Sanghar Sugar Mills Ltd.",
+      "price": 131.44,
+      "volume": 2289.24,
+      "roe_snapshot": 4.57,
+      "roa_snapshot": 2.37,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SAPT",
+      "name": "Sapphire Textile Mills Ltd.",
+      "price": 1578.37,
+      "volume": 100.2,
+      "roe_snapshot": 12.83,
+      "roa_snapshot": 6.21,
+      "dividend_yield_snapshot": 1.27
+    },
+    {
+      "ticker": "SARC",
+      "name": "Sardar Chemical Industries Ltd.",
+      "price": 71.0,
+      "volume": 28031.98,
+      "roe_snapshot": 13.23,
+      "roa_snapshot": 9.77,
+      "dividend_yield_snapshot": 2.11
+    },
+    {
+      "ticker": "SASML",
+      "name": "Sindh Abadgars Sugar Mills Ltd.",
+      "price": 260.0,
+      "volume": 753.3,
+      "roe_snapshot": 4.41,
+      "roa_snapshot": 2.1,
+      "dividend_yield_snapshot": 0.77
+    },
+    {
+      "ticker": "SAZEW",
+      "name": "Sazgar Engineering Works Ltd.",
+      "price": 1260.67,
+      "volume": 279130.61,
+      "roe_snapshot": 54.87,
+      "roa_snapshot": 28.91,
+      "dividend_yield_snapshot": 5.55
+    },
+    {
+      "ticker": "SEARL",
+      "name": "The Searle Company Ltd. Consolidated",
+      "price": 73.22,
+      "volume": 3231702.26,
+      "roe_snapshot": -4.25,
+      "roa_snapshot": -2.86,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SEL",
+      "name": "Sitara Energy Ltd.",
+      "price": 30.0,
+      "volume": 41068.46,
+      "roe_snapshot": 2.64,
+      "roa_snapshot": 1.39,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SERT",
+      "name": "Service Industries Textiles Ltd.",
+      "price": 34.08,
+      "volume": 81235.43,
+      "roe_snapshot": -12.28,
+      "roa_snapshot": -6.53,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SGF",
+      "name": "Service Global Footwear Ltd.",
+      "price": 101.32,
+      "volume": 473737.87,
+      "roe_snapshot": 23.05,
+      "roa_snapshot": 9.36,
+      "dividend_yield_snapshot": 1.97
+    },
+    {
+      "ticker": "SHDT",
+      "name": "Shadab Textile Mills Ltd.",
+      "price": 41.18,
+      "volume": 103848.59,
+      "roe_snapshot": 12.26,
+      "roa_snapshot": 6.66,
+      "dividend_yield_snapshot": 3.04
+    },
+    {
+      "ticker": "SHEZ",
+      "name": "Shezan International Ltd.",
+      "price": 295.84,
+      "volume": 6683.89,
+      "roe_snapshot": 10.35,
+      "roa_snapshot": 3.88,
+      "dividend_yield_snapshot": 2.37
+    },
+    {
+      "ticker": "SHFA",
+      "name": "Shifa International Hospitals Ltd.",
+      "price": 432.43,
+      "volume": 21211.39,
+      "roe_snapshot": 16.1,
+      "roa_snapshot": 11.17,
+      "dividend_yield_snapshot": 1.16
+    },
+    {
+      "ticker": "SHSML",
+      "name": "Shahmurad Sugar Mills Ltd.",
+      "price": 334.89,
+      "volume": 4919.49,
+      "roe_snapshot": 7.39,
+      "roa_snapshot": 3.99,
+      "dividend_yield_snapshot": 5.97
+    },
+    {
+      "ticker": "SIEM",
+      "name": "Siemens Pakistan Engineering Co. Ltd.",
+      "price": 1558.63,
+      "volume": 657.18,
+      "roe_snapshot": -37.95,
+      "roa_snapshot": -6.5,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SINDM",
+      "name": "Sindh Modaraba",
+      "price": 53.25,
+      "volume": 79692.1,
+      "roe_snapshot": 5.22,
+      "roa_snapshot": 4.95,
+      "dividend_yield_snapshot": 2.63
+    },
+    {
+      "ticker": "SITC",
+      "name": "Sitara Chemical Industries Ltd.",
+      "price": 493.99,
+      "volume": 6146.3,
+      "roe_snapshot": 7.09,
+      "roa_snapshot": 2.83,
+      "dividend_yield_snapshot": 2.63
+    },
+    {
+      "ticker": "SLGL",
+      "name": "Secure Logistics-Trax Group Limited (Consolidated)",
+      "price": 14.73,
+      "volume": 2752078.99,
+      "roe_snapshot": 11.25,
+      "roa_snapshot": 8.59,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SLM",
+      "name": "Service Long March Tyres Limited",
+      "price": 20.14,
+      "volume": 4800280.87,
+      "roe_snapshot": 29.58,
+      "roa_snapshot": 17.33,
+      "dividend_yield_snapshot": 4.12
+    },
+    {
+      "ticker": "SMCPL",
+      "name": "Safe Mix Concrete Ltd.",
+      "price": 47.0,
+      "volume": 44642.68,
+      "roe_snapshot": 25.28,
+      "roa_snapshot": 9.4,
+      "dividend_yield_snapshot": 6.38
+    },
+    {
+      "ticker": "SML",
+      "name": "Shakerganj Ltd. (NON-COMPLIANT)",
+      "price": 84.34,
+      "volume": 2444.64,
+      "roe_snapshot": -35.39,
+      "roa_snapshot": -13.38,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SNAI",
+      "name": "Sana Industries Ltd.",
+      "price": 34.57,
+      "volume": 12545.02,
+      "roe_snapshot": 3.97,
+      "roa_snapshot": 1.29,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SNGP",
+      "name": "Sui Northern Gas Pipelines Ltd.",
+      "price": 79.66,
+      "volume": 2664527.19,
+      "roe_snapshot": 20.65,
+      "roa_snapshot": 0.87,
+      "dividend_yield_snapshot": 3.77
+    },
+    {
+      "ticker": "SOYASUP",
+      "name": "Agro Processors & Atmospheric Gases Ltd",
+      "price": 25.71,
+      "volume": 453845.06,
+      "roe_snapshot": 19.73,
+      "roa_snapshot": 10.47,
+      "dividend_yield_snapshot": 1.94
+    },
+    {
+      "ticker": "SPEL",
+      "name": "SPEL Ltd.",
+      "price": 42.22,
+      "volume": 861021.17,
+      "roe_snapshot": 15.53,
+      "roa_snapshot": 11.61,
+      "dividend_yield_snapshot": 2.37
+    },
+    {
+      "ticker": "SPL",
+      "name": "Sitara Peroxide Ltd. (NON-COMPLIANT)",
+      "price": 41.52,
+      "volume": 73130.82,
+      "roe_snapshot": 12.97,
+      "roa_snapshot": 5.89,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SPSL",
+      "name": "Sitara Petroleum Service Limited",
+      "price": 11.52,
+      "volume": 7645760.59,
+      "roe_snapshot": 27.64,
+      "roa_snapshot": 18.26,
+      "dividend_yield_snapshot": 8.68
+    },
+    {
+      "ticker": "SRR",
+      "name": "Signature Residency Reit",
+      "price": 17.91,
+      "volume": 183805.86,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 2.79
+    },
+    {
+      "ticker": "SRVI",
+      "name": "Service Industries Ltd.",
+      "price": 162.86,
+      "volume": 41844.72,
+      "roe_snapshot": 8.36,
+      "roa_snapshot": 3.13,
+      "dividend_yield_snapshot": 1.07
+    },
+    {
+      "ticker": "SSGC",
+      "name": "Sui Southern Gas Company Ltd.",
+      "price": 22.87,
+      "volume": 8665350.43,
+      "roe_snapshot": 32.52,
+      "roa_snapshot": 0.24,
+      "dividend_yield_snapshot": 2.19
+    },
+    {
+      "ticker": "SSML",
+      "name": "Saritow Spinning Mills Ltd. (NON-COMPLIANT)",
+      "price": 29.32,
+      "volume": 19314.98,
+      "roe_snapshot": -64.75,
+      "roa_snapshot": -6.41,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "SSOM",
+      "name": "S. S. Oil Mills Ltd.",
+      "price": 749.71,
+      "volume": 49801.78,
+      "roe_snapshot": 11.54,
+      "roa_snapshot": 7.02,
+      "dividend_yield_snapshot": 0.67
+    },
+    {
+      "ticker": "STCL",
+      "name": "Shabbir Tiles & Ceramics Ltd.",
+      "price": 8.5,
+      "volume": 433232.27,
+      "roe_snapshot": -43.44,
+      "roa_snapshot": -8.48,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "STJT",
+      "name": "Shahtaj Textile Ltd.",
+      "price": 103.03,
+      "volume": 1300.57,
+      "roe_snapshot": 7.63,
+      "roa_snapshot": 4.17,
+      "dividend_yield_snapshot": 11.16
+    },
+    {
+      "ticker": "STL",
+      "name": "Supernet Technologies Ltd. (Formerly Hallmark Co.)",
+      "price": 22.63,
+      "volume": 798352.92,
+      "roe_snapshot": 16.79,
+      "roa_snapshot": 6.0,
+      "dividend_yield_snapshot": 1.1
+    },
+    {
+      "ticker": "STYLERS",
+      "name": "Stylers International Limited",
+      "price": 48.95,
+      "volume": 13359.4,
+      "roe_snapshot": 9.29,
+      "roa_snapshot": 6.34,
+      "dividend_yield_snapshot": 2.04
+    },
+    {
+      "ticker": "SURC",
+      "name": "Suraj Cotton Mills Ltd.",
+      "price": 129.01,
+      "volume": 20487.03,
+      "roe_snapshot": 8.26,
+      "roa_snapshot": 4.6,
+      "dividend_yield_snapshot": 3.88
+    },
+    {
+      "ticker": "SYM",
+      "name": "Symmetry Group Ltd. Consolidated",
+      "price": 9.23,
+      "volume": 2047556.69,
+      "roe_snapshot": 9.14,
+      "roa_snapshot": 6.61,
+      "dividend_yield_snapshot": 1.08
+    },
+    {
+      "ticker": "SYS",
+      "name": "Systems Ltd. Consolidated",
+      "price": 114.04,
+      "volume": 2078585.91,
+      "roe_snapshot": 19.99,
+      "roa_snapshot": 15.41,
+      "dividend_yield_snapshot": 1.75
+    },
+    {
+      "ticker": "SZTM",
+      "name": "Shahzad Textile Mills Ltd.",
+      "price": 140.47,
+      "volume": 43421.98,
+      "roe_snapshot": 6.65,
+      "roa_snapshot": 3.86,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TATM",
+      "name": "Tata Textile Mills Ltd.Merger Island Salfi Textil",
+      "price": 112.48,
+      "volume": 159871.75,
+      "roe_snapshot": 13.25,
+      "roa_snapshot": 6.55,
+      "dividend_yield_snapshot": 4.45
+    },
+    {
+      "ticker": "TCORP",
+      "name": "Tariq Corporation Ltd.(Hussein Sugar)",
+      "price": 19.64,
+      "volume": 121563.44,
+      "roe_snapshot": 0.95,
+      "roa_snapshot": 0.43,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TELE",
+      "name": "Telecard Ltd. Consolidated",
+      "price": 6.42,
+      "volume": 6498415.76,
+      "roe_snapshot": 2.96,
+      "roa_snapshot": 1.58,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TGL",
+      "name": "Tariq Glass Industries Ltd.",
+      "price": 183.16,
+      "volume": 185747.69,
+      "roe_snapshot": 14.86,
+      "roa_snapshot": 12.78,
+      "dividend_yield_snapshot": 2.73
+    },
+    {
+      "ticker": "THCCL",
+      "name": "Thatta Cement Company Ltd.",
+      "price": 68.73,
+      "volume": 3613582.27,
+      "roe_snapshot": 38.17,
+      "roa_snapshot": 26.87,
+      "dividend_yield_snapshot": 0.29
+    },
+    {
+      "ticker": "TICL",
+      "name": "Thal Industries Corporation Ltd.",
+      "price": 895.97,
+      "volume": 1758.82,
+      "roe_snapshot": 19.37,
+      "roa_snapshot": 12.38,
+      "dividend_yield_snapshot": 1.12
+    },
+    {
+      "ticker": "TISL",
+      "name": "Tasdeeq Information Services Limited",
+      "price": 5.22,
+      "volume": 25940159.78,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TOMCL",
+      "name": "The Organic Meat Company Ltd.",
+      "price": 27.47,
+      "volume": 2332411.23,
+      "roe_snapshot": 2.21,
+      "roa_snapshot": 1.95,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TOWL",
+      "name": "Towellers Ltd.",
+      "price": 122.23,
+      "volume": 64307.67,
+      "roe_snapshot": 3.23,
+      "roa_snapshot": 2.31,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TPLP",
+      "name": "TPL Properties Ltd.",
+      "price": 10.25,
+      "volume": 13462632.72,
+      "roe_snapshot": -68.07,
+      "roa_snapshot": -47.96,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TPLRF1",
+      "name": "TPL REIT Fund I",
+      "price": 7.97,
+      "volume": 4786676.13,
+      "roe_snapshot": 2.26,
+      "roa_snapshot": 2.08,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "TREET",
+      "name": "Treet Corporation Ltd. Consolidated",
+      "price": 23.93,
+      "volume": 5183781.42,
+      "roe_snapshot": 7.44,
+      "roa_snapshot": 2.82,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "UBDL",
+      "name": "United Brands Ltd.",
+      "price": 27.8,
+      "volume": 37477.26,
+      "roe_snapshot": 23.08,
+      "roa_snapshot": -21.51,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "UDLI",
+      "name": "UDL International Limited",
+      "price": 15.49,
+      "volume": 283060.35,
+      "roe_snapshot": 5.71,
+      "roa_snapshot": 5.39,
+      "dividend_yield_snapshot": 8.07
+    },
+    {
+      "ticker": "UDPL",
+      "name": "United Distributors Pakistan Ltd.",
+      "price": 96.69,
+      "volume": 18266.58,
+      "roe_snapshot": 104.96,
+      "roa_snapshot": 40.39,
+      "dividend_yield_snapshot": 20.17
+    },
+    {
+      "ticker": "UPFL",
+      "name": "Unilever Pakistan Foods Ltd.",
+      "price": 26100.0,
+      "volume": 66.55,
+      "roe_snapshot": 93.39,
+      "roa_snapshot": 32.02,
+      "dividend_yield_snapshot": 6.33
+    },
+    {
+      "ticker": "WAFI",
+      "name": "Wafi Energy Pakistan Limited (Shell Pakistan Ltd)",
+      "price": 158.85,
+      "volume": 127532.39,
+      "roe_snapshot": 14.29,
+      "roa_snapshot": 3.04,
+      "dividend_yield_snapshot": 4.41
+    },
+    {
+      "ticker": "WAHDAT",
+      "name": "Wahdat Poultry Farm Limited",
+      "price": 13.05,
+      "volume": 1033709.57,
+      "roe_snapshot": 11.42,
+      "roa_snapshot": 8.17,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "WAHN",
+      "name": "Wah-Nobel Chemicals Ltd.",
+      "price": 228.39,
+      "volume": 9746.75,
+      "roe_snapshot": 14.96,
+      "roa_snapshot": 12.86,
+      "dividend_yield_snapshot": 2.19
+    },
+    {
+      "ticker": "WASL",
+      "name": "Wasl Mobility Modaraba Formerly (PMI)",
+      "price": 6.27,
+      "volume": 2395112.06,
+      "roe_snapshot": 4.05,
+      "roa_snapshot": 2.76,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "WAVES",
+      "name": "Waves Corporation Ltd. Consolidated",
+      "price": 8.07,
+      "volume": 3258227.65,
+      "roe_snapshot": 3.83,
+      "roa_snapshot": 2.06,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "WAVESAPP",
+      "name": "Waves Home Appliances Ltd. (Formerly SMTM)",
+      "price": 6.15,
+      "volume": 4754598.97,
+      "roe_snapshot": 2.34,
+      "roa_snapshot": 0.97,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ZAHID",
+      "name": "Zahidjee Textile Mills Ltd.",
+      "price": 64.26,
+      "volume": 44809.3,
+      "roe_snapshot": 5.89,
+      "roa_snapshot": 3.73,
+      "dividend_yield_snapshot": 0.0
+    },
+    {
+      "ticker": "ZAL",
+      "name": "Zarea Limited",
+      "price": 27.41,
+      "volume": 1775609.06,
+      "roe_snapshot": 40.66,
+      "roa_snapshot": 28.86,
+      "dividend_yield_snapshot": 3.65
+    },
+    {
+      "ticker": "ZIL",
+      "name": "ZIL Ltd.",
+      "price": 347.11,
+      "volume": 1798.66,
+      "roe_snapshot": 3.61,
+      "roa_snapshot": 1.52,
+      "dividend_yield_snapshot": 0.72
+    },
+    {
+      "ticker": "ZTL",
+      "name": "Zephyr Textile Ltd.",
+      "price": 15.38,
+      "volume": 283514.32,
+      "roe_snapshot": 0.0,
+      "roa_snapshot": 0.0,
+      "dividend_yield_snapshot": 0.0
+    }
+  ]
+}

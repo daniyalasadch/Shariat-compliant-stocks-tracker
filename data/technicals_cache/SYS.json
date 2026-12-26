@@ -1,0 +1,18 @@
+{
+  "ticker": "SYS",
+  "as_of": "2026-12-24",
+  "last_price": 114.04,
+  "sma50": 114.20020000000001,
+  "sma200": 130.95876,
+  "rsi14": 44.66052904998854,
+  "macd": 0.2456053760299568,
+  "macd_signal": 0.7069268297203102,
+  "macd_hist": -0.4613214536903534,
+  "support_daily_20d": 109.5,
+  "resistance_daily_20d": 121.83,
+  "support_daily_60d": 105.05,
+  "resistance_daily_60d": 121.83,
+  "support_weekly_26w": 105.05,
+  "resistance_weekly_26w": 150.85,
+  "volume_trend_10d": 0.34784811216354017
+}

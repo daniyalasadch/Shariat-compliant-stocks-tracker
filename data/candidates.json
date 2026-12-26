@@ -1,0 +1,595 @@
+{
+  "generated_at": "2026-11-30",
+  "universe_size": 301,
+  "snapshot_coverage": 260,
+  "skipped_no_snapshot": [
+    "ANTM",
+    "ARCTM",
+    "ASHT",
+    "AWTX",
+    "BAFS",
+    "BFMOD",
+    "DBSL",
+    "DFSM",
+    "DINT",
+    "DMC",
+    "EEFT",
+    "ELCM",
+    "FCONM",
+    "FECM",
+    "FFLM",
+    "FIL",
+    "FIM",
+    "FNBM",
+    "GFCL",
+    "GFIL",
+    "GIL",
+    "HAEL",
+    "HATM",
+    "ICCI",
+    "JUBS",
+    "KHYT",
+    "KPUS",
+    "KSTM",
+    "LOTCHEM",
+    "MASTER",
+    "MUBT",
+    "MWMP",
+    "NCML",
+    "OML",
+    "PASL",
+    "PECO",
+    "REDCO",
+    "RUBY",
+    "SGABL",
+    "SHCM",
+    "SKRS",
+    "SUHJ",
+    "SWL",
+    "TRSM",
+    "UCAPM"
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "ticker": "OGDC",
+      "name": "Oil &amp; Gas Development Co. Ltd",
+      "sector": null,
+      "price": 279.12,
+      "volume": 4514748.27,
+      "traded_value": 1260156537.1223998,
+      "change_pct": null
+    },
+    {
+      "ticker": "PPL",
+      "name": "Pakistan Petroleum Limited",
+      "sector": null,
+      "price": 199.51,
+      "volume": 5904469.06,
+      "traded_value": 1178000622.1606,
+      "change_pct": null
+    },
+    {
+      "ticker": "PRL",
+      "name": "Pakistan Refinery Ltd",
+      "sector": null,
+      "price": 72.29,
+      "volume": 15123740.39,
+      "traded_value": 1093295192.7931,
+      "change_pct": null
+    },
+    {
+      "ticker": "MLCF",
+      "name": "Maple Leaf Cement Factory",
+      "sector": null,
+      "price": 98.24,
+      "volume": 10226741.11,
+      "traded_value": 1004675046.6463999,
+      "change_pct": null
+    },
+    {
+      "ticker": "FFC",
+      "name": "Fauji Fertilizer Company Ltd * **",
+      "sector": null,
+      "price": 575.4,
+      "volume": 1713492.51,
+      "traded_value": 985943590.254,
+      "change_pct": null
+    },
+    {
+      "ticker": "PSO",
+      "name": "Pakistan State Oil Co. Ltd",
+      "sector": null,
+      "price": 342.24,
+      "volume": 2651293.33,
+      "traded_value": 907378629.2592001,
+      "change_pct": null
+    },
+    {
+      "ticker": "HUBC",
+      "name": "Hub Power Company Ltd #",
+      "sector": null,
+      "price": 207.3,
+      "volume": 4257988.12,
+      "traded_value": 882680937.276,
+      "change_pct": null
+    },
+    {
+      "ticker": "DGKC",
+      "name": "D.G. Khan Cement Co. Ltd",
+      "sector": null,
+      "price": 191.02,
+      "volume": 4048002.14,
+      "traded_value": 773249368.7828001,
+      "change_pct": null
+    },
+    {
+      "ticker": "ENGROH",
+      "name": "Engro Holdings Limited (Dawood Hercules Corporation) *",
+      "sector": null,
+      "price": 296.91,
+      "volume": 2540830.22,
+      "traded_value": 754397900.6202002,
+      "change_pct": null
+    },
+    {
+      "ticker": "LUCK",
+      "name": "Lucky Cement Ltd",
+      "sector": null,
+      "price": 402.33,
+      "volume": 1813348.01,
+      "traded_value": 729564304.8633,
+      "change_pct": null
+    },
+    {
+      "ticker": "MEBL",
+      "name": "Meezan Bank Ltd **",
+      "sector": null,
+      "price": 535.67,
+      "volume": 1356003.67,
+      "traded_value": 726370485.9088999,
+      "change_pct": null
+    },
+    {
+      "ticker": "NRL",
+      "name": "National Refinery Ltd",
+      "sector": null,
+      "price": 400.8,
+      "volume": 1805267.35,
+      "traded_value": 723551153.8800001,
+      "change_pct": null
+    },
+    {
+      "ticker": "ATRL",
+      "name": "Attock Refinery Ltd",
+      "sector": null,
+      "price": 826.0,
+      "volume": 857558.17,
+      "traded_value": 708343048.4200001,
+      "change_pct": null
+    },
+    {
+      "ticker": "MARI",
+      "name": "Mari Energies Ltd",
+      "sector": null,
+      "price": 672.22,
+      "volume": 935022.63,
+      "traded_value": 628540912.3386,
+      "change_pct": null
+    },
+    {
+      "ticker": "CNERGY",
+      "name": "Cnergyico PK Limited",
+      "sector": null,
+      "price": 10.33,
+      "volume": 51270656.04,
+      "traded_value": 529625876.8932,
+      "change_pct": null
+    },
+    {
+      "ticker": "FCCL",
+      "name": "Fauji Cement Co. Ltd",
+      "sector": null,
+      "price": 57.36,
+      "volume": 7160543.14,
+      "traded_value": 410728754.5104,
+      "change_pct": null
+    },
+    {
+      "ticker": "SAZEW",
+      "name": "Sazgar Engineering Works",
+      "sector": null,
+      "price": 1260.67,
+      "volume": 279130.61,
+      "traded_value": 351891586.1087,
+      "change_pct": null
+    },
+    {
+      "ticker": "EFERT",
+      "name": "Engro Fertilizers Ltd *",
+      "sector": null,
+      "price": 224.02,
+      "volume": 1484878.15,
+      "traded_value": 332642403.163,
+      "change_pct": null
+    },
+    {
+      "ticker": "NCPL",
+      "name": "Nishat Chunian Power Ltd",
+      "sector": null,
+      "price": 40.3,
+      "volume": 7860212.47,
+      "traded_value": 316766562.54099995,
+      "change_pct": null
+    },
+    {
+      "ticker": "GHNI",
+      "name": "Ghandhara Industries Ltd",
+      "sector": null,
+      "price": 1098.38,
+      "volume": 273401.85,
+      "traded_value": 300299124.003,
+      "change_pct": null
+    },
+    {
+      "ticker": "GAL",
+      "name": "Ghandhara Automobiles Ltd (Ghandhara Nissan Ltd)",
+      "sector": null,
+      "price": 496.06,
+      "volume": 557463.45,
+      "traded_value": 276535319.00699997,
+      "change_pct": null
+    },
+    {
+      "ticker": "THCCL",
+      "name": "Thatta Cement Company",
+      "sector": null,
+      "price": 68.73,
+      "volume": 3613582.27,
+      "traded_value": 248361509.4171,
+      "change_pct": null
+    },
+    {
+      "ticker": "NML",
+      "name": "Nishat Mills Ltd",
+      "sector": null,
+      "price": 120.28,
+      "volume": 2060507.53,
+      "traded_value": 247837845.7084,
+      "change_pct": null
+    },
+    {
+      "ticker": "PAEL",
+      "name": "Pak Elektron Ltd *",
+      "sector": null,
+      "price": 28.25,
+      "volume": 8461195.02,
+      "traded_value": 239028759.315,
+      "change_pct": null
+    },
+    {
+      "ticker": "SYS",
+      "name": "Systems Limited *",
+      "sector": null,
+      "price": 114.04,
+      "volume": 2078585.91,
+      "traded_value": 237041937.1764,
+      "change_pct": null
+    },
+    {
+      "ticker": "SEARL",
+      "name": "Searle Company Ltd",
+      "sector": null,
+      "price": 73.22,
+      "volume": 3231702.26,
+      "traded_value": 236625239.47719997,
+      "change_pct": null
+    },
+    {
+      "ticker": "SNGP",
+      "name": "Sui Northern Gas Pipelines Ltd ^",
+      "sector": null,
+      "price": 79.66,
+      "volume": 2664527.19,
+      "traded_value": 212256235.9554,
+      "change_pct": null
+    },
+    {
+      "ticker": "PIBTL",
+      "name": "Pakistan International Bulk Terminal Ltd",
+      "sector": null,
+      "price": 12.15,
+      "volume": 16361317.27,
+      "traded_value": 198790004.8305,
+      "change_pct": null
+    },
+    {
+      "ticker": "SSGC",
+      "name": "Sui Southern Gas Co. Ltd ^",
+      "sector": null,
+      "price": 22.87,
+      "volume": 8665350.43,
+      "traded_value": 198176564.3341,
+      "change_pct": null
+    },
+    {
+      "ticker": "FATIMA",
+      "name": "Fatima Fertilizer Co. Ltd *",
+      "sector": null,
+      "price": 146.87,
+      "volume": 1213799.7,
+      "traded_value": 178270761.939,
+      "change_pct": null
+    },
+    {
+      "ticker": "FCEPL",
+      "name": "Frieslandcampina Engro Pakistan Limited *",
+      "sector": null,
+      "price": 143.2,
+      "volume": 1212368.5,
+      "traded_value": 173611169.2,
+      "change_pct": null
+    },
+    {
+      "ticker": "JVDC",
+      "name": "Javedan Corporation Ltd",
+      "sector": null,
+      "price": 131.57,
+      "volume": 1153419.81,
+      "traded_value": 151755444.4017,
+      "change_pct": null
+    },
+    {
+      "ticker": "TISL",
+      "name": "Tasdeeq Information Services Limited *",
+      "sector": null,
+      "price": 5.22,
+      "volume": 25940159.78,
+      "traded_value": 135407634.0516,
+      "change_pct": null
+    },
+    {
+      "ticker": "TREET",
+      "name": "Treet Corporation Ltd",
+      "sector": null,
+      "price": 23.93,
+      "volume": 5183781.42,
+      "traded_value": 124047889.38059999,
+      "change_pct": null
+    },
+    {
+      "ticker": "FABL",
+      "name": "Faysal Bank Ltd **",
+      "sector": null,
+      "price": 90.86,
+      "volume": 1122150.22,
+      "traded_value": 101958568.9892,
+      "change_pct": null
+    },
+    {
+      "ticker": "HCAR",
+      "name": "Honda Atlas Cars (Pakistan) Ltd",
+      "sector": null,
+      "price": 188.17,
+      "volume": 541276.56,
+      "traded_value": 101852010.2952,
+      "change_pct": null
+    },
+    {
+      "ticker": "GCIL",
+      "name": "Ghani Chemical Industries Ltd",
+      "sector": null,
+      "price": 30.31,
+      "volume": 3199820.62,
+      "traded_value": 96986562.9922,
+      "change_pct": null
+    },
+    {
+      "ticker": "SLM",
+      "name": "Service Long March Tyres Limited",
+      "sector": null,
+      "price": 20.14,
+      "volume": 4800280.87,
+      "traded_value": 96677656.7218,
+      "change_pct": null
+    },
+    {
+      "ticker": "PIOC",
+      "name": "Pioneer Cement Ltd",
+      "sector": null,
+      "price": 255.79,
+      "volume": 376160.73,
+      "traded_value": 96218153.1267,
+      "change_pct": null
+    },
+    {
+      "ticker": "FFL",
+      "name": "Fauji Foods Ltd *",
+      "sector": null,
+      "price": 14.06,
+      "volume": 6418912.22,
+      "traded_value": 90249905.8132,
+      "change_pct": null
+    },
+    {
+      "ticker": "NETSOL",
+      "name": "Netsol Technologies Ltd ##",
+      "sector": null,
+      "price": 110.25,
+      "volume": 805837.11,
+      "traded_value": 88843541.3775,
+      "change_pct": null
+    },
+    {
+      "ticker": "SPSL",
+      "name": "Sitara Petroleum Service Limited",
+      "sector": null,
+      "price": 11.52,
+      "volume": 7645760.59,
+      "traded_value": 88079161.99679999,
+      "change_pct": null
+    },
+    {
+      "ticker": "CPHL",
+      "name": "Citi Pharma Limited",
+      "sector": null,
+      "price": 59.96,
+      "volume": 1420066.96,
+      "traded_value": 85147214.9216,
+      "change_pct": null
+    },
+    {
+      "ticker": "GLAXO",
+      "name": "GlaxoSmithKline Pakistan *",
+      "sector": null,
+      "price": 327.93,
+      "volume": 255789.53,
+      "traded_value": 83881060.5729,
+      "change_pct": null
+    },
+    {
+      "ticker": "ILP",
+      "name": "Interloop Limited",
+      "sector": null,
+      "price": 97.99,
+      "volume": 806841.49,
+      "traded_value": 79062397.60509999,
+      "change_pct": null
+    },
+    {
+      "ticker": "CHCC",
+      "name": "Cherat Cement Co. Ltd",
+      "sector": null,
+      "price": 280.5,
+      "volume": 280304.63,
+      "traded_value": 78625448.715,
+      "change_pct": null
+    },
+    {
+      "ticker": "MACFL",
+      "name": "MACPAC Films Ltd",
+      "sector": null,
+      "price": 44.18,
+      "volume": 1776929.35,
+      "traded_value": 78504738.683,
+      "change_pct": null
+    },
+    {
+      "ticker": "AGP",
+      "name": "AGP Limited *",
+      "sector": null,
+      "price": 146.67,
+      "volume": 505591.0,
+      "traded_value": 74155031.97,
+      "change_pct": null
+    },
+    {
+      "ticker": "ITANZ",
+      "name": "Itanz Technologies Limited",
+      "sector": null,
+      "price": 35.67,
+      "volume": 2059813.55,
+      "traded_value": 73473549.3285,
+      "change_pct": null
+    },
+    {
+      "ticker": "MTL",
+      "name": "Millat Tractors Ltd",
+      "sector": null,
+      "price": 295.9,
+      "volume": 240355.26,
+      "traded_value": 71121121.434,
+      "change_pct": null
+    },
+    {
+      "ticker": "TOMCL",
+      "name": "The Organic Meat Company",
+      "sector": null,
+      "price": 27.47,
+      "volume": 2332411.23,
+      "traded_value": 64071336.4881,
+      "change_pct": null
+    },
+    {
+      "ticker": "PREMA",
+      "name": "At-Tahur Limited",
+      "sector": null,
+      "price": 29.5,
+      "volume": 2139255.57,
+      "traded_value": 63108039.315,
+      "change_pct": null
+    },
+    {
+      "ticker": "MUGHAL",
+      "name": "Mughal Iron &amp; Steel Industries",
+      "sector": null,
+      "price": 57.84,
+      "volume": 1083418.43,
+      "traded_value": 62664921.9912,
+      "change_pct": null
+    },
+    {
+      "ticker": "EPCL",
+      "name": "Engro Polymer &amp; Chemicals *",
+      "sector": null,
+      "price": 33.22,
+      "volume": 1543198.33,
+      "traded_value": 51265048.5226,
+      "change_pct": null
+    },
+    {
+      "ticker": "CSAP",
+      "name": "Crescent Steel &amp; Allied Products",
+      "sector": null,
+      "price": 78.35,
+      "volume": 641886.59,
+      "traded_value": 50291814.32649999,
+      "change_pct": null
+    },
+    {
+      "ticker": "ASL",
+      "name": "Aisha Steel Ltd",
+      "sector": null,
+      "price": 13.84,
+      "volume": 3611487.89,
+      "traded_value": 49982992.3976,
+      "change_pct": null
+    },
+    {
+      "ticker": "ZAL",
+      "name": "Zarea Limited",
+      "sector": null,
+      "price": 27.41,
+      "volume": 1775609.06,
+      "traded_value": 48669444.3346,
+      "change_pct": null
+    },
+    {
+      "ticker": "SGF",
+      "name": "Service Global Footwear Limited *",
+      "sector": null,
+      "price": 101.32,
+      "volume": 473737.87,
+      "traded_value": 47999120.9884,
+      "change_pct": null
+    },
+    {
+      "ticker": "QUICE",
+      "name": "Quice Food Industries Ltd",
+      "sector": null,
+      "price": 25.89,
+      "volume": 1849985.0,
+      "traded_value": 47896111.65,
+      "change_pct": null
+    },
+    {
+      "ticker": "FCL",
+      "name": "Fast Cables Limited",
+      "sector": null,
+      "price": 23.04,
+      "volume": 2064129.81,
+      "traded_value": 47557550.822399996,
+      "change_pct": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "ticker": "FFC",
+  "as_of": "2026-12-24",
+  "last_price": 575.4,
+  "sma50": 561.220764,
+  "sma200": 522.5160115,
+  "rsi14": 56.03027180837856,
+  "macd": 3.4388787391422966,
+  "macd_signal": 4.968202395778032,
+  "macd_hist": -1.5293236566357358,
+  "support_daily_20d": 570.2,
+  "resistance_daily_20d": 585.0,
+  "support_daily_60d": 528.5,
+  "resistance_daily_60d": 590.0,
+  "support_weekly_26w": 525.0,
+  "resistance_weekly_26w": 598.0,
+  "volume_trend_10d": 0.7393150547153028
+}

@@ -1,0 +1,18 @@
+{
+  "ticker": "MEBL",
+  "as_of": "2026-12-24",
+  "last_price": 535.67,
+  "sma50": 543.0826000000001,
+  "sma200": 525.57155,
+  "rsi14": 43.4923282041115,
+  "macd": -2.613478653106881,
+  "macd_signal": -2.162963026262741,
+  "macd_hist": -0.45051562684414037,
+  "support_daily_20d": 527.59,
+  "resistance_daily_20d": 567.0,
+  "support_daily_60d": 516.06,
+  "resistance_daily_60d": 585.0,
+  "support_weekly_26w": 510.0,
+  "resistance_weekly_26w": 605.0,
+  "volume_trend_10d": 0.43703997493394664
+}

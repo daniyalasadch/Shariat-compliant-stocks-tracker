@@ -1,0 +1,18 @@
+{
+  "ticker": "SEARL",
+  "as_of": "2026-12-24",
+  "last_price": 73.22,
+  "sma50": 77.6024,
+  "sma200": 85.3643,
+  "rsi14": 28.199666302643024,
+  "macd": -1.4914312683402215,
+  "macd_signal": -0.968339159335049,
+  "macd_hist": -0.5230921090051726,
+  "support_daily_20d": 72.71,
+  "resistance_daily_20d": 81.9,
+  "support_daily_60d": 72.71,
+  "resistance_daily_60d": 84.29,
+  "support_weekly_26w": 72.71,
+  "resistance_weekly_26w": 101.25,
+  "volume_trend_10d": 0.8877711121595361
+}
