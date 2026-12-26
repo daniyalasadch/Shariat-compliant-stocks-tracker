@@ -37,25 +37,40 @@ asked for the static pages instead — so don't spend time on it unless asked.)
    Firecrawl's fetch is the only path, never a raw HTTP request or a Python package
    that hits PSX's site itself.
 3. Run `python3 scripts/stage1_filter.py` on `data/market_snapshot.json` →
-   `data/candidates.json` (~40-60 names). Any universe ticker missing from the
-   snapshot is skipped, not guessed.
-4. For each candidate, fetch fundamentals **and** a price history via Firecrawl
-   Alexandria (`eodhd` provider: `fundamentals/company` with ticker `SYMBOL.KAR` and
-   `filter: "General,Highlights,Financials"`; `prices/eod` with `period: "d"` and a
-   `from` a few months back for technicals). Save raw responses to
-   `data/fundamentals_cache/<ticker>.json` and `data/price_cache/<ticker>.json`, then
-   run `python3 scripts/compute_technicals.py <ticker> [<ticker> ...]` for all of
-   them. This is the one step that costs real Firecrawl credits per company — it only
-   runs on Stage 1's ~40-60 survivors, never the full universe. EODHD does **not**
-   cover PSX insider/institutional-holder data or earnings-calendar dates (confirmed
-   by direct test) — don't try to fetch these, and don't fabricate them.
+   `data/candidates.json` (`MAX_CANDIDATES = 150`, the liquidity floor usually leaves
+   ~159 names so this is close to "every liquid-enough name," not a tight cut). Any
+   universe ticker missing from the snapshot is skipped, not guessed.
+4. Deep-screen candidates in **two phases**, in this priority order, because charts
+   should cover as much of the 150 as credits allow even when fundamentals can't:
+   - **Phase A — prices (do this first, for every candidate that lacks
+     `data/price_cache/<ticker>.json`):** fetch `prices/eod` via Firecrawl Alexandria
+     (`eodhd` provider, `period: "d"`, `from` a few months back), save to
+     `data/price_cache/<ticker>.json`, then run
+     `python3 scripts/compute_technicals.py <ticker>`. A candidate with price +
+     technicals gets a chart on the dashboard even with no fundamentals yet — charts
+     and composite scoring are independent.
+   - **Phase B — fundamentals (whatever credit budget remains, in Stage 1 liquidity
+     order, most liquid first):** fetch `fundamentals/company` (ticker `SYMBOL.KAR`,
+     `filter: "General,Highlights,Financials"`), save to
+     `data/fundamentals_cache/<ticker>.json`. This is what actually drives the
+     composite score — a candidate without it stays "Pending" in the ranking table.
+   - If Firecrawl returns `insufficient_credits` partway through either phase, stop
+     that phase, keep whatever was fetched, and say so plainly in the commit message
+     and to the user — don't retry in a loop. Coverage builds up incrementally across
+     runs (a candidate already in `price_cache`/`fundamentals_cache` doesn't need
+     refetching next week unless it's one of the top 5, which the daily job refreshes
+     anyway).
+   - EODHD does **not** cover PSX insider/institutional-holder data or
+     earnings-calendar dates (confirmed by direct test) — don't try to fetch these,
+     and don't fabricate them.
 5. Run `python3 scripts/score.py` → ranks candidates (now including valuation-vs-peers
    from `data/market_snapshot.json`'s P/E and style tags), applies the sector cap and
    the group-concentration check (`data/group_affiliations.json`), writes
-   `data/top5_history/<ISO-date>.json` and `data/latest_top5.json`. Also rebuild
-   `data/kmi_full_ranking_dataset.json` the same way (see the one-off generation
-   block in git history if you need a template — worth promoting to a proper
-   `scripts/build_full_ranking.py` next time you touch this step).
+   `data/top5_history/<ISO-date>.json` and `data/latest_top5.json`. Then run
+   `python3 scripts/build_full_ranking.py` to rebuild
+   `data/kmi_full_ranking_dataset.json` for all 150 candidates (both scripts share
+   the same `score_all_candidates()` function in `scripts/score.py`, so they can't
+   drift apart).
 6. Run `python3 scripts/log_backtest.py` to append this week's picks + price-at-pick
    to `data/backtest_log/<date>.json` (silently skips if today's file already exists).
 7. For the new top 5, pull same-day news via Firecrawl search (one query per company)

@@ -5,9 +5,12 @@
       "name": "Fauji Cement Co. Ltd",
       "sector": "Basic Materials",
       "price": 57.36,
-      "composite_score": 74.6,
+      "volume": 7160543.14,
+      "traded_value": 410728754.5104,
+      "change_pct": null,
       "fundamental_score": 82.7,
       "technical_score": 62.4,
+      "composite_score": 74.6,
       "fundamental_notes": [
         "Revenue has been growing at roughly +10% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 19% of revenue.",
@@ -37,6 +40,8 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -44,9 +49,12 @@
       "name": "Ghandhara Industries Ltd",
       "sector": "Consumer Cyclical",
       "price": 1098.38,
-      "composite_score": 71.7,
+      "volume": 273401.85,
+      "traded_value": 300299124.003,
+      "change_pct": null,
       "fundamental_score": 80.4,
       "technical_score": 58.7,
+      "composite_score": 71.7,
       "fundamental_notes": [
         "Revenue has been growing at roughly +135% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 14% of revenue.",
@@ -76,6 +84,8 @@
           "group_name": "Bibojee Group"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -83,9 +93,12 @@
       "name": "D.G. Khan Cement Co. Ltd",
       "sector": "Basic Materials",
       "price": 191.02,
-      "composite_score": 66.2,
+      "volume": 4048002.14,
+      "traded_value": 773249368.7828001,
+      "change_pct": null,
       "fundamental_score": 81.6,
       "technical_score": 43.0,
+      "composite_score": 66.2,
       "fundamental_notes": [
         "Revenue has been growing at roughly +14% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 11% of revenue.",
@@ -110,6 +123,8 @@
         "Growth"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -117,9 +132,12 @@
       "name": "Oil &amp; Gas Development Co. Ltd",
       "sector": "Energy",
       "price": 279.12,
-      "composite_score": 65.6,
+      "volume": 4514748.27,
+      "traded_value": 1260156537.1223998,
+      "change_pct": null,
       "fundamental_score": 71.6,
       "technical_score": 56.6,
+      "composite_score": 65.6,
       "fundamental_notes": [
         "Revenue has been growing at roughly +9% a year, based on the last 12 quarters.",
         "Net profit margin is roughly flat, currently about 44% of revenue.",
@@ -145,6 +163,8 @@
         "Growth"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -152,9 +172,12 @@
       "name": "Pak Elektron Ltd *",
       "sector": "Consumer Cyclical",
       "price": 28.25,
-      "composite_score": 63.8,
+      "volume": 8461195.02,
+      "traded_value": 239028759.315,
+      "change_pct": null,
       "fundamental_score": 64.4,
       "technical_score": 63.0,
+      "composite_score": 63.8,
       "fundamental_notes": [
         "Revenue has been growing at roughly +34% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 8% of revenue.",
@@ -179,6 +202,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -186,9 +211,12 @@
       "name": "Pakistan Petroleum Limited",
       "sector": "Energy",
       "price": 199.51,
-      "composite_score": 61.9,
+      "volume": 5904469.06,
+      "traded_value": 1178000622.1606,
+      "change_pct": null,
       "fundamental_score": 67.8,
       "technical_score": 53.0,
+      "composite_score": 61.9,
       "fundamental_notes": [
         "Revenue has been growing at roughly +1% a year, based on the last 12 quarters.",
         "Net profit margin is roughly flat, currently about 34% of revenue.",
@@ -213,6 +241,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -220,9 +250,12 @@
       "name": "Pakistan International Bulk Terminal Ltd",
       "sector": "Industrials",
       "price": 12.15,
-      "composite_score": 61.7,
+      "volume": 16361317.27,
+      "traded_value": 198790004.8305,
+      "change_pct": null,
       "fundamental_score": 69.8,
       "technical_score": 49.6,
+      "composite_score": 61.7,
       "fundamental_notes": [
         "Revenue has been growing at roughly +6% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 16% of revenue.",
@@ -247,6 +280,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -254,9 +289,12 @@
       "name": "Hub Power Company Ltd #",
       "sector": "Utilities",
       "price": 207.3,
-      "composite_score": 61.0,
+      "volume": 4257988.12,
+      "traded_value": 882680937.276,
+      "change_pct": null,
       "fundamental_score": 63.4,
       "technical_score": 57.4,
+      "composite_score": 61.0,
       "fundamental_notes": [
         "Revenue has been shrinking at roughly -15% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 81% of revenue.",
@@ -281,6 +319,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -288,9 +328,12 @@
       "name": "Attock Refinery Ltd",
       "sector": "Energy",
       "price": 826.0,
-      "composite_score": 60.5,
+      "volume": 857558.17,
+      "traded_value": 708343048.4200001,
+      "change_pct": null,
       "fundamental_score": 67.7,
       "technical_score": 49.7,
+      "composite_score": 60.5,
       "fundamental_notes": [
         "Revenue has been growing at roughly +11% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 14% of revenue.",
@@ -320,6 +363,8 @@
           "group_name": "Attock Group (Pharaon family / Attock Oil Company)"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -327,9 +372,12 @@
       "name": "Meezan Bank Ltd **",
       "sector": "Financials",
       "price": 535.67,
-      "composite_score": 60.1,
+      "volume": 1356003.67,
+      "traded_value": 726370485.9088999,
+      "change_pct": null,
       "fundamental_score": 60.5,
       "technical_score": 59.6,
+      "composite_score": 60.1,
       "fundamental_notes": [
         "Revenue has been growing at roughly +1% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 32% of revenue.",
@@ -354,6 +402,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -361,9 +411,12 @@
       "name": "Lucky Cement Ltd",
       "sector": "Basic Materials",
       "price": 402.33,
-      "composite_score": 60.0,
+      "volume": 1813348.01,
+      "traded_value": 729564304.8633,
+      "change_pct": null,
       "fundamental_score": 67.6,
       "technical_score": 48.6,
+      "composite_score": 60.0,
       "fundamental_notes": [
         "Revenue has been growing at roughly +10% a year, based on the last 12 quarters.",
         "Net profit margin is worsening, currently about 16% of revenue.",
@@ -393,6 +446,8 @@
           "group_name": "Yunus Brothers Group"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -400,9 +455,12 @@
       "name": "Mari Energies Ltd",
       "sector": "Energy",
       "price": 672.22,
-      "composite_score": 58.3,
+      "volume": 935022.63,
+      "traded_value": 628540912.3386,
+      "change_pct": null,
       "fundamental_score": 60.9,
       "technical_score": 54.3,
+      "composite_score": 58.3,
       "fundamental_notes": [
         "Revenue has been growing at roughly +6% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 38% of revenue.",
@@ -432,6 +490,8 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -439,9 +499,12 @@
       "name": "Nishat Mills Ltd",
       "sector": "Consumer Cyclical",
       "price": 120.28,
-      "composite_score": 57.6,
+      "volume": 2060507.53,
+      "traded_value": 247837845.7084,
+      "change_pct": null,
       "fundamental_score": 59.0,
       "technical_score": 55.6,
+      "composite_score": 57.6,
       "fundamental_notes": [
         "Revenue has been growing at roughly +6% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 4% of revenue.",
@@ -471,6 +534,8 @@
           "group_name": "Nishat / Mansha family (Nishat Mills and Nishat Chunian)"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -478,9 +543,12 @@
       "name": "Sui Northern Gas Pipelines Ltd ^",
       "sector": "Utilities",
       "price": 79.66,
-      "composite_score": 55.0,
+      "volume": 2664527.19,
+      "traded_value": 212256235.9554,
+      "change_pct": null,
       "fundamental_score": 60.6,
       "technical_score": 46.6,
+      "composite_score": 55.0,
       "fundamental_notes": [
         "Revenue has been shrinking at roughly -20% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 2% of revenue.",
@@ -505,6 +573,8 @@
         "Value"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -512,9 +582,12 @@
       "name": "Maple Leaf Cement Factory",
       "sector": "Basic Materials",
       "price": 98.24,
-      "composite_score": 54.8,
+      "volume": 10226741.11,
+      "traded_value": 1004675046.6463999,
+      "change_pct": null,
       "fundamental_score": 60.0,
       "technical_score": 46.9,
+      "composite_score": 54.8,
       "fundamental_notes": [
         "Revenue has been growing at roughly +25% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 12% of revenue.",
@@ -539,6 +612,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -546,9 +621,12 @@
       "name": "Fatima Fertilizer Co. Ltd *",
       "sector": "Basic Materials",
       "price": 146.87,
-      "composite_score": 53.3,
+      "volume": 1213799.7,
+      "traded_value": 178270761.939,
+      "change_pct": null,
       "fundamental_score": 55.8,
       "technical_score": 49.5,
+      "composite_score": 53.3,
       "fundamental_notes": [
         "Revenue has been shrinking at roughly -6% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 15% of revenue.",
@@ -573,6 +651,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -580,9 +660,12 @@
       "name": "Fauji Fertilizer Company Ltd * **",
       "sector": "Basic Materials",
       "price": 575.4,
-      "composite_score": 52.7,
+      "volume": 1713492.51,
+      "traded_value": 985943590.254,
+      "change_pct": null,
       "fundamental_score": 48.5,
       "technical_score": 58.9,
+      "composite_score": 52.7,
       "fundamental_notes": [
         "Revenue has been growing at roughly +44% a year, based on the last 12 quarters.",
         "Net profit margin is worsening, currently about 20% of revenue.",
@@ -612,6 +695,8 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -619,9 +704,12 @@
       "name": "Mughal Iron &amp; Steel Industries",
       "sector": "Basic Materials",
       "price": 57.84,
-      "composite_score": 52.6,
+      "volume": 1083418.43,
+      "traded_value": 62664921.9912,
+      "change_pct": null,
       "fundamental_score": 50.9,
       "technical_score": 55.2,
+      "composite_score": 52.6,
       "fundamental_notes": [
         "Revenue has been shrinking at roughly -7% a year, based on the last 12 quarters.",
         "Net profit margin is roughly flat, currently about 1% of revenue.",
@@ -646,6 +734,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -653,9 +743,12 @@
       "name": "Sazgar Engineering Works",
       "sector": "Consumer Cyclical",
       "price": 1260.67,
-      "composite_score": 51.3,
+      "volume": 279130.61,
+      "traded_value": 351891586.1087,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 68.3,
+      "composite_score": 51.3,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -680,6 +773,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -687,9 +782,12 @@
       "name": "Service Global Footwear Limited *",
       "sector": null,
       "price": 101.32,
-      "composite_score": 51.0,
+      "volume": 473737.87,
+      "traded_value": 47999120.9884,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 67.6,
+      "composite_score": 51.0,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -714,6 +812,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -721,9 +821,12 @@
       "name": "Systems Limited *",
       "sector": "Other",
       "price": 114.04,
-      "composite_score": 50.3,
+      "volume": 2078585.91,
+      "traded_value": 237041937.1764,
+      "change_pct": null,
       "fundamental_score": 54.8,
       "technical_score": 43.5,
+      "composite_score": 50.3,
       "fundamental_notes": [
         "Revenue has been growing at roughly +32% a year, based on the last 12 quarters.",
         "Net profit margin is worsening, currently about 11% of revenue.",
@@ -748,6 +851,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -755,9 +860,12 @@
       "name": "The Organic Meat Company",
       "sector": "Consumer Non-Cyclicals",
       "price": 27.47,
-      "composite_score": 50.3,
+      "volume": 2332411.23,
+      "traded_value": 64071336.4881,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 65.7,
+      "composite_score": 50.3,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -782,6 +890,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -789,9 +899,12 @@
       "name": "Pakistan Refinery Ltd",
       "sector": "Energy",
       "price": 72.29,
-      "composite_score": 49.3,
+      "volume": 15123740.39,
+      "traded_value": 1093295192.7931,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 63.2,
+      "composite_score": 49.3,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -816,6 +929,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -823,9 +938,12 @@
       "name": "Nishat Chunian Power Ltd",
       "sector": "Utilities",
       "price": 40.3,
-      "composite_score": 49.0,
+      "volume": 7860212.47,
+      "traded_value": 316766562.54099995,
+      "change_pct": null,
       "fundamental_score": 47.8,
       "technical_score": 50.8,
+      "composite_score": 49.0,
       "fundamental_notes": [
         "Revenue has been growing at roughly +1% a year, based on the last 12 quarters.",
         "Net profit margin is roughly flat, currently about 8% of revenue.",
@@ -855,6 +973,8 @@
           "group_name": "Nishat / Mansha family (Nishat Mills and Nishat Chunian)"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -862,9 +982,12 @@
       "name": "Engro Holdings Limited (Dawood Hercules Corporation) *",
       "sector": null,
       "price": 296.91,
-      "composite_score": 47.0,
+      "volume": 2540830.22,
+      "traded_value": 754397900.6202002,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 57.4,
+      "composite_score": 47.0,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -894,6 +1017,8 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -901,9 +1026,12 @@
       "name": "Zarea Limited",
       "sector": null,
       "price": 27.41,
-      "composite_score": 46.9,
+      "volume": 1775609.06,
+      "traded_value": 48669444.3346,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 57.3,
+      "composite_score": 46.9,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -928,6 +1056,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -935,9 +1065,12 @@
       "name": "Fast Cables Limited",
       "sector": null,
       "price": 23.04,
-      "composite_score": 46.6,
+      "volume": 2064129.81,
+      "traded_value": 47557550.822399996,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 56.5,
+      "composite_score": 46.6,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -962,6 +1095,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -969,9 +1104,12 @@
       "name": "Thatta Cement Company",
       "sector": "Basic Materials",
       "price": 68.73,
-      "composite_score": 46.4,
+      "volume": 3613582.27,
+      "traded_value": 248361509.4171,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 55.9,
+      "composite_score": 46.4,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -996,6 +1134,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1003,9 +1143,12 @@
       "name": "Cnergyico PK Limited",
       "sector": null,
       "price": 10.33,
-      "composite_score": 46.1,
+      "volume": 51270656.04,
+      "traded_value": 529625876.8932,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 55.2,
+      "composite_score": 46.1,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -1030,6 +1173,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1037,9 +1182,12 @@
       "name": "Quice Food Industries Ltd",
       "sector": "Consumer Non-Cyclicals",
       "price": 25.89,
-      "composite_score": 44.6,
+      "volume": 1849985.0,
+      "traded_value": 47896111.65,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 51.5,
+      "composite_score": 44.6,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -1064,6 +1212,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1071,9 +1221,12 @@
       "name": "At-Tahur Limited",
       "sector": "Consumer Non-Cyclicals",
       "price": 29.5,
-      "composite_score": 44.5,
+      "volume": 2139255.57,
+      "traded_value": 63108039.315,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 51.3,
+      "composite_score": 44.5,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -1098,6 +1251,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1105,9 +1260,12 @@
       "name": "Ghandhara Automobiles Ltd (Ghandhara Nissan Ltd)",
       "sector": null,
       "price": 496.06,
-      "composite_score": 44.1,
+      "volume": 557463.45,
+      "traded_value": 276535319.00699997,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 50.3,
+      "composite_score": 44.1,
       "fundamental_notes": [
         "Not enough quarters of revenue history to judge a trend yet.",
         "Not enough quarters to judge the margin trend yet.",
@@ -1137,6 +1295,8 @@
           "group_name": "Bibojee Group"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1144,9 +1304,12 @@
       "name": "Searle Company Ltd",
       "sector": "Healthcare",
       "price": 73.22,
-      "composite_score": 43.5,
+      "volume": 3231702.26,
+      "traded_value": 236625239.47719997,
+      "change_pct": null,
       "fundamental_score": 35.0,
       "technical_score": 56.2,
+      "composite_score": 43.5,
       "fundamental_notes": [
         "Revenue has been growing at roughly +15% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 10% of revenue.",
@@ -1172,6 +1335,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1179,9 +1344,12 @@
       "name": "Aisha Steel Ltd",
       "sector": "Basic Materials",
       "price": 13.84,
-      "composite_score": 42.8,
+      "volume": 3611487.89,
+      "traded_value": 49982992.3976,
+      "change_pct": null,
       "fundamental_score": 35.0,
       "technical_score": 54.6,
+      "composite_score": 42.8,
       "fundamental_notes": [
         "Revenue has been growing at roughly +21% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 2% of revenue.",
@@ -1207,6 +1375,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1214,9 +1384,12 @@
       "name": "Pakistan State Oil Co. Ltd",
       "sector": "Energy",
       "price": 342.24,
-      "composite_score": 42.6,
+      "volume": 2651293.33,
+      "traded_value": 907378629.2592001,
+      "change_pct": null,
       "fundamental_score": 35.0,
       "technical_score": 54.1,
+      "composite_score": 42.6,
       "fundamental_notes": [
         "Revenue has been shrinking at roughly -5% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 3% of revenue.",
@@ -1242,6 +1415,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1249,9 +1424,12 @@
       "name": "Sui Southern Gas Co. Ltd ^",
       "sector": "Utilities",
       "price": 22.87,
-      "composite_score": 42.6,
+      "volume": 8665350.43,
+      "traded_value": 198176564.3341,
+      "change_pct": null,
       "fundamental_score": 35.0,
       "technical_score": 54.1,
+      "composite_score": 42.6,
       "fundamental_notes": [
         "Revenue has been shrinking at roughly -8% a year, based on the last 12 quarters.",
         "Net profit margin is worsening, currently about 0% of revenue.",
@@ -1277,6 +1455,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1284,9 +1464,12 @@
       "name": "National Refinery Ltd",
       "sector": "Energy",
       "price": 400.8,
-      "composite_score": 42.3,
+      "volume": 1805267.35,
+      "traded_value": 723551153.8800001,
+      "change_pct": null,
       "fundamental_score": 35.0,
       "technical_score": 53.3,
+      "composite_score": 42.3,
       "fundamental_notes": [
         "Revenue has been growing at roughly +25% a year, based on the last 12 quarters.",
         "Net profit margin is improving, currently about 8% of revenue.",
@@ -1317,6 +1500,8 @@
           "group_name": "Attock Group (Pharaon family / Attock Oil Company)"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1324,9 +1509,12 @@
       "name": "Engro Polymer &amp; Chemicals *",
       "sector": "Basic Materials",
       "price": 33.22,
-      "composite_score": 42.2,
+      "volume": 1543198.33,
+      "traded_value": 51265048.5226,
+      "change_pct": null,
       "fundamental_score": 35.0,
       "technical_score": 53.0,
+      "composite_score": 42.2,
       "fundamental_notes": [
         "Revenue has been growing at roughly +12% a year, based on the last 12 quarters.",
         "Net profit margin is worsening, currently about -5% of revenue.",
@@ -1357,6 +1545,8 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1364,9 +1554,12 @@
       "name": "Engro Fertilizers Ltd *",
       "sector": "Basic Materials",
       "price": 224.02,
-      "composite_score": 41.3,
+      "volume": 1484878.15,
+      "traded_value": 332642403.163,
+      "change_pct": null,
       "fundamental_score": 33.9,
       "technical_score": 52.3,
+      "composite_score": 41.3,
       "fundamental_notes": [
         "Revenue has been growing at roughly +7% a year, based on the last 12 quarters.",
         "Net profit margin is worsening, currently about 11% of revenue.",
@@ -1396,6 +1589,8 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     },
     {
@@ -1403,9 +1598,12 @@
       "name": "Frieslandcampina Engro Pakistan Limited *",
       "sector": null,
       "price": 143.2,
-      "composite_score": 40.0,
+      "volume": 1212368.5,
+      "traded_value": 173611169.2,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1425,6 +1623,8 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1432,9 +1632,12 @@
       "name": "Javedan Corporation Ltd",
       "sector": null,
       "price": 131.57,
-      "composite_score": 40.0,
+      "volume": 1153419.81,
+      "traded_value": 151755444.4017,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1449,6 +1652,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1456,9 +1661,12 @@
       "name": "Tasdeeq Information Services Limited *",
       "sector": null,
       "price": 5.22,
-      "composite_score": 40.0,
+      "volume": 25940159.78,
+      "traded_value": 135407634.0516,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1473,6 +1681,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1480,9 +1690,12 @@
       "name": "Treet Corporation Ltd",
       "sector": null,
       "price": 23.93,
-      "composite_score": 40.0,
+      "volume": 5183781.42,
+      "traded_value": 124047889.38059999,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1497,6 +1710,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1504,9 +1719,12 @@
       "name": "Faysal Bank Ltd **",
       "sector": null,
       "price": 90.86,
-      "composite_score": 40.0,
+      "volume": 1122150.22,
+      "traded_value": 101958568.9892,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1521,6 +1739,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1528,9 +1748,12 @@
       "name": "Honda Atlas Cars (Pakistan) Ltd",
       "sector": null,
       "price": 188.17,
-      "composite_score": 40.0,
+      "volume": 541276.56,
+      "traded_value": 101852010.2952,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1550,6 +1773,8 @@
           "group_name": "Atlas Group (Shirazi family)"
         }
       ],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1557,9 +1782,12 @@
       "name": "Ghani Chemical Industries Ltd",
       "sector": null,
       "price": 30.31,
-      "composite_score": 40.0,
+      "volume": 3199820.62,
+      "traded_value": 96986562.9922,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1574,6 +1802,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1581,9 +1811,12 @@
       "name": "Service Long March Tyres Limited",
       "sector": null,
       "price": 20.14,
-      "composite_score": 40.0,
+      "volume": 4800280.87,
+      "traded_value": 96677656.7218,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1598,6 +1831,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1605,9 +1840,12 @@
       "name": "Pioneer Cement Ltd",
       "sector": null,
       "price": 255.79,
-      "composite_score": 40.0,
+      "volume": 376160.73,
+      "traded_value": 96218153.1267,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1622,6 +1860,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1629,9 +1869,12 @@
       "name": "Fauji Foods Ltd *",
       "sector": null,
       "price": 14.06,
-      "composite_score": 40.0,
+      "volume": 6418912.22,
+      "traded_value": 90249905.8132,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1651,6 +1894,8 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1658,9 +1903,12 @@
       "name": "Netsol Technologies Ltd ##",
       "sector": null,
       "price": 110.25,
-      "composite_score": 40.0,
+      "volume": 805837.11,
+      "traded_value": 88843541.3775,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1675,6 +1923,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1682,9 +1932,12 @@
       "name": "Sitara Petroleum Service Limited",
       "sector": null,
       "price": 11.52,
-      "composite_score": 40.0,
+      "volume": 7645760.59,
+      "traded_value": 88079161.99679999,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1699,6 +1952,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1706,9 +1961,12 @@
       "name": "Citi Pharma Limited",
       "sector": null,
       "price": 59.96,
-      "composite_score": 40.0,
+      "volume": 1420066.96,
+      "traded_value": 85147214.9216,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1723,6 +1981,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1730,9 +1990,12 @@
       "name": "GlaxoSmithKline Pakistan *",
       "sector": null,
       "price": 327.93,
-      "composite_score": 40.0,
+      "volume": 255789.53,
+      "traded_value": 83881060.5729,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1747,6 +2010,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1754,9 +2019,12 @@
       "name": "Interloop Limited",
       "sector": null,
       "price": 97.99,
-      "composite_score": 40.0,
+      "volume": 806841.49,
+      "traded_value": 79062397.60509999,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1771,6 +2039,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1778,9 +2048,12 @@
       "name": "Cherat Cement Co. Ltd",
       "sector": null,
       "price": 280.5,
-      "composite_score": 40.0,
+      "volume": 280304.63,
+      "traded_value": 78625448.715,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1795,6 +2068,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1802,9 +2077,12 @@
       "name": "MACPAC Films Ltd",
       "sector": null,
       "price": 44.18,
-      "composite_score": 40.0,
+      "volume": 1776929.35,
+      "traded_value": 78504738.683,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1819,6 +2097,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1826,9 +2106,12 @@
       "name": "AGP Limited *",
       "sector": null,
       "price": 146.67,
-      "composite_score": 40.0,
+      "volume": 505591.0,
+      "traded_value": 74155031.97,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1843,6 +2126,8 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1850,9 +2135,12 @@
       "name": "Itanz Technologies Limited",
       "sector": null,
       "price": 35.67,
-      "composite_score": 40.0,
+      "volume": 2059813.55,
+      "traded_value": 73473549.3285,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1867,6 +2155,8 @@
         "Balanced"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1874,9 +2164,12 @@
       "name": "Millat Tractors Ltd",
       "sector": null,
       "price": 295.9,
-      "composite_score": 40.0,
+      "volume": 240355.26,
+      "traded_value": 71121121.434,
+      "change_pct": null,
       "fundamental_score": 40.0,
       "technical_score": 40.0,
+      "composite_score": 40.0,
       "fundamental_notes": [
         "No fundamentals data available yet \u2014 scored neutral-low by default."
       ],
@@ -1891,6 +2184,2618 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "POWER",
+      "name": "Power Cement Ltd",
+      "sector": null,
+      "price": 19.66,
+      "volume": 2215048.35,
+      "traded_value": 43547850.561000004,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.71,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "CWHC",
+      "name": "Crestwell Healthcare Services Ltd (Formerly, SG Power Ltd)",
+      "sector": null,
+      "price": 17.11,
+      "volume": 2522813.32,
+      "traded_value": 43165335.9052,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "TELE",
+      "name": "Telecard Limited \\#",
+      "sector": null,
+      "price": 6.42,
+      "volume": 6498415.76,
+      "traded_value": 41719829.1792,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 14.93,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "SLGL",
+      "name": "Secure Logistics Group Limited",
+      "sector": null,
+      "price": 14.73,
+      "volume": 2752078.99,
+      "traded_value": 40538123.522700004,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.19,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BFBIO",
+      "name": "BF Biosciences Limited",
+      "sector": null,
+      "price": 125.84,
+      "volume": 316459.13,
+      "traded_value": 39823216.9192,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 17.58,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "APL",
+      "name": "Attock Petroleum Ltd",
+      "sector": null,
+      "price": 563.45,
+      "volume": 70381.16,
+      "traded_value": 39656264.602000006,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 4.13,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "TPLRF1",
+      "name": "TPL REIT Fund 1 *",
+      "sector": null,
+      "price": 7.97,
+      "volume": 4786676.13,
+      "traded_value": 38149808.7561,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 19.44,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "DCL",
+      "name": "Dewan Cement Ltd",
+      "sector": null,
+      "price": 9.38,
+      "volume": 4033838.54,
+      "traded_value": 37837405.505200006,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "SSOM",
+      "name": "S.S. Oil Mills Ltd",
+      "sector": null,
+      "price": 749.71,
+      "volume": 49801.78,
+      "traded_value": 37336892.4838,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 16.93,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "LOADS",
+      "name": "Loads Limited",
+      "sector": null,
+      "price": 11.07,
+      "volume": 3330383.76,
+      "traded_value": 36867348.2232,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.28,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "SPEL",
+      "name": "SPEL Limited",
+      "sector": null,
+      "price": 42.22,
+      "volume": 861021.17,
+      "traded_value": 36352313.7974,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.42,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ISL",
+      "name": "International Steels Ltd",
+      "sector": null,
+      "price": 80.25,
+      "volume": 436598.67,
+      "traded_value": 35037043.2675,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.51,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "HALEON",
+      "name": "Haleon Pakistan Ltd (Glaxo SmithKline Consumer Healthcare) *",
+      "sector": null,
+      "price": 668.48,
+      "volume": 51750.13,
+      "traded_value": 34593926.9024,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 12.28,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GGL",
+      "name": "Ghani Global Holdings Limited",
+      "sector": null,
+      "price": 19.02,
+      "volume": 1814789.01,
+      "traded_value": 34517286.9702,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 4.58,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "TGL",
+      "name": "Tariq Glass Industries Ltd",
+      "sector": null,
+      "price": 183.16,
+      "volume": 185747.69,
+      "traded_value": 34021546.9004,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.86,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "QTECH",
+      "name": "Quantum Data Technologies Limited",
+      "sector": null,
+      "price": 32.69,
+      "volume": 1000919.09,
+      "traded_value": 32720045.052099995,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "WAVESAPP",
+      "name": "Waves Home Appliances Limited *",
+      "sector": null,
+      "price": 6.15,
+      "volume": 4754598.97,
+      "traded_value": 29240783.6655,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 8.66,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BERG",
+      "name": "Berger Paints Pakistan Ltd",
+      "sector": null,
+      "price": 95.28,
+      "volume": 302980.57,
+      "traded_value": 28867988.7096,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.56,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ABOT",
+      "name": "Abbott Lab (Pakistan) Ltd *",
+      "sector": null,
+      "price": 1030.31,
+      "volume": 27492.07,
+      "traded_value": 28325354.6417,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 12.66,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BBFL",
+      "name": "Big Bird Foods Limited",
+      "sector": null,
+      "price": 33.02,
+      "volume": 808932.27,
+      "traded_value": 26710943.555400003,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.3,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "WAVES",
+      "name": "Waves Corporation Limited *",
+      "sector": null,
+      "price": 8.07,
+      "volume": 3258227.65,
+      "traded_value": 26293897.1355,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 4.36,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ACPL",
+      "name": "Attock Cement Pakistan Ltd",
+      "sector": null,
+      "price": 245.0,
+      "volume": 104953.63,
+      "traded_value": 25713639.35,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.86,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BECO",
+      "name": "Beco Steel Limited (Ravi Textile)",
+      "sector": null,
+      "price": 3.9,
+      "volume": 6536324.42,
+      "traded_value": 25491665.237999998,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 15.6,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "HINOON",
+      "name": "Highnoon Laboratories Ltd *",
+      "sector": null,
+      "price": 969.71,
+      "volume": 26011.26,
+      "traded_value": 25223378.9346,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 12.47,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "KSBP",
+      "name": "K.S.B. Pumps Company Ltd *",
+      "sector": null,
+      "price": 214.07,
+      "volume": 113535.29,
+      "traded_value": 24304499.5303,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 31.48,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "FECTC",
+      "name": "Fecto Cement Ltd",
+      "sector": null,
+      "price": 84.94,
+      "volume": 284772.21,
+      "traded_value": 24188551.5174,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.43,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "CEPB",
+      "name": "Century Paper &amp; Board Mills",
+      "sector": null,
+      "price": 21.5,
+      "volume": 1008573.04,
+      "traded_value": 21684320.36,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "INIL",
+      "name": "International Industries Ltd",
+      "sector": null,
+      "price": 138.45,
+      "volume": 155953.22,
+      "traded_value": 21591723.308999997,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.32,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "LCI",
+      "name": "Lucky Core Industries Limited (ICI Pakistan)",
+      "sector": null,
+      "price": 172.41,
+      "volume": 120636.86,
+      "traded_value": 20799001.0326,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 8.17,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "WAFI",
+      "name": "Wafi Energy Pakistan Limited (Shell Pakistan Ltd) *",
+      "sector": null,
+      "price": 158.85,
+      "volume": 127532.39,
+      "traded_value": 20258520.151499998,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.59,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "PAKQATAR",
+      "name": "Pak Qatar Family Takaful Limited",
+      "sector": null,
+      "price": 15.38,
+      "volume": 1316961.98,
+      "traded_value": 20254875.2524,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 12.21,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GATM",
+      "name": "Gul Ahmed Textile Mills Ltd",
+      "sector": null,
+      "price": 21.26,
+      "volume": 951987.96,
+      "traded_value": 20239264.029600002,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "LEUL",
+      "name": "Leather-Up Limited",
+      "sector": null,
+      "price": 258.8,
+      "volume": 77620.42,
+      "traded_value": 20088164.696,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "IPAK",
+      "name": "International Packaging Films Limited",
+      "sector": null,
+      "price": 28.76,
+      "volume": 698390.94,
+      "traded_value": 20085723.4344,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 16.07,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "DCR",
+      "name": "Dolmen City REIT",
+      "sector": null,
+      "price": 38.96,
+      "volume": 495992.13,
+      "traded_value": 19323853.384800002,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.82,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BIFO",
+      "name": "Biafo Industries Ltd",
+      "sector": null,
+      "price": 96.55,
+      "volume": 198343.67,
+      "traded_value": 19150081.3385,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 11.51,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BNL",
+      "name": "Bunnys Limited",
+      "sector": null,
+      "price": 5.43,
+      "volume": 3512620.49,
+      "traded_value": 19073529.2607,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 28.58,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "KTML",
+      "name": "Kohinoor Textile Mills Ltd",
+      "sector": null,
+      "price": 41.49,
+      "volume": 456876.76,
+      "traded_value": 18955816.772400003,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 11.09,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "SYM",
+      "name": "Symmetry Group Limited",
+      "sector": null,
+      "price": 9.23,
+      "volume": 2047556.69,
+      "traded_value": 18898948.2487,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 12.14,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "AVN",
+      "name": "Avanceon Limited *",
+      "sector": null,
+      "price": 23.71,
+      "volume": 793981.72,
+      "traded_value": 18825306.5812,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 15.7,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GDL",
+      "name": "Ghani Dairies Limited ^",
+      "sector": null,
+      "price": 16.56,
+      "volume": 1114368.53,
+      "traded_value": 18453942.856799997,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 10.16,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "KOHTM",
+      "name": "Kohat Textile Mills Limited",
+      "sector": null,
+      "price": 89.11,
+      "volume": 202751.52,
+      "traded_value": 18067187.9472,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.35,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "STL",
+      "name": "Supernet Technologies Limited",
+      "sector": null,
+      "price": 22.63,
+      "volume": 798352.92,
+      "traded_value": 18066726.5796,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 15.61,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "TATM",
+      "name": "TATA Textile Mills Ltd",
+      "sector": null,
+      "price": 112.48,
+      "volume": 159871.75,
+      "traded_value": 17982374.44,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 1.74,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "FPJM",
+      "name": "First Punjab Modaraba **",
+      "sector": null,
+      "price": 15.51,
+      "volume": 1125369.27,
+      "traded_value": 17454477.3777,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "NRSL",
+      "name": "Nimir Resins Ltd",
+      "sector": null,
+      "price": 35.76,
+      "volume": 487011.8,
+      "traded_value": 17415541.968,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 10.04,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "CRTM",
+      "name": "Crescent Textile Mills Ltd",
+      "sector": null,
+      "price": 60.15,
+      "volume": 285970.39,
+      "traded_value": 17201118.9585,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 113.49,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "CLOV",
+      "name": "Clover Pakistan Ltd",
+      "sector": null,
+      "price": 5.47,
+      "volume": 3055798.35,
+      "traded_value": 16715216.9745,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.75,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "IMAGE",
+      "name": "Image Pakistan Limited",
+      "sector": null,
+      "price": 21.04,
+      "volume": 764878.73,
+      "traded_value": 16093048.479199998,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 8.84,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BIPL",
+      "name": "BankIslami Pakistan Ltd **",
+      "sector": null,
+      "price": 23.83,
+      "volume": 669033.11,
+      "traded_value": 15943059.0113,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 4.4,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "PICT",
+      "name": "Pakistan International Container Terminal *",
+      "sector": null,
+      "price": 42.27,
+      "volume": 368349.86,
+      "traded_value": 15570148.5822,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GHGL",
+      "name": "Ghani Glass Ltd",
+      "sector": null,
+      "price": 36.97,
+      "volume": 412836.56,
+      "traded_value": 15262567.6232,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.27,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GCWL",
+      "name": "Ghani Chemworld Limited",
+      "sector": null,
+      "price": 10.17,
+      "volume": 1497703.6,
+      "traded_value": 15231645.612000002,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 37.67,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "WASL",
+      "name": "Wast Mobility Modaraba (First Prudential Modaraba) **",
+      "sector": null,
+      "price": 6.27,
+      "volume": 2395112.06,
+      "traded_value": 15017352.6162,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 33.0,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GWLC",
+      "name": "Gharibwal Cement Ltd",
+      "sector": null,
+      "price": 41.96,
+      "volume": 350177.24,
+      "traded_value": 14693436.9904,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.62,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "IBLHL",
+      "name": "IBL HealthCare Ltd",
+      "sector": null,
+      "price": 39.09,
+      "volume": 363518.57,
+      "traded_value": 14209940.901300002,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 17.45,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "HTL",
+      "name": "Hi-Tech Lubricants Ltd",
+      "sector": null,
+      "price": 35.19,
+      "volume": 386651.39,
+      "traded_value": 13606262.414099999,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 11.85,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "WAHDAT",
+      "name": "Wahdat Poultry Farm Limited",
+      "sector": null,
+      "price": 13.05,
+      "volume": 1033709.57,
+      "traded_value": 13489909.8885,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 14.34,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BFAGRO",
+      "name": "Barkat Frisian Agro Limited",
+      "sector": null,
+      "price": 27.26,
+      "volume": 485667.6,
+      "traded_value": 13239298.776,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 13.5,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "EPQL",
+      "name": "Engro Powergen Qadirpur Ltd *",
+      "sector": null,
+      "price": 24.95,
+      "volume": 524574.63,
+      "traded_value": 13088137.0185,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.67,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "AGTL",
+      "name": "Al-Ghazi Tractors Ltd *",
+      "sector": null,
+      "price": 418.35,
+      "volume": 31178.71,
+      "traded_value": 13043613.3285,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 18.64,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BPL",
+      "name": "Burshane LPG (Pakistan) Ltd",
+      "sector": null,
+      "price": 102.8,
+      "volume": 124658.36,
+      "traded_value": 12814879.408,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 12.87,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "COLG",
+      "name": "Colgate Palmolive (Pakistan)",
+      "sector": null,
+      "price": 1304.25,
+      "volume": 9764.0,
+      "traded_value": 12734697.0,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 17.0,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "MSOT",
+      "name": "Masood Textile Mills",
+      "sector": null,
+      "price": 123.16,
+      "volume": 100505.01,
+      "traded_value": 12378197.031599998,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 10.27,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GTYR",
+      "name": "Ghandhara Tyre &amp; Rubber Co.",
+      "sector": null,
+      "price": 22.84,
+      "volume": 533965.73,
+      "traded_value": 12195777.2732,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "SOYASUP",
+      "name": "Agro Processors &amp; Atmospheric Gases Ltd",
+      "sector": null,
+      "price": 25.71,
+      "volume": 453845.06,
+      "traded_value": 11668356.4926,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.67,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "FEROZ",
+      "name": "Ferozons Laboratories Ltd",
+      "sector": null,
+      "price": 345.03,
+      "volume": 33416.23,
+      "traded_value": 11529601.8369,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 23.05,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "NNAR",
+      "name": "Naya Nazimabad Apartment REIT",
+      "sector": null,
+      "price": 22.0,
+      "volume": 512690.97,
+      "traded_value": 11279201.34,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.33,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "PQGTL",
+      "name": "Pak Qatar General Takaful Limited",
+      "sector": null,
+      "price": 11.55,
+      "volume": 961535.53,
+      "traded_value": 11105735.3715,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.87,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "JSML",
+      "name": "Jauharabad Sugar Mills Ltd *",
+      "sector": null,
+      "price": 52.03,
+      "volume": 206659.07,
+      "traded_value": 10752471.4121,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 867.17,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BWHL",
+      "name": "Baluchistan Wheels Ltd",
+      "sector": null,
+      "price": 220.94,
+      "volume": 47192.85,
+      "traded_value": 10426788.279,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.43,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ITTEFAQ",
+      "name": "Ittefaq Iron Industries",
+      "sector": null,
+      "price": 7.67,
+      "volume": 1348892.67,
+      "traded_value": 10346006.7789,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ICL",
+      "name": "Ittehad Chemicals Ltd",
+      "sector": null,
+      "price": 127.74,
+      "volume": 78745.82,
+      "traded_value": 10058991.0468,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 8.2,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ASC",
+      "name": "Al Shaheer Corporation Ltd ^",
+      "sector": null,
+      "price": 7.14,
+      "volume": 1375105.96,
+      "traded_value": 9818256.554399999,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "OCTOPUS",
+      "name": "Octopus Digital Limited *",
+      "sector": null,
+      "price": 22.73,
+      "volume": 425436.14,
+      "traded_value": 9670163.4622,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 41.33,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "LIVEN",
+      "name": "Liven Pharma Limited",
+      "sector": null,
+      "price": 41.29,
+      "volume": 233273.69,
+      "traded_value": 9631870.6601,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "RPL",
+      "name": "Roshan Packages Ltd",
+      "sector": null,
+      "price": 15.59,
+      "volume": 592231.77,
+      "traded_value": 9232893.294300001,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 14.99,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BUXL",
+      "name": "Buxly Paints Ltd",
+      "sector": null,
+      "price": 295.54,
+      "volume": 31168.43,
+      "traded_value": 9211517.8022,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "SHFA",
+      "name": "Shifa International Hospitals",
+      "sector": null,
+      "price": 432.43,
+      "volume": 21211.39,
+      "traded_value": 9172441.3777,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.79,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "PTL",
+      "name": "Panthar Tyres Limited",
+      "sector": null,
+      "price": 47.58,
+      "volume": 188487.48,
+      "traded_value": 8968234.2984,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 6.08,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BLUEX",
+      "name": "Blue-Ex Limited ##",
+      "sector": null,
+      "price": 5.45,
+      "volume": 1634312.52,
+      "traded_value": 8907003.234000001,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "BCL",
+      "name": "Bolan Castings Ltd",
+      "sector": null,
+      "price": 94.72,
+      "volume": 93512.96,
+      "traded_value": 8857547.5712,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 15.53,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "PKGS",
+      "name": "Packages Limited *",
+      "sector": null,
+      "price": 632.35,
+      "volume": 13801.94,
+      "traded_value": 8727656.759000001,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "CPPL",
+      "name": "Cherat Packaging Ltd",
+      "sector": null,
+      "price": 77.26,
+      "volume": 110271.54,
+      "traded_value": 8519579.1804,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 5.83,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "TOWL",
+      "name": "Towellers Limited",
+      "sector": null,
+      "price": 122.23,
+      "volume": 64307.67,
+      "traded_value": 7860326.5041000005,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 7.25,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "JDMT",
+      "name": "Janana De Malucho Textile",
+      "sector": null,
+      "price": 118.71,
+      "volume": 64294.75,
+      "traded_value": 7632429.7725,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ANL",
+      "name": "Azgard Nine Ltd",
+      "sector": null,
+      "price": 9.0,
+      "volume": 846316.98,
+      "traded_value": 7616852.82,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 5.08,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "FPRM",
+      "name": "First Paramount Modaraba **",
+      "sector": null,
+      "price": 16.61,
+      "volume": 458485.92,
+      "traded_value": 7615451.1312,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 9.6,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "GADT",
+      "name": "Gadoon Textile Mills Ltd",
+      "sector": null,
+      "price": 288.24,
+      "volume": 25232.6,
+      "traded_value": 7273044.624,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 3.07,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
+      "screened": false
+    },
+    {
+      "ticker": "ECOP",
+      "name": "EcoPack Ltd",
+      "sector": null,
+      "price": 40.16,
+      "volume": 180492.99,
+      "traded_value": 7248598.478399999,
+      "change_pct": null,
+      "fundamental_score": 40.0,
+      "technical_score": 40.0,
+      "composite_score": 40.0,
+      "fundamental_notes": [
+        "No fundamentals data available yet \u2014 scored neutral-low by default."
+      ],
+      "technical_notes": [
+        "No technical data available yet \u2014 scored neutral-low by default."
+      ],
+      "entry_reference": null,
+      "pe_ratio": 4.67,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
+      "has_fundamentals": false,
+      "has_technicals": false,
       "screened": false
     },
     {
@@ -1898,9 +4803,12 @@
       "name": "Crescent Steel &amp; Allied Products",
       "sector": "Basic Materials",
       "price": 78.35,
-      "composite_score": 39.4,
+      "volume": 641886.59,
+      "traded_value": 50291814.32649999,
+      "change_pct": null,
       "fundamental_score": 29.476381643103405,
       "technical_score": 54.3,
+      "composite_score": 39.4,
       "fundamental_notes": [
         "Revenue has been shrinking at roughly -32% a year, based on the last 12 quarters.",
         "Net profit margin is worsening, currently about -14% of revenue.",
@@ -1926,13 +4834,15 @@
         "Dividend"
       ],
       "groups": [],
+      "has_fundamentals": true,
+      "has_technicals": true,
       "screened": true
     }
   ],
   "meta": [
     {
       "label": "note",
-      "value": "All 60 Stage-1 candidates; 40 have been fundamentally deep-screened so far (screened=true), 20 are pending (screened=false, shown with default neutral-low scores)."
+      "value": "All 150 Stage-1 candidates; 40 have been fundamentally deep-screened so far (screened=true), 110 are pending (screened=false, shown with default neutral-low scores -- they still have a chart if price history has been fetched)."
     }
   ]
 }

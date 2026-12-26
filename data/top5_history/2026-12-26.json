@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-26",
   "methodology": "composite = 0.6*fundamental + 0.4*technical, max 2 per sector, see docs/METHODOLOGY.md",
-  "candidates_considered": 60,
+  "candidates_considered": 150,
   "top5": [
     {
       "ticker": "FCCL",

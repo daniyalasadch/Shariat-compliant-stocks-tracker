@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
-MAX_CANDIDATES = 60
+MAX_CANDIDATES = 150
 MIN_TRADED_VALUE_PKR = 5_000_000  # price * volume floor, drops illiquid names
 
 

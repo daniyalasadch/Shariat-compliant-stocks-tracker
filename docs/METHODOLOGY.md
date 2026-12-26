@@ -28,12 +28,27 @@ Soft tilt (does not hard-exclude, just scores):
 - Price above its 200-day SMA is scored higher (trend confirmation) than price deep
   below it.
 
-Output: `data/candidates.json`, ~40-60 names, each with basic price/volume/momentum
-stats. This is the only step that runs across the *entire* universe.
+Output: `data/candidates.json`, up to 150 names (close to every name that clears the
+liquidity floor), each with basic price/volume/momentum stats. This is the only step
+that runs across the *entire* universe.
 
 ## Stage 2 — fundamental + technical deep-dive (weekly, candidates only)
 
-For each Stage 1 candidate (not the full universe — this is the expensive step):
+For each Stage 1 candidate (not the full universe — this is the expensive step), in
+two independent phases:
+
+- **Phase A, prices/charts**: fetched for every candidate, since a chart only needs
+  price history + technicals, not fundamentals. This is what makes a candidate's
+  candlestick chart appear on the dashboard, whether or not it has a composite score
+  yet.
+- **Phase B, fundamentals/scoring**: fetched for as many candidates as the Firecrawl
+  credit budget allows in a given run, most-liquid-first. A candidate without
+  fundamentals yet keeps a neutral placeholder score and shows "Pending" in the full
+  ranking table — it still has a chart, it just isn't eligible for the top 5 until
+  scored.
+
+Coverage of both phases builds up incrementally across weekly runs rather than
+needing to complete in one run.
 
 **Fundamentals (60% of composite score)** — EODHD via Firecrawl Alexandria
 (`fundamentals/company`), last 12 quarters minimum:

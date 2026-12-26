@@ -474,8 +474,8 @@ def export_chart_data(full_ranking):
 
     exported = []
     for row in full_ranking:
-        if not row.get("screened"):
-            continue
+        # Charts only need price history + technicals, not fundamentals -- a
+        # candidate can have a chart without a composite score yet.
         ticker = row["ticker"]
         price_src = DATA / "price_cache" / f"{ticker}.json"
         tech_src = DATA / "technicals_cache" / f"{ticker}.json"

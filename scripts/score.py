@@ -279,16 +279,12 @@ def load_group_affiliations():
     return ticker_to_group
 
 
-def main():
-    candidates_path = DATA / "candidates.json"
-    candidates = load_json(candidates_path)
-    if not candidates:
-        sys.exit("missing data/candidates.json — run stage1_filter.py first")
-
-    market_snapshot = load_json(DATA / "market_snapshot.json") or {"rows": []}
-    market_by_ticker = {r["ticker"]: r for r in market_snapshot["rows"]}
-    ticker_to_groups = load_group_affiliations()
-
+def score_all_candidates(candidates, market_by_ticker, ticker_to_groups):
+    """Score every Stage 1 candidate (not just the top 5). Returns a list
+    sorted by composite_score desc, each entry carrying `screened` (True if
+    fundamentals were available) so a caller can tell a real score from the
+    neutral placeholder used for a candidate still in Phase A (price/chart
+    only, fundamentals not fetched yet)."""
     # Pass 1: fundamentals/technicals/sector per candidate (needed before we
     # can compute sector P/E medians across the whole candidate set).
     prepared = []
@@ -336,9 +332,24 @@ def main():
             "groups": groups,
             "has_fundamentals": fundamentals is not None,
             "has_technicals": technicals is not None and not technicals.get("error"),
+            "screened": fundamentals is not None,
         })
 
     scored.sort(key=lambda s: s["composite_score"], reverse=True)
+    return scored
+
+
+def main():
+    candidates_path = DATA / "candidates.json"
+    candidates = load_json(candidates_path)
+    if not candidates:
+        sys.exit("missing data/candidates.json — run stage1_filter.py first")
+
+    market_snapshot = load_json(DATA / "market_snapshot.json") or {"rows": []}
+    market_by_ticker = {r["ticker"]: r for r in market_snapshot["rows"]}
+    ticker_to_groups = load_group_affiliations()
+
+    scored = score_all_candidates(candidates, market_by_ticker, ticker_to_groups)
 
     picked, sector_counts = [], {}
     for s in scored:
