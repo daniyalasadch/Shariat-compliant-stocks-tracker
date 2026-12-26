@@ -1,0 +1,1 @@
+# Shariat-compliant-stocks-tracker
