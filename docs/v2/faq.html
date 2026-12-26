@@ -126,6 +126,12 @@
     <p><strong>Important limitation:</strong> this is peer-relative, not a comparison to the stock's own long-run average valuation (that would need years of historical P/E data this tracker doesn't currently pull). A stock can be "cheap vs. peers" while the whole sector is expensive, or vice versa. Treat it as one data point, not a verdict.</p>
   </section>
 
+  <section class="card" id="price-volume-pb">
+    <h2>What are the Price, Volume, and P/B columns, and the filters? <span class="new-tag">new in v2</span></h2>
+    <p><strong>Price</strong> is the latest close. <strong>Volume</strong> is that same latest trading day's shares traded for a company that's been deep-screened (its chart data has daily history); for a "Pending" company that hasn't been deep-screened yet, it's a 52-week average instead, marked <code>(avg)</code> so it's never confused with a real daily figure. <strong>P/B</strong> is price-to-book (share price &divide; book value per share) — a lower number means you're paying less relative to the company's accounting net worth, similar in spirit to P/E but against assets rather than earnings.</p>
+    <p>The filter bar above the full ranking table narrows it by Style, by cheap/in-line/expensive vs. peers, or by a P/E range — all client-side, instant, no new data fetched.</p>
+  </section>
+
   <section class="card" id="groups">
     <h2>What's a "group" tag, and the concentration warning? <span class="new-tag">new in v2</span></h2>
     <p>Several PSX-listed companies share a parent conglomerate or controlling family (e.g. Fauji Foundation owns both Fauji Fertilizer and Fauji Cement; the Attock Group owns both Attock Refinery and National Refinery). A problem at the parent, or at one listed sister company, can spill over into another even if they sit in different GICS sectors and so aren't caught by the sector cap.</p>

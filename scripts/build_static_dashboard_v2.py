@@ -57,6 +57,13 @@ TEMPLATE = """<!doctype html>
   .rationale-item .notes-list li {{ margin-bottom: 3px; }}
   .entry-ref {{ background: #15181c; border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; margin: 10px 0; font-size: 13px; }}
   .updated-at {{ color: var(--fg-muted); font-size: 12.5px; margin: 4px 0 0; }}
+  .filter-bar {{ display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px; margin: 10px 0 14px; }}
+  .filter-bar label {{ display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--fg-muted); }}
+  .filter-bar select, .filter-bar input {{ background: var(--panel); border: 1px solid var(--border); border-radius: 6px; color: var(--fg); padding: 6px 8px; font-size: 13px; }}
+  .filter-bar input[type="number"] {{ width: 80px; }}
+  .filter-bar button {{ background: var(--panel); border: 1px solid var(--border); border-radius: 6px; color: var(--fg); padding: 7px 12px; font-size: 13px; cursor: pointer; }}
+  .filter-bar button:hover {{ border-color: var(--fg-muted); }}
+  .filter-count {{ font-size: 12.5px; color: var(--fg-muted); }}
   .context-tag {{ font-size: 11px; font-weight: 400; color: var(--fg-muted); background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 2px 9px; margin-left: 8px; vertical-align: middle; }}
   .macro-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }}
   .macro-card {{ background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }}
@@ -196,10 +203,39 @@ TEMPLATE = """<!doctype html>
 
   <section>
     <h2>All {candidate_count} Stage-1 candidates, ranked</h2>
+    <p class="notes">Price, volume and P/B added, plus filters by style, valuation and P/E &mdash; see the <a href="faq.html#price-volume-pb">FAQ</a>.</p>
+    <div class="filter-bar">
+      <label>Style
+        <select id="filter-style">
+          <option value="">All</option>
+          <option value="Growth">Growth</option>
+          <option value="Value">Value</option>
+          <option value="Dividend">Dividend</option>
+          <option value="Momentum">Momentum</option>
+          <option value="Balanced">Balanced</option>
+        </select>
+      </label>
+      <label>vs. peers
+        <select id="filter-valuation">
+          <option value="">All</option>
+          <option value="cheap">Cheap</option>
+          <option value="in_line">In line</option>
+          <option value="expensive">Expensive</option>
+        </select>
+      </label>
+      <label>P/E min
+        <input type="number" id="filter-pe-min" step="0.1" placeholder="any">
+      </label>
+      <label>P/E max
+        <input type="number" id="filter-pe-max" step="0.1" placeholder="any">
+      </label>
+      <button type="button" id="filter-reset">Reset</button>
+      <span class="filter-count" id="filter-count"></span>
+    </div>
     <div class="table-wrap scroll420">
       <table>
         <thead>
-          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th>Style</th><th class="num">P/E</th><th>vs. peers</th><th class="num">Composite</th><th>Deep-screened?</th></tr>
+          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th>Style</th><th class="num">Price</th><th class="num">Volume</th><th class="num">P/E</th><th class="num">P/B</th><th>vs. peers</th><th class="num">Composite</th><th>Deep-screened?</th></tr>
         </thead>
         <tbody id="ranking-rows"></tbody>
       </table>
@@ -233,6 +269,14 @@ const CHART_TICKERS = {chart_tickers_json};
 function fmtNum(n, digits) {{
   if (n === null || n === undefined || Number.isNaN(n)) return '—';
   return Number(n).toLocaleString('en-US', {{ minimumFractionDigits: digits, maximumFractionDigits: digits }});
+}}
+
+function fmtVolume(d) {{
+  const v = d.last_volume;
+  if (v === null || v === undefined || Number.isNaN(v)) return '—';
+  const n = Number(v);
+  const compact = n >= 1e6 ? (n / 1e6).toFixed(2) + 'M' : n >= 1e3 ? (n / 1e3).toFixed(0) + 'K' : String(Math.round(n));
+  return d.last_volume_is_daily ? compact : compact + ' (avg)';
 }}
 
 document.getElementById('subtitle').textContent =
@@ -271,19 +315,61 @@ for (const d of TOP5) {{
 }}
 
 const rankBody = document.getElementById('ranking-rows');
-for (const d of FULL_RANKING) {{
-  const tr = document.createElement('tr');
-  tr.innerHTML =
-    '<td>' + d.ticker + '</td>' +
-    '<td>' + d.name + '</td>' +
-    '<td>' + (d.sector || '—') + '</td>' +
-    '<td>' + styleTagsHtml(d.style_tags) + '</td>' +
-    '<td class="num">' + (d.pe_ratio ? fmtNum(d.pe_ratio, 1) : '—') + '</td>' +
-    '<td>' + valuationHtml(d) + '</td>' +
-    '<td class="num">' + fmtNum(d.composite_score, 1) + '</td>' +
-    '<td>' + (d.screened ? 'Yes' : 'Pending') + '</td>';
-  rankBody.appendChild(tr);
+const filterCount = document.getElementById('filter-count');
+const styleSel = document.getElementById('filter-style');
+const valSel = document.getElementById('filter-valuation');
+const peMinInput = document.getElementById('filter-pe-min');
+const peMaxInput = document.getElementById('filter-pe-max');
+const filterResetBtn = document.getElementById('filter-reset');
+
+function renderRankingRows(rows) {{
+  rankBody.innerHTML = '';
+  for (const d of rows) {{
+    const tr = document.createElement('tr');
+    tr.innerHTML =
+      '<td>' + d.ticker + '</td>' +
+      '<td>' + d.name + '</td>' +
+      '<td>' + (d.sector || '—') + '</td>' +
+      '<td>' + styleTagsHtml(d.style_tags) + '</td>' +
+      '<td class="num">' + fmtNum(d.last_close, 2) + '</td>' +
+      '<td class="num">' + fmtVolume(d) + '</td>' +
+      '<td class="num">' + (d.pe_ratio ? fmtNum(d.pe_ratio, 1) : '—') + '</td>' +
+      '<td class="num">' + (d.price_to_book ? fmtNum(d.price_to_book, 2) : '—') + '</td>' +
+      '<td>' + valuationHtml(d) + '</td>' +
+      '<td class="num">' + fmtNum(d.composite_score, 1) + '</td>' +
+      '<td>' + (d.screened ? 'Yes' : 'Pending') + '</td>';
+    rankBody.appendChild(tr);
+  }}
+  filterCount.textContent = rows.length === FULL_RANKING.length
+    ? ''
+    : 'Showing ' + rows.length + ' of ' + FULL_RANKING.length;
 }}
+
+function applyFilters() {{
+  const style = styleSel.value;
+  const valuation = valSel.value;
+  const peMin = peMinInput.value === '' ? null : Number(peMinInput.value);
+  const peMax = peMaxInput.value === '' ? null : Number(peMaxInput.value);
+  const filtered = FULL_RANKING.filter(d => {{
+    if (style && !(d.style_tags || []).includes(style)) return false;
+    if (valuation && d.valuation_read !== valuation) return false;
+    if (peMin !== null && (d.pe_ratio === null || d.pe_ratio === undefined || d.pe_ratio < peMin)) return false;
+    if (peMax !== null && (d.pe_ratio === null || d.pe_ratio === undefined || d.pe_ratio > peMax)) return false;
+    return true;
+  }});
+  renderRankingRows(filtered);
+}}
+
+[styleSel, valSel, peMinInput, peMaxInput].forEach(el => el.addEventListener('input', applyFilters));
+filterResetBtn.addEventListener('click', () => {{
+  styleSel.value = '';
+  valSel.value = '';
+  peMinInput.value = '';
+  peMaxInput.value = '';
+  applyFilters();
+}});
+
+renderRankingRows(FULL_RANKING);
 
 function bulletList(items) {{
   if (!items || !items.length) return '<span class="notes">—</span>';

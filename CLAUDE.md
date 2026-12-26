@@ -16,8 +16,10 @@ queries, no API keys — everything is baked in at build time):**
 - **v2**: https://daniyalasadch.github.io/Shariat-compliant-stocks-tracker/v2/ — built
   by `scripts/build_static_dashboard_v2.py` → `docs/v2/index.html`. Adds volume on the
   candlestick chart, style tags, P/E-vs-sector-peers, group/concentration warnings,
-  weekly sector policy notes, a macro snapshot, and the backtest log. **Rebuild both
-  every run** — they share the same underlying data, just render differently.
+  weekly sector policy notes, a macro snapshot, the backtest log, and (full ranking
+  table) Price/Volume/P-B columns plus client-side filters by style, valuation and
+  P/E. **Rebuild both every run** — they share the same underlying data, just render
+  differently.
 
 (There is also an older Claude Artifact "Data"-type dashboard from the very first run,
 slug/URL in `data/dashboard_artifact.json`. It's no longer the priority — the user

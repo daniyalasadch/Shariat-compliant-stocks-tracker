@@ -311,10 +311,26 @@ def score_all_candidates(candidates, market_by_ticker, ticker_to_groups):
 
         snapshot_row = market_by_ticker.get(ticker, {})
         pe = snapshot_row.get("pe_ratio")
+        price_to_book = snapshot_row.get("price_to_book")
         dividend_yield = snapshot_row.get("dividend_yield_snapshot")
         val_read, val_note = valuation_note(pe, sector, sector_medians)
         tags = style_tags(f_score, t_score, dividend_yield, val_read)
         groups = ticker_to_groups.get(ticker, [])
+
+        # Prefer the actual latest trading day's close/volume from the daily
+        # OHLCV cache (same source the chart uses) over the cheap snapshot's
+        # price/52-week-average-volume, when a candidate has one.
+        price_history = load_json(DATA / "price_cache" / f"{ticker}.json")
+        last_close, last_volume, last_trade_date = None, None, None
+        if isinstance(price_history, list) and price_history:
+            last_row = price_history[-1]
+            last_close = last_row.get("close")
+            last_volume = last_row.get("volume")
+            last_trade_date = last_row.get("date")
+        if last_close is None:
+            last_close = cand.get("price")
+        if last_volume is None:
+            last_volume = cand.get("volume")  # 52-week average, best we have
 
         scored.append({
             **cand,
@@ -326,10 +342,15 @@ def score_all_candidates(candidates, market_by_ticker, ticker_to_groups):
             "technical_notes": t_notes,
             "entry_reference": entry,
             "pe_ratio": pe,
+            "price_to_book": price_to_book,
             "valuation_read": val_read,
             "valuation_note": val_note,
             "style_tags": tags,
             "groups": groups,
+            "last_close": last_close,
+            "last_volume": last_volume,
+            "last_volume_is_daily": last_trade_date is not None,
+            "last_trade_date": last_trade_date,
             "has_fundamentals": fundamentals is not None,
             "has_technicals": technicals is not None and not technicals.get("error"),
             "screened": fundamentals is not None,

@@ -29,6 +29,7 @@
         "note": "Recent 60-day trading range: support ~PKR 49.06, resistance ~PKR 63.86. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 8.69,
+      "price_to_book": 1.43,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 8.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
@@ -40,6 +41,10 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "last_close": 57.36,
+      "last_volume": 2601075,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -73,6 +78,7 @@
         "note": "Recent 60-day trading range: support ~PKR 935.00, resistance ~PKR 1298.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.76,
+      "price_to_book": 2.09,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 6.8, versus a 5.0 median among its screened sector peers -- about 35% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
@@ -84,6 +90,10 @@
           "group_name": "Bibojee Group"
         }
       ],
+      "last_close": 1098.38,
+      "last_volume": 15328,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -117,12 +127,17 @@
         "note": "Recent 60-day trading range: support ~PKR 173.15, resistance ~PKR 215.31. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 9.65,
+      "price_to_book": 0.69,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 9.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Growth"
       ],
       "groups": [],
+      "last_close": 191.02,
+      "last_volume": 1092485,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -156,6 +171,7 @@
         "note": "Recent 60-day trading range: support ~PKR 271.95, resistance ~PKR 321.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 4.95,
+      "price_to_book": 0.76,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 5.0, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
@@ -163,6 +179,10 @@
         "Growth"
       ],
       "groups": [],
+      "last_close": 279.12,
+      "last_volume": 2781458,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -196,12 +216,17 @@
         "note": "Recent 60-day trading range: support ~PKR 28.01, resistance ~PKR 36.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.79,
+      "price_to_book": 0.49,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 6.8, versus a 5.0 median among its screened sector peers -- about 36% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 28.25,
+      "last_volume": 2559479,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -235,12 +260,17 @@
         "note": "Recent 60-day trading range: support ~PKR 192.62, resistance ~PKR 232.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 5.9,
+      "price_to_book": 0.67,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 5.9, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 199.51,
+      "last_volume": 1413717,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -274,12 +304,17 @@
         "note": "Recent 60-day trading range: support ~PKR 11.51, resistance ~PKR 15.06. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.43,
+      "price_to_book": 1.1,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 6.4, close to the 6.4 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 12.15,
+      "last_volume": 1681956,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -313,12 +348,17 @@
         "note": "Recent 60-day trading range: support ~PKR 186.10, resistance ~PKR 215.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 5.42,
+      "price_to_book": 1.0,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 5.4, close to the 5.4 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 207.3,
+      "last_volume": 972222,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -352,6 +392,7 @@
         "note": "Recent 60-day trading range: support ~PKR 819.00, resistance ~PKR 1250.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 3.98,
+      "price_to_book": 0.46,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 4.0, versus a 5.2 median among its screened sector peers -- about 23% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
@@ -363,6 +404,10 @@
           "group_name": "Attock Group (Pharaon family / Attock Oil Company)"
         }
       ],
+      "last_close": 826,
+      "last_volume": 161580,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -396,12 +441,17 @@
         "note": "Recent 60-day trading range: support ~PKR 516.06, resistance ~PKR 585.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 10.83,
+      "price_to_book": 3.35,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 10.8, close to the 10.8 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 535.67,
+      "last_volume": 423866,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -435,6 +485,7 @@
         "note": "Recent 60-day trading range: support ~PKR 382.13, resistance ~PKR 454.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.62,
+      "price_to_book": 1.21,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 6.6, versus a 9.7 median among its screened sector peers -- about 31% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
@@ -446,6 +497,10 @@
           "group_name": "Yunus Brothers Group"
         }
       ],
+      "last_close": 402.33,
+      "last_volume": 600492,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -479,6 +534,7 @@
         "note": "Recent 60-day trading range: support ~PKR 622.25, resistance ~PKR 761.90. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 9.27,
+      "price_to_book": 2.51,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 9.3, versus a 5.2 median among its screened sector peers -- about 78% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
@@ -490,6 +546,10 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "last_close": 672.22,
+      "last_volume": 182627,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -523,6 +583,7 @@
         "note": "Recent 60-day trading range: support ~PKR 115.50, resistance ~PKR 138.38. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 2.71,
+      "price_to_book": 0.2,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 2.7, versus a 5.0 median among its screened sector peers -- about 46% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
@@ -534,6 +595,10 @@
           "group_name": "Nishat / Mansha family (Nishat Mills and Nishat Chunian)"
         }
       ],
+      "last_close": 120.28,
+      "last_volume": 594818,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -567,12 +632,17 @@
         "note": "Recent 60-day trading range: support ~PKR 78.65, resistance ~PKR 97.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 3.46,
+      "price_to_book": 0.64,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 3.5, versus a 5.4 median among its screened sector peers -- about 36% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
         "Value"
       ],
       "groups": [],
+      "last_close": 79.66,
+      "last_volume": 1269746,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -606,12 +676,17 @@
         "note": "Recent 60-day trading range: support ~PKR 85.50, resistance ~PKR 109.98. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 8.66,
+      "price_to_book": 1.05,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 8.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 98.24,
+      "last_volume": 2944798,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -645,12 +720,17 @@
         "note": "Recent 60-day trading range: support ~PKR 131.00, resistance ~PKR 157.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 10.12,
+      "price_to_book": 1.8,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 10.1, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 146.87,
+      "last_volume": 339624,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -684,6 +764,7 @@
         "note": "Recent 60-day trading range: support ~PKR 528.50, resistance ~PKR 590.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 9.85,
+      "price_to_book": 2.87,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 9.8, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
@@ -695,6 +776,10 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "last_close": 575.4,
+      "last_volume": 348184,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -728,12 +813,17 @@
         "note": "Recent 60-day trading range: support ~PKR 56.96, resistance ~PKR 70.05. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 7.81,
+      "price_to_book": 0.59,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 7.8, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 57.84,
+      "last_volume": 203566,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -767,12 +857,17 @@
         "note": "Recent 60-day trading range: support ~PKR 1200.00, resistance ~PKR 1721.90. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 3.23,
+      "price_to_book": 1.66,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 3.2, versus a 5.0 median among its screened sector peers -- about 35% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 1260.67,
+      "last_volume": 79684,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -806,12 +901,17 @@
         "note": "Recent 60-day trading range: support ~PKR 99.25, resistance ~PKR 113.49. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 10.81,
+      "price_to_book": 1.99,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 101.32,
+      "last_volume": 132324,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -845,12 +945,17 @@
         "note": "Recent 60-day trading range: support ~PKR 105.05, resistance ~PKR 121.83. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 20.96,
+      "price_to_book": 2.69,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 21.0, close to the 21.0 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 114.04,
+      "last_volume": 1688757,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -884,12 +989,17 @@
         "note": "Recent 60-day trading range: support ~PKR 25.21, resistance ~PKR 32.27. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 38.69,
+      "price_to_book": 0.85,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 38.7, close to the 38.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 27.47,
+      "last_volume": 5856428,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -923,12 +1033,17 @@
         "note": "Recent 60-day trading range: support ~PKR 67.22, resistance ~PKR 114.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 2.89,
+      "price_to_book": 0.8,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 2.9, versus a 5.2 median among its screened sector peers -- about 44% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 72.29,
+      "last_volume": 1819419,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -962,6 +1077,7 @@
         "note": "Recent 60-day trading range: support ~PKR 39.14, resistance ~PKR 56.02. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": null,
+      "price_to_book": 0.58,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
@@ -973,6 +1089,10 @@
           "group_name": "Nishat / Mansha family (Nishat Mills and Nishat Chunian)"
         }
       ],
+      "last_close": 40.3,
+      "last_volume": 2287107,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1006,6 +1126,7 @@
         "note": "Recent 60-day trading range: support ~PKR 244.00, resistance ~PKR 314.89. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.43,
+      "price_to_book": 1.08,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
@@ -1017,6 +1138,10 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "last_close": 296.91,
+      "last_volume": 700178,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1050,12 +1175,17 @@
         "note": "Recent 60-day trading range: support ~PKR 26.55, resistance ~PKR 43.75. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 5.22,
+      "price_to_book": 1.82,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 27.41,
+      "last_volume": 2312155,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1089,12 +1219,17 @@
         "note": "Recent 60-day trading range: support ~PKR 21.95, resistance ~PKR 27.25. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 7.02,
+      "price_to_book": 0.89,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 23.04,
+      "last_volume": 1766223,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1128,12 +1263,17 @@
         "note": "Recent 60-day trading range: support ~PKR 63.20, resistance ~PKR 79.60. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 11.38,
+      "price_to_book": 3.16,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 11.4, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 68.73,
+      "last_volume": 1040940,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1167,12 +1307,17 @@
         "note": "Recent 60-day trading range: support ~PKR 10.25, resistance ~PKR 14.37. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 5.27,
+      "price_to_book": 0.25,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 10.33,
+      "last_volume": 13500714,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1206,12 +1351,17 @@
         "note": "Recent 60-day trading range: support ~PKR 25.00, resistance ~PKR 34.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 2589.0,
+      "price_to_book": 5.45,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 2589.0, versus a 38.7 median among its screened sector peers -- about 6592% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 25.89,
+      "last_volume": 129324,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1245,12 +1395,17 @@
         "note": "Recent 60-day trading range: support ~PKR 28.85, resistance ~PKR 35.35. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 7.85,
+      "price_to_book": 0.93,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 7.8, versus a 38.7 median among its screened sector peers -- about 80% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 29.5,
+      "last_volume": 1186746,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1284,6 +1439,7 @@
         "note": "Recent 60-day trading range: support ~PKR 468.80, resistance ~PKR 584.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 4.41,
+      "price_to_book": 1.2,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
@@ -1295,6 +1451,10 @@
           "group_name": "Bibojee Group"
         }
       ],
+      "last_close": 496.06,
+      "last_volume": 107387,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1329,12 +1489,17 @@
         "note": "Recent 60-day trading range: support ~PKR 72.71, resistance ~PKR 84.29. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": null,
+      "price_to_book": 1.21,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 73.22,
+      "last_volume": 930007,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1369,12 +1534,17 @@
         "note": "Recent 60-day trading range: support ~PKR 13.20, resistance ~PKR 17.55. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 13.18,
+      "price_to_book": 0.44,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 13.2, versus a 9.7 median among its screened sector peers -- about 37% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 13.84,
+      "last_volume": 567090,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1409,12 +1579,17 @@
         "note": "Recent 60-day trading range: support ~PKR 340.23, resistance ~PKR 382.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 6.3,
+      "price_to_book": 0.5,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 6.3, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 342.24,
+      "last_volume": 731809,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1449,12 +1624,17 @@
         "note": "Recent 60-day trading range: support ~PKR 21.61, resistance ~PKR 26.57. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 7.5,
+      "price_to_book": 1.0,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 7.5, versus a 5.4 median among its screened sector peers -- about 38% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 22.87,
+      "last_volume": 16461518,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1489,6 +1669,7 @@
         "note": "Recent 60-day trading range: support ~PKR 396.12, resistance ~PKR 688.88. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 5.2,
+      "price_to_book": 0.47,
       "valuation_read": "in_line",
       "valuation_note": "Trading at a P/E of 5.2, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
       "style_tags": [
@@ -1500,6 +1681,10 @@
           "group_name": "Attock Group (Pharaon family / Attock Oil Company)"
         }
       ],
+      "last_close": 400.8,
+      "last_volume": 334394,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1534,6 +1719,7 @@
         "note": "Recent 60-day trading range: support ~PKR 30.20, resistance ~PKR 34.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": null,
+      "price_to_book": 1.17,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
@@ -1545,6 +1731,10 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "last_close": 33.03,
+      "last_volume": 234720,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1578,6 +1768,7 @@
         "note": "Recent 60-day trading range: support ~PKR 189.80, resistance ~PKR 226.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 12.59,
+      "price_to_book": 5.98,
       "valuation_read": "expensive",
       "valuation_note": "Trading at a P/E of 12.6, versus a 9.7 median among its screened sector peers -- about 30% above the sector median, on the more expensive side relative to peers right now.",
       "style_tags": [
@@ -1589,6 +1780,10 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "last_close": 224.02,
+      "last_volume": 766935,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
@@ -1612,6 +1807,7 @@
       ],
       "entry_reference": null,
       "pe_ratio": 40.8,
+      "price_to_book": 5.88,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
@@ -1623,6 +1819,10 @@
           "group_name": "Engro Holdings"
         }
       ],
+      "last_close": 143.2,
+      "last_volume": 1212368.5,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1646,12 +1846,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 12.98,
+      "price_to_book": 1.62,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 131.57,
+      "last_volume": 1153419.81,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1675,12 +1880,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 765.79,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 5.22,
+      "last_volume": 25940159.78,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1704,12 +1914,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 11.85,
+      "price_to_book": 0.87,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 23.93,
+      "last_volume": 5183781.42,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1733,12 +1948,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.35,
+      "price_to_book": 1.2,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 90.86,
+      "last_volume": 1122150.22,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1762,6 +1982,7 @@
       ],
       "entry_reference": null,
       "pe_ratio": 8.31,
+      "price_to_book": 0.96,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
@@ -1773,6 +1994,10 @@
           "group_name": "Atlas Group (Shirazi family)"
         }
       ],
+      "last_close": 188.17,
+      "last_volume": 541276.56,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1796,12 +2021,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 8.59,
+      "price_to_book": 1.61,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 30.31,
+      "last_volume": 3199820.62,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1825,12 +2055,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 11.57,
+      "price_to_book": 3.43,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 20.14,
+      "last_volume": 4800280.87,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1854,12 +2089,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 8.81,
+      "price_to_book": 1.12,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 255.79,
+      "last_volume": 376160.73,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1883,6 +2123,7 @@
       ],
       "entry_reference": null,
       "pe_ratio": 28.69,
+      "price_to_book": 3.1,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
@@ -1894,6 +2135,10 @@
           "group_name": "Fauji Foundation"
         }
       ],
+      "last_close": 14.06,
+      "last_volume": 6418912.22,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1917,12 +2162,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 5.9,
+      "price_to_book": 0.75,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 110.25,
+      "last_volume": 805837.11,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1946,12 +2196,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 3.89,
+      "price_to_book": 1.04,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 11.52,
+      "last_volume": 7645760.59,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -1975,12 +2230,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 17.48,
+      "price_to_book": 1.25,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 59.96,
+      "last_volume": 1420066.96,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2004,12 +2264,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 10.42,
+      "price_to_book": 3.0,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 327.93,
+      "last_volume": 255789.53,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2033,12 +2298,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 10.45,
+      "price_to_book": 2.13,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 97.99,
+      "last_volume": 806841.49,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2062,12 +2332,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.51,
+      "price_to_book": 1.38,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 280.5,
+      "last_volume": 280304.63,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2091,12 +2366,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 20.08,
+      "price_to_book": 1.08,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 44.18,
+      "last_volume": 1776929.35,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2120,12 +2400,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 17.4,
+      "price_to_book": 3.53,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 146.67,
+      "last_volume": 505591.0,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2149,12 +2434,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 2.42,
+      "price_to_book": 1.6,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 35.67,
+      "last_volume": 2059813.55,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2178,12 +2468,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 18.67,
+      "price_to_book": 10.85,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 295.9,
+      "last_volume": 240355.26,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2207,12 +2502,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.71,
+      "price_to_book": 1.06,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 19.66,
+      "last_volume": 2215048.35,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2236,12 +2536,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 285.17,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 17.11,
+      "last_volume": 2522813.32,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2265,12 +2570,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 14.93,
+      "price_to_book": 0.34,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 6.42,
+      "last_volume": 6498415.76,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2294,12 +2604,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.19,
+      "price_to_book": 0.73,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 14.73,
+      "last_volume": 2752078.99,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2323,12 +2638,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 17.58,
+      "price_to_book": 2.03,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 125.84,
+      "last_volume": 316459.13,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2352,12 +2672,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 4.13,
+      "price_to_book": 0.85,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 563.45,
+      "last_volume": 70381.16,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2381,12 +2706,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 19.44,
+      "price_to_book": 0.47,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 7.97,
+      "last_volume": 4786676.13,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2410,12 +2740,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.14,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 9.38,
+      "last_volume": 4033838.54,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2439,12 +2774,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 16.93,
+      "price_to_book": 1.57,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 749.71,
+      "last_volume": 49801.78,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2468,12 +2808,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.28,
+      "price_to_book": 0.65,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 11.07,
+      "last_volume": 3330383.76,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2497,12 +2842,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.42,
+      "price_to_book": 1.15,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 42.22,
+      "last_volume": 861021.17,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2526,12 +2876,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.51,
+      "price_to_book": 1.3,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 80.25,
+      "last_volume": 436598.67,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2555,12 +2910,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 12.28,
+      "price_to_book": 4.71,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 668.48,
+      "last_volume": 51750.13,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2584,12 +2944,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 4.58,
+      "price_to_book": 0.34,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 19.02,
+      "last_volume": 1814789.01,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2613,12 +2978,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.86,
+      "price_to_book": 1.11,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 183.16,
+      "last_volume": 185747.69,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2642,12 +3012,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 3.87,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 32.69,
+      "last_volume": 1000919.09,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2671,12 +3046,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 8.66,
+      "price_to_book": 0.19,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 6.15,
+      "last_volume": 4754598.97,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2700,12 +3080,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.56,
+      "price_to_book": 0.52,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 95.28,
+      "last_volume": 302980.57,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2729,12 +3114,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 12.66,
+      "price_to_book": 2.9,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 1030.31,
+      "last_volume": 27492.07,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2758,12 +3148,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.3,
+      "price_to_book": 1.03,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 33.02,
+      "last_volume": 808932.27,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2787,12 +3182,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 4.36,
+      "price_to_book": 0.15,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 8.07,
+      "last_volume": 3258227.65,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2816,12 +3216,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.86,
+      "price_to_book": 1.31,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 245.0,
+      "last_volume": 104953.63,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2845,12 +3250,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 15.6,
+      "price_to_book": 1.34,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 3.9,
+      "last_volume": 6536324.42,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2874,12 +3284,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 12.47,
+      "price_to_book": 3.91,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 969.71,
+      "last_volume": 26011.26,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2903,12 +3318,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 31.48,
+      "price_to_book": 1.53,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 214.07,
+      "last_volume": 113535.29,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2932,12 +3352,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.43,
+      "price_to_book": 0.82,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 84.94,
+      "last_volume": 284772.21,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2961,12 +3386,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.66,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 21.5,
+      "last_volume": 1008573.04,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -2990,12 +3420,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.32,
+      "price_to_book": 0.4,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 138.45,
+      "last_volume": 155953.22,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3019,12 +3454,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 8.17,
+      "price_to_book": 1.36,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 172.41,
+      "last_volume": 120636.86,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3048,12 +3488,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.59,
+      "price_to_book": 1.11,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 158.85,
+      "last_volume": 127532.39,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3077,12 +3522,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 12.21,
+      "price_to_book": 1.09,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 15.38,
+      "last_volume": 1316961.98,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3106,12 +3556,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.32,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 21.26,
+      "last_volume": 951987.96,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3135,12 +3590,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 163.8,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 258.8,
+      "last_volume": 77620.42,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3164,12 +3624,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 16.07,
+      "price_to_book": 1.33,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 28.76,
+      "last_volume": 698390.94,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3193,12 +3658,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.82,
+      "price_to_book": 1.04,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 38.96,
+      "last_volume": 495992.13,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3222,12 +3692,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 11.51,
+      "price_to_book": 1.34,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 96.55,
+      "last_volume": 198343.67,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3251,12 +3726,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 28.58,
+      "price_to_book": 1.31,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 5.43,
+      "last_volume": 3512620.49,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3280,12 +3760,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 11.09,
+      "price_to_book": 1.5,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 41.49,
+      "last_volume": 456876.76,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3309,12 +3794,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 12.14,
+      "price_to_book": 1.09,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 9.23,
+      "last_volume": 2047556.69,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3338,12 +3828,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 15.7,
+      "price_to_book": 0.7,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 23.71,
+      "last_volume": 793981.72,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3367,12 +3862,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 10.16,
+      "price_to_book": 1.26,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 16.56,
+      "last_volume": 1114368.53,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3396,12 +3896,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.35,
+      "price_to_book": 0.37,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 89.11,
+      "last_volume": 202751.52,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3425,12 +3930,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 15.61,
+      "price_to_book": 2.62,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 22.63,
+      "last_volume": 798352.92,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3454,12 +3964,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 1.74,
+      "price_to_book": 0.22,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 112.48,
+      "last_volume": 159871.75,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3483,12 +3998,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.35,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 15.51,
+      "last_volume": 1125369.27,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3512,12 +4032,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 10.04,
+      "price_to_book": 1.23,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 35.76,
+      "last_volume": 487011.8,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3541,12 +4066,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 113.49,
+      "price_to_book": 0.4,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 60.15,
+      "last_volume": 285970.39,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3570,12 +4100,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.75,
+      "price_to_book": 2.2,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 5.47,
+      "last_volume": 3055798.35,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3599,12 +4134,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 8.84,
+      "price_to_book": 1.19,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 21.04,
+      "last_volume": 764878.73,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3628,12 +4168,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 4.4,
+      "price_to_book": 0.55,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 23.83,
+      "last_volume": 669033.11,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3657,12 +4202,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 3.55,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 42.27,
+      "last_volume": 368349.86,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3686,12 +4236,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.27,
+      "price_to_book": 0.86,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 36.97,
+      "last_volume": 412836.56,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3715,12 +4270,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 37.67,
+      "price_to_book": 0.71,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 10.17,
+      "last_volume": 1497703.6,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3744,12 +4304,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 33.0,
+      "price_to_book": 1.1,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 6.27,
+      "last_volume": 2395112.06,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3773,12 +4338,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.62,
+      "price_to_book": 0.6,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 41.96,
+      "last_volume": 350177.24,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3802,12 +4372,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 17.45,
+      "price_to_book": 1.48,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 39.09,
+      "last_volume": 363518.57,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3831,12 +4406,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 11.85,
+      "price_to_book": 1.1,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 35.19,
+      "last_volume": 386651.39,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3860,12 +4440,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 14.34,
+      "price_to_book": 1.56,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 13.05,
+      "last_volume": 1033709.57,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3889,12 +4474,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 13.5,
+      "price_to_book": 2.36,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 27.26,
+      "last_volume": 485667.6,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3918,12 +4508,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.67,
+      "price_to_book": 0.7,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 24.95,
+      "last_volume": 524574.63,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3947,12 +4542,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 18.64,
+      "price_to_book": 1.99,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 418.35,
+      "last_volume": 31178.71,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -3976,12 +4576,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 12.87,
+      "price_to_book": 3.91,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 102.8,
+      "last_volume": 124658.36,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4005,12 +4610,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 17.0,
+      "price_to_book": 8.32,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 1304.25,
+      "last_volume": 9764.0,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4034,12 +4644,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 10.27,
+      "price_to_book": 0.35,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 123.16,
+      "last_volume": 100505.01,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4063,12 +4678,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.51,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 22.84,
+      "last_volume": 533965.73,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4092,12 +4712,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.67,
+      "price_to_book": 1.31,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 25.71,
+      "last_volume": 453845.06,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4121,12 +4746,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 23.05,
+      "price_to_book": 1.48,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 345.03,
+      "last_volume": 33416.23,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4150,12 +4780,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.33,
+      "price_to_book": 2.14,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 22.0,
+      "last_volume": 512690.97,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4179,12 +4814,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.87,
+      "price_to_book": 0.94,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 11.55,
+      "last_volume": 961535.53,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4208,12 +4848,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 867.17,
+      "price_to_book": 0.17,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 52.03,
+      "last_volume": 206659.07,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4237,12 +4882,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.43,
+      "price_to_book": 1.25,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 220.94,
+      "last_volume": 47192.85,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4266,12 +4916,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.36,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 7.67,
+      "last_volume": 1348892.67,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4295,12 +4950,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 8.2,
+      "price_to_book": 1.05,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 127.74,
+      "last_volume": 78745.82,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4324,12 +4984,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 9.39,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 7.14,
+      "last_volume": 1375105.96,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4353,12 +5018,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 41.33,
+      "price_to_book": 1.26,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 22.73,
+      "last_volume": 425436.14,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4382,12 +5052,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 5.64,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 41.29,
+      "last_volume": 233273.69,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4411,12 +5086,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 14.99,
+      "price_to_book": 0.28,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 15.59,
+      "last_volume": 592231.77,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4440,12 +5120,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 2.88,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 295.54,
+      "last_volume": 31168.43,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4469,12 +5154,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.79,
+      "price_to_book": 1.58,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 432.43,
+      "last_volume": 21211.39,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4498,12 +5188,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 6.08,
+      "price_to_book": 0.85,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 47.58,
+      "last_volume": 188487.48,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4527,12 +5222,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 1.41,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 5.45,
+      "last_volume": 1634312.52,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4556,12 +5256,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 15.53,
+      "price_to_book": 2.73,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 94.72,
+      "last_volume": 93512.96,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4585,12 +5290,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.64,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 632.35,
+      "last_volume": 13801.94,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4614,12 +5324,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 5.83,
+      "price_to_book": 0.4,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 77.26,
+      "last_volume": 110271.54,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4643,12 +5358,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 7.25,
+      "price_to_book": 0.23,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 122.23,
+      "last_volume": 64307.67,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4672,12 +5392,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": null,
+      "price_to_book": 0.15,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 118.71,
+      "last_volume": 64294.75,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4701,12 +5426,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 5.08,
+      "price_to_book": 0.28,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 9.0,
+      "last_volume": 846316.98,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4730,12 +5460,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 9.6,
+      "price_to_book": 0.41,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 16.61,
+      "last_volume": 458485.92,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4759,12 +5494,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 3.07,
+      "price_to_book": 0.29,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Balanced"
       ],
       "groups": [],
+      "last_close": 288.24,
+      "last_volume": 25232.6,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4788,12 +5528,17 @@
       ],
       "entry_reference": null,
       "pe_ratio": 4.67,
+      "price_to_book": 0.97,
       "valuation_read": null,
       "valuation_note": null,
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 40.16,
+      "last_volume": 180492.99,
+      "last_volume_is_daily": false,
+      "last_trade_date": null,
       "has_fundamentals": false,
       "has_technicals": false,
       "screened": false
@@ -4828,12 +5573,17 @@
         "note": "Recent 60-day trading range: support ~PKR 77.10, resistance ~PKR 91.87. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
       "pe_ratio": 4.71,
+      "price_to_book": 0.64,
       "valuation_read": "cheap",
       "valuation_note": "Trading at a P/E of 4.7, versus a 9.7 median among its screened sector peers -- about 51% below the sector median, on the cheaper side relative to peers right now.",
       "style_tags": [
         "Dividend"
       ],
       "groups": [],
+      "last_close": 78.35,
+      "last_volume": 42467,
+      "last_volume_is_daily": true,
+      "last_trade_date": "2026-12-24",
       "has_fundamentals": true,
       "has_technicals": true,
       "screened": true
