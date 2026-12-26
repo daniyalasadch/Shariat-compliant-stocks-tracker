@@ -1,0 +1,18 @@
+{
+  "ticker": "SAZEW",
+  "as_of": "2026-12-24",
+  "last_price": 1260.67,
+  "sma50": 1410.8968,
+  "sma200": 1802.92755,
+  "rsi14": 28.77566491743923,
+  "macd": -54.146440777849875,
+  "macd_signal": -48.464651230683266,
+  "macd_hist": -5.681789547166609,
+  "support_daily_20d": 1200.0,
+  "resistance_daily_20d": 1448.0,
+  "support_daily_60d": 1200.0,
+  "resistance_daily_60d": 1721.9,
+  "support_weekly_26w": 1200.0,
+  "resistance_weekly_26w": 2125.0,
+  "volume_trend_10d": 2.6223281806967713
+}

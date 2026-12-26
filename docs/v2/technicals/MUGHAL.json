@@ -1,0 +1,18 @@
+{
+  "ticker": "MUGHAL",
+  "as_of": "2026-12-24",
+  "last_price": 57.84,
+  "sma50": 61.101758,
+  "sma200": 70.4585075,
+  "rsi14": 32.31667260693183,
+  "macd": -0.9982825498392458,
+  "macd_signal": -0.7284416667300053,
+  "macd_hist": -0.2698408831092405,
+  "support_daily_20d": 57.0,
+  "resistance_daily_20d": 62.89,
+  "support_daily_60d": 56.96,
+  "resistance_daily_60d": 70.05,
+  "support_weekly_26w": 56.96,
+  "resistance_weekly_26w": 94.25,
+  "volume_trend_10d": 0.8496315783787288
+}

@@ -1,0 +1,31 @@
+{
+  "fetched_at": "2026-12-26",
+  "as_of_note": "Figures below are sourced from SBP's own published Monetary Policy Report (Aug 2026, the most recent full report found), IMF Article IV documentation (Dec 2026), and market exchange-rate reporting (mid-to-late Dec 2026). A more recent SBP MPC decision may exist since August -- check sbp.org.pk directly for the latest.",
+  "policy_rate": {
+    "value_pct": 11.5,
+    "as_of": "2026-07",
+    "note": "SBP held the policy rate steady at 11.5% in its June and July 2026 MPC meetings, assessing the real rate as adequately positive to guide inflation back to its 5-7% medium-term target range.",
+    "source": "https://www.sbp.org.pk/assets/document/publications/MPR-Aug-2026.pdf"
+  },
+  "inflation_cpi": {
+    "value_pct": 7.1,
+    "as_of": "FY26 average",
+    "note": "Headline inflation averaged 7.1% over FY26, near the upper bound of SBP's 5-7% target band -- up from 5.5% in July-February FY26 after a spike (10.2% average March-June FY26) tied to a Middle East conflict-driven energy price shock.",
+    "source": "https://www.sbp.org.pk/assets/document/publications/MPR-Aug-2026.pdf"
+  },
+  "pkr_usd": {
+    "value": 276.15,
+    "as_of": "2026-12-22",
+    "note": "Interbank closing rate. TradingEconomics models project it trading around 276 over the current quarter and roughly 274 a year out -- i.e. broadly stable near-term expectations, not a forecast of a specific move.",
+    "source": "https://tradingeconomics.com/pakistan/currency"
+  },
+  "fx_reserves": {
+    "note": "SBP was targeting FX reserves of $20.20 billion by end-December 2026, after they had declined to about $17.0 billion as of July 31, 2026 amid sizable debt repayments.",
+    "source": "https://www.sbp.org.pk/assets/document/publications/MPR-Aug-2026.pdf"
+  },
+  "imf_program": {
+    "status": "active, on track",
+    "note": "The IMF Executive Board completed the 4th review under Pakistan's Extended Fund Facility (EFF) and the 3rd review under the Resilience and Sustainability Facility (RSF) arrangement on Dec 11-12, 2026, alongside the 2026 Article IV Consultation (published Dec 18, 2026). IMF projects 2026 real GDP growth of 3.6% and consumer price inflation of 7.1%.",
+    "source": "https://www.imf.org/en/countries/pak"
+  }
+}

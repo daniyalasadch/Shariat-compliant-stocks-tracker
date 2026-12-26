@@ -1,0 +1,18 @@
+{
+  "ticker": "FCL",
+  "as_of": "2026-12-24",
+  "last_price": 23.04,
+  "sma50": 23.342399999999998,
+  "sma200": 23.99275,
+  "rsi14": 46.69573804750654,
+  "macd": -0.22756689855297196,
+  "macd_signal": -0.22743517223224913,
+  "macd_hist": -0.00013172632072283585,
+  "support_daily_20d": 22.48,
+  "resistance_daily_20d": 23.7,
+  "support_daily_60d": 21.95,
+  "resistance_daily_60d": 27.25,
+  "support_weekly_26w": 21.95,
+  "resistance_weekly_26w": 29.75,
+  "volume_trend_10d": 0.7300946426300505
+}

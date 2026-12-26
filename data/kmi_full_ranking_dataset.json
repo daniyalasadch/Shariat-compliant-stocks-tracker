@@ -25,6 +25,18 @@
         "near_term_resistance": 63.86,
         "note": "Recent 60-day trading range: support ~PKR 49.06, resistance ~PKR 63.86. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 8.69,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 8.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Growth"
+      ],
+      "groups": [
+        {
+          "group_id": "fauji_foundation",
+          "group_name": "Fauji Foundation"
+        }
+      ],
       "screened": true
     },
     {
@@ -52,6 +64,18 @@
         "near_term_resistance": 1298.0,
         "note": "Recent 60-day trading range: support ~PKR 935.00, resistance ~PKR 1298.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 6.76,
+      "valuation_read": "expensive",
+      "valuation_note": "Trading at a P/E of 6.8, versus a 5.0 median among its screened sector peers -- about 35% above the sector median, on the more expensive side relative to peers right now.",
+      "style_tags": [
+        "Growth"
+      ],
+      "groups": [
+        {
+          "group_id": "bibojee_group",
+          "group_name": "Bibojee Group"
+        }
+      ],
       "screened": true
     },
     {
@@ -79,6 +103,13 @@
         "near_term_resistance": 215.31,
         "note": "Recent 60-day trading range: support ~PKR 173.15, resistance ~PKR 215.31. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 9.65,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 9.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Growth"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -106,6 +137,14 @@
         "near_term_resistance": 321.4,
         "note": "Recent 60-day trading range: support ~PKR 271.95, resistance ~PKR 321.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 4.95,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 5.0, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Dividend",
+        "Growth"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -133,6 +172,13 @@
         "near_term_resistance": 36.4,
         "note": "Recent 60-day trading range: support ~PKR 28.01, resistance ~PKR 36.40. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 6.79,
+      "valuation_read": "expensive",
+      "valuation_note": "Trading at a P/E of 6.8, versus a 5.0 median among its screened sector peers -- about 36% above the sector median, on the more expensive side relative to peers right now.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -160,6 +206,13 @@
         "near_term_resistance": 232.1,
         "note": "Recent 60-day trading range: support ~PKR 192.62, resistance ~PKR 232.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 5.9,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 5.9, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -187,6 +240,13 @@
         "near_term_resistance": 15.06,
         "note": "Recent 60-day trading range: support ~PKR 11.51, resistance ~PKR 15.06. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 6.43,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 6.4, close to the 6.4 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -214,6 +274,13 @@
         "near_term_resistance": 215.1,
         "note": "Recent 60-day trading range: support ~PKR 186.10, resistance ~PKR 215.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 5.42,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 5.4, close to the 5.4 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -241,6 +308,18 @@
         "near_term_resistance": 1250.0,
         "note": "Recent 60-day trading range: support ~PKR 819.00, resistance ~PKR 1250.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 3.98,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 4.0, versus a 5.2 median among its screened sector peers -- about 23% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Value"
+      ],
+      "groups": [
+        {
+          "group_id": "attock_group",
+          "group_name": "Attock Group (Pharaon family / Attock Oil Company)"
+        }
+      ],
       "screened": true
     },
     {
@@ -268,6 +347,13 @@
         "near_term_resistance": 585.0,
         "note": "Recent 60-day trading range: support ~PKR 516.06, resistance ~PKR 585.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 10.83,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 10.8, close to the 10.8 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -295,6 +381,18 @@
         "near_term_resistance": 454.5,
         "note": "Recent 60-day trading range: support ~PKR 382.13, resistance ~PKR 454.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 6.62,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 6.6, versus a 9.7 median among its screened sector peers -- about 31% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Value"
+      ],
+      "groups": [
+        {
+          "group_id": "yunus_brothers_group",
+          "group_name": "Yunus Brothers Group"
+        }
+      ],
       "screened": true
     },
     {
@@ -322,6 +420,18 @@
         "near_term_resistance": 761.9,
         "note": "Recent 60-day trading range: support ~PKR 622.25, resistance ~PKR 761.90. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 9.27,
+      "valuation_read": "expensive",
+      "valuation_note": "Trading at a P/E of 9.3, versus a 5.2 median among its screened sector peers -- about 78% above the sector median, on the more expensive side relative to peers right now.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "fauji_foundation",
+          "group_name": "Fauji Foundation"
+        }
+      ],
       "screened": true
     },
     {
@@ -349,6 +459,18 @@
         "near_term_resistance": 138.38,
         "note": "Recent 60-day trading range: support ~PKR 115.50, resistance ~PKR 138.38. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 2.71,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 2.7, versus a 5.0 median among its screened sector peers -- about 46% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Value"
+      ],
+      "groups": [
+        {
+          "group_id": "nishat_mansha_family",
+          "group_name": "Nishat / Mansha family (Nishat Mills and Nishat Chunian)"
+        }
+      ],
       "screened": true
     },
     {
@@ -376,6 +498,13 @@
         "near_term_resistance": 97.0,
         "note": "Recent 60-day trading range: support ~PKR 78.65, resistance ~PKR 97.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 3.46,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 3.5, versus a 5.4 median among its screened sector peers -- about 36% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Value"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -403,6 +532,13 @@
         "near_term_resistance": 109.98,
         "note": "Recent 60-day trading range: support ~PKR 85.50, resistance ~PKR 109.98. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 8.66,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 8.7, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -430,6 +566,13 @@
         "near_term_resistance": 157.0,
         "note": "Recent 60-day trading range: support ~PKR 131.00, resistance ~PKR 157.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 10.12,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 10.1, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -457,6 +600,18 @@
         "near_term_resistance": 590.0,
         "note": "Recent 60-day trading range: support ~PKR 528.50, resistance ~PKR 590.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 9.85,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 9.8, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [
+        {
+          "group_id": "fauji_foundation",
+          "group_name": "Fauji Foundation"
+        }
+      ],
       "screened": true
     },
     {
@@ -484,6 +639,13 @@
         "near_term_resistance": 70.05,
         "note": "Recent 60-day trading range: support ~PKR 56.96, resistance ~PKR 70.05. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 7.81,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 7.8, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -511,6 +673,13 @@
         "near_term_resistance": 1721.9,
         "note": "Recent 60-day trading range: support ~PKR 1200.00, resistance ~PKR 1721.90. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 3.23,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 3.2, versus a 5.0 median among its screened sector peers -- about 35% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -538,6 +707,13 @@
         "near_term_resistance": 113.49,
         "note": "Recent 60-day trading range: support ~PKR 99.25, resistance ~PKR 113.49. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 10.81,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -565,6 +741,13 @@
         "near_term_resistance": 121.83,
         "note": "Recent 60-day trading range: support ~PKR 105.05, resistance ~PKR 121.83. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 20.96,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 21.0, close to the 21.0 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -592,6 +775,13 @@
         "near_term_resistance": 32.27,
         "note": "Recent 60-day trading range: support ~PKR 25.21, resistance ~PKR 32.27. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 38.69,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 38.7, close to the 38.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -619,6 +809,13 @@
         "near_term_resistance": 114.5,
         "note": "Recent 60-day trading range: support ~PKR 67.22, resistance ~PKR 114.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 2.89,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 2.9, versus a 5.2 median among its screened sector peers -- about 44% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -646,6 +843,18 @@
         "near_term_resistance": 56.02,
         "note": "Recent 60-day trading range: support ~PKR 39.14, resistance ~PKR 56.02. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [
+        {
+          "group_id": "nishat_mansha_family",
+          "group_name": "Nishat / Mansha family (Nishat Mills and Nishat Chunian)"
+        }
+      ],
       "screened": true
     },
     {
@@ -673,6 +882,18 @@
         "near_term_resistance": 314.89,
         "note": "Recent 60-day trading range: support ~PKR 244.00, resistance ~PKR 314.89. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 6.43,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "engro_holdings",
+          "group_name": "Engro Holdings"
+        }
+      ],
       "screened": true
     },
     {
@@ -700,6 +921,13 @@
         "near_term_resistance": 43.75,
         "note": "Recent 60-day trading range: support ~PKR 26.55, resistance ~PKR 43.75. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 5.22,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -727,6 +955,13 @@
         "near_term_resistance": 27.25,
         "note": "Recent 60-day trading range: support ~PKR 21.95, resistance ~PKR 27.25. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 7.02,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -754,6 +989,13 @@
         "near_term_resistance": 79.6,
         "note": "Recent 60-day trading range: support ~PKR 63.20, resistance ~PKR 79.60. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 11.38,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 11.4, close to the 9.7 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -781,6 +1023,13 @@
         "near_term_resistance": 14.37,
         "note": "Recent 60-day trading range: support ~PKR 10.25, resistance ~PKR 14.37. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 5.27,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -808,6 +1057,13 @@
         "near_term_resistance": 34.5,
         "note": "Recent 60-day trading range: support ~PKR 25.00, resistance ~PKR 34.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 2589.0,
+      "valuation_read": "expensive",
+      "valuation_note": "Trading at a P/E of 2589.0, versus a 38.7 median among its screened sector peers -- about 6592% above the sector median, on the more expensive side relative to peers right now.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -835,6 +1091,13 @@
         "near_term_resistance": 35.35,
         "note": "Recent 60-day trading range: support ~PKR 28.85, resistance ~PKR 35.35. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 7.85,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 7.8, versus a 38.7 median among its screened sector peers -- about 80% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -862,6 +1125,18 @@
         "near_term_resistance": 584.0,
         "note": "Recent 60-day trading range: support ~PKR 468.80, resistance ~PKR 584.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 4.41,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "bibojee_group",
+          "group_name": "Bibojee Group"
+        }
+      ],
       "screened": true
     },
     {
@@ -890,6 +1165,13 @@
         "near_term_resistance": 84.29,
         "note": "Recent 60-day trading range: support ~PKR 72.71, resistance ~PKR 84.29. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -918,6 +1200,13 @@
         "near_term_resistance": 17.55,
         "note": "Recent 60-day trading range: support ~PKR 13.20, resistance ~PKR 17.55. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 13.18,
+      "valuation_read": "expensive",
+      "valuation_note": "Trading at a P/E of 13.2, versus a 9.7 median among its screened sector peers -- about 37% above the sector median, on the more expensive side relative to peers right now.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -946,6 +1235,13 @@
         "near_term_resistance": 382.5,
         "note": "Recent 60-day trading range: support ~PKR 340.23, resistance ~PKR 382.50. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 6.3,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 6.3, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -974,6 +1270,13 @@
         "near_term_resistance": 26.57,
         "note": "Recent 60-day trading range: support ~PKR 21.61, resistance ~PKR 26.57. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 7.5,
+      "valuation_read": "expensive",
+      "valuation_note": "Trading at a P/E of 7.5, versus a 5.4 median among its screened sector peers -- about 38% above the sector median, on the more expensive side relative to peers right now.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": true
     },
     {
@@ -1002,6 +1305,18 @@
         "near_term_resistance": 688.88,
         "note": "Recent 60-day trading range: support ~PKR 396.12, resistance ~PKR 688.88. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 5.2,
+      "valuation_read": "in_line",
+      "valuation_note": "Trading at a P/E of 5.2, close to the 5.2 median among its screened sector peers -- not obviously cheap or expensive relative to peers.",
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "attock_group",
+          "group_name": "Attock Group (Pharaon family / Attock Oil Company)"
+        }
+      ],
       "screened": true
     },
     {
@@ -1030,6 +1345,18 @@
         "near_term_resistance": 34.0,
         "note": "Recent 60-day trading range: support ~PKR 30.20, resistance ~PKR 34.00. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "engro_holdings",
+          "group_name": "Engro Holdings"
+        }
+      ],
       "screened": true
     },
     {
@@ -1057,6 +1384,18 @@
         "near_term_resistance": 226.1,
         "note": "Recent 60-day trading range: support ~PKR 189.80, resistance ~PKR 226.10. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 12.59,
+      "valuation_read": "expensive",
+      "valuation_note": "Trading at a P/E of 12.6, versus a 9.7 median among its screened sector peers -- about 30% above the sector median, on the more expensive side relative to peers right now.",
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [
+        {
+          "group_id": "engro_holdings",
+          "group_name": "Engro Holdings"
+        }
+      ],
       "screened": true
     },
     {
@@ -1074,6 +1413,18 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 40.8,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "engro_holdings",
+          "group_name": "Engro Holdings"
+        }
+      ],
       "screened": false
     },
     {
@@ -1091,6 +1442,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 12.98,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1108,6 +1466,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": null,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1125,6 +1490,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 11.85,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1142,6 +1514,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 6.35,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1159,6 +1538,18 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 8.31,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "atlas_group",
+          "group_name": "Atlas Group (Shirazi family)"
+        }
+      ],
       "screened": false
     },
     {
@@ -1176,6 +1567,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 8.59,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1193,6 +1591,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 11.57,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1210,6 +1615,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 8.81,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1227,6 +1639,18 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 28.69,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [
+        {
+          "group_id": "fauji_foundation",
+          "group_name": "Fauji Foundation"
+        }
+      ],
       "screened": false
     },
     {
@@ -1244,6 +1668,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 5.9,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1261,6 +1692,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 3.89,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1278,6 +1716,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 17.48,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1295,6 +1740,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 10.42,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1312,6 +1764,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 10.45,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1329,6 +1788,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 7.51,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1346,6 +1812,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 20.08,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1363,6 +1836,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 17.4,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1380,6 +1860,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 2.42,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Balanced"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1397,6 +1884,13 @@
         "No technical data available yet \u2014 scored neutral-low by default."
       ],
       "entry_reference": null,
+      "pe_ratio": 18.67,
+      "valuation_read": null,
+      "valuation_note": null,
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": false
     },
     {
@@ -1425,6 +1919,13 @@
         "near_term_resistance": 91.87,
         "note": "Recent 60-day trading range: support ~PKR 77.10, resistance ~PKR 91.87. Price near support has historically offered a better entry point and more room to the upside than price near resistance \u2014 this is a reference range from past prices, not a target or a recommendation to buy or sell."
       },
+      "pe_ratio": 4.71,
+      "valuation_read": "cheap",
+      "valuation_note": "Trading at a P/E of 4.7, versus a 9.7 median among its screened sector peers -- about 51% below the sector median, on the cheaper side relative to peers right now.",
+      "style_tags": [
+        "Dividend"
+      ],
+      "groups": [],
       "screened": true
     }
   ],

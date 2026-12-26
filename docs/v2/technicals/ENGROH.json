@@ -1,0 +1,18 @@
+{
+  "ticker": "ENGROH",
+  "as_of": "2026-12-24",
+  "last_price": 296.91,
+  "sma50": 282.80260000000004,
+  "sma200": 274.27245,
+  "rsi14": 52.463141299635936,
+  "macd": 3.4578446517266457,
+  "macd_signal": 5.3570156307660906,
+  "macd_hist": -1.8991709790394449,
+  "support_daily_20d": 293.0,
+  "resistance_daily_20d": 307.5,
+  "support_daily_60d": 244.0,
+  "resistance_daily_60d": 314.89,
+  "support_weekly_26w": 244.0,
+  "resistance_weekly_26w": 314.89,
+  "volume_trend_10d": 0.5878869035745171
+}

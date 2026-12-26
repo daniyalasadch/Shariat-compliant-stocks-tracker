@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "picks": [
+    {
+      "ticker": "FCCL",
+      "price_at_pick": 57.36,
+      "composite_score": 74.6
+    },
+    {
+      "ticker": "GHNI",
+      "price_at_pick": 1098.38,
+      "composite_score": 71.7
+    },
+    {
+      "ticker": "DGKC",
+      "price_at_pick": 191.02,
+      "composite_score": 66.2
+    },
+    {
+      "ticker": "OGDC",
+      "price_at_pick": 279.12,
+      "composite_score": 65.6
+    },
+    {
+      "ticker": "PAEL",
+      "price_at_pick": 28.25,
+      "composite_score": 63.8
+    }
+  ]
+}

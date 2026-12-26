@@ -79,3 +79,39 @@ No re-screening of the wider universe happens daily — that's the weekly job's 
 - Does not claim Shariah-compliance beyond "is on PSX's official KMI All Shares list
   as of the cached date" — always defer to PSX/Al Meezan's own published status for
   anything time-sensitive.
+
+## v2 additions
+
+v2 (`docs/v2/`) layers five things on top of the same weekly/daily pipeline, without
+changing the composite score formula itself:
+
+- **Volume**: a volume subplot under the candlestick chart, same daily/weekly toggle.
+- **Style tags** (`scripts/score.py::style_tags`): Growth / Value / Dividend / Momentum
+  / Balanced, derived from the existing fundamental/technical scores plus the
+  valuation read below. See `docs/v2/faq.html#style-tags`.
+- **Valuation vs. peers** (`scripts/score.py::sector_pe_medians`,
+  `valuation_note`): each candidate's trailing P/E (from the free scstrade snapshot,
+  `data/market_snapshot.json`) compared to the median P/E of other screened
+  candidates in the same sector. Peer-relative only — not a comparison to the
+  stock's own long-run valuation, which would need years of historical P/E this
+  tracker doesn't pull.
+- **Group/related-party tagging + concentration warning**
+  (`data/group_affiliations.json`, hand-researched and sourced): flags known
+  conglomerate ties (Fauji Foundation, Engro, Attock Group, Bibojee/Ghandhara,
+  Nishat/Mansha family, Yunus Brothers, Atlas Group) and warns if 2+ of the current
+  top 5 share a group — a risk the sector cap alone doesn't catch, since group ties
+  cut across GICS sectors.
+- **Sector policy notes** (`data/sector_policy_notes.json`) and a **macro snapshot**
+  (`data/macro_snapshot.json`): a weekly best-effort news scan per represented
+  sector, and a periodic SBP-rate/inflation/PKR-USD/IMF-program snapshot. Both are
+  context, not scored inputs, and both are explicitly not legal/tax/investment
+  advice.
+- **Backtest log** (`data/backtest_log/<date>.json`, written by
+  `scripts/log_backtest.py`): every week's top-5 picks and price-at-pick, starting
+  2026-12-26. No realized-return reporting yet — there isn't enough history. This
+  is how the methodology eventually gets checked against reality instead of assumed
+  to work.
+
+Explicitly tried and found unavailable (EODHD has no PSX coverage, confirmed by
+direct test, not just assumed): insider-transaction/institutional-holder data, and
+an earnings/reporting-date calendar. Not faked; just absent from both dashboards.

@@ -1,0 +1,51 @@
+{
+  "fetched_at": "2026-12-26",
+  "methodology": "Best-effort web research (Wikipedia, company investor-relations pages, group websites), not a pull from an authoritative corporate registry. Covers only groups with a confirmed source among this screener's current ~60 candidates. Absence of a tag does not mean a company has no group ties -- it means none were found/verified within this universe.",
+  "groups": {
+    "fauji_foundation": {
+      "name": "Fauji Foundation",
+      "members": ["FFC", "FCCL", "FFL", "MARI"],
+      "note": "Fauji Foundation (a Pakistani military welfare conglomerate) is the ultimate parent/major shareholder. MARI (Mari Energies, formerly Mari Petroleum) is ~40% owned, not fully controlled, per Fauji Foundation's own published business list.",
+      "sources": ["https://en.wikipedia.org/wiki/Fauji_Fertilizer_Company", "https://ffc.com.pk/our-investments/"]
+    },
+    "attock_group": {
+      "name": "Attock Group (Pharaon family / Attock Oil Company)",
+      "members": ["ATRL", "NRL"],
+      "note": "Attock Refinery (ARL) and National Refinery (NRL) are both listed subsidiaries of the Attock Oil Company group, alongside Pakistan Oilfields (POL) and Attock Cement (ACPL), neither of which is in this screener's current candidate list.",
+      "sources": ["https://en.wikipedia.org/wiki/Attock_Oil_Company", "https://www.agl.com.pk/attock-group/"]
+    },
+    "bibojee_group": {
+      "name": "Bibojee Group",
+      "members": ["GHNI", "GAL"],
+      "note": "Ghandhara Industries (GHNI) and Ghandhara Automobiles (GAL) are both confirmed subsidiaries of Bibojee Services (Private) Limited.",
+      "sources": ["https://ghandharaautomobiles.com.pk/page-about-us", "https://en.wikipedia.org/wiki/Bibojee_Group"]
+    },
+    "engro_holdings": {
+      "name": "Engro Holdings",
+      "members": ["ENGROH", "EFERT", "EPCL", "FCEPL"],
+      "note": "Engro Holdings (formerly Dawood Hercules) owns Engro Corporation, which owns Engro Fertilizers (EFERT). EPCL (Engro Polymer) is in the process of being SOLD to Lotte Chemical Pakistan as of a Sept 2026 share purchase agreement -- its Engro affiliation is ending, flagged separately as a pending-divestiture event, not just a group tag. FCEPL (Frieslandcampina Engro Pakistan) is a joint venture with Engro as a minority partner, a weaker tie than the others.",
+      "sources": ["https://en.wikipedia.org/wiki/Engro_Corporation", "https://www.engro.com/overview"]
+    },
+    "nishat_mansha_family": {
+      "name": "Nishat / Mansha family (Nishat Mills and Nishat Chunian)",
+      "members": ["NML", "NCPL"],
+      "note": "Nishat Mills (NML) and Nishat Chunian Power (NCPL) trace to the same Mansha family lineage and are often described as having split into separate group entities historically, but published ownership-structure research still finds family cross-ties. Treated as related for concentration purposes, with lower confidence than the other groups above.",
+      "sources": ["https://en.wikipedia.org/wiki/Nishat_Group", "https://www.researchgate.net/figure/Pyramid-Ownership-Structure-of-Nishat-Business-Group"]
+    },
+    "yunus_brothers_group": {
+      "name": "Yunus Brothers Group",
+      "members": ["LUCK"],
+      "note": "Lucky Cement (LUCK) is the flagship; its sister companies (Lucky Core Industries, Lucky Motor Corporation, Lucky Electric Power) are not currently in this screener's candidate list, so there is no concentration pairing today -- tagged for when that changes.",
+      "sources": ["https://en.wikipedia.org/wiki/Lucky_Cement"]
+    },
+    "atlas_group": {
+      "name": "Atlas Group (Shirazi family)",
+      "members": ["HCAR"],
+      "note": "Honda Atlas Cars (HCAR) is part of the Atlas Group; sister companies (Atlas Battery, Atlas Honda) are not currently in this screener's candidate list -- tagged for when that changes.",
+      "sources": ["https://en.wikipedia.org/wiki/Atlas_Group", "https://www.atlasfunds.com.pk/atlas-group/"]
+    }
+  },
+  "pending_corporate_events": {
+    "EPCL": "Being sold by Engro Corporation to Lotte Chemical Pakistan Limited per a Share Purchase Agreement announced 1 September 2026 -- ownership and group affiliation are mid-transition."
+  }
+}

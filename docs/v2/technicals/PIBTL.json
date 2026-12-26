@@ -1,0 +1,18 @@
+{
+  "ticker": "PIBTL",
+  "as_of": "2026-12-24",
+  "last_price": 12.15,
+  "sma50": 13.0344,
+  "sma200": 15.330350000000001,
+  "rsi14": 35.88720247222511,
+  "macd": -0.3390053761428842,
+  "macd_signal": -0.32620729051197983,
+  "macd_hist": -0.012798085630904343,
+  "support_daily_20d": 11.51,
+  "resistance_daily_20d": 13.43,
+  "support_daily_60d": 11.51,
+  "resistance_daily_60d": 15.06,
+  "support_weekly_26w": 11.51,
+  "resistance_weekly_26w": 19.35,
+  "volume_trend_10d": 0.6299414446369307
+}

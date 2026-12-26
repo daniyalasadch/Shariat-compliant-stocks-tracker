@@ -1,0 +1,18 @@
+{
+  "ticker": "PRL",
+  "as_of": "2026-12-24",
+  "last_price": 72.29,
+  "sma50": 84.5878,
+  "sma200": 61.48825,
+  "rsi14": 32.708610490216714,
+  "macd": -2.5425121096412937,
+  "macd_signal": -2.096471360595487,
+  "macd_hist": -0.4460407490458067,
+  "support_daily_20d": 67.22,
+  "resistance_daily_20d": 82.7,
+  "support_daily_60d": 67.22,
+  "resistance_daily_60d": 114.5,
+  "support_weekly_26w": 34.86,
+  "resistance_weekly_26w": 114.5,
+  "volume_trend_10d": 0.8690576156419495
+}

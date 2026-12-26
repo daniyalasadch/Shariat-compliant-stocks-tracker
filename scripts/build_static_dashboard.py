@@ -82,7 +82,7 @@ TEMPLATE = """<!doctype html>
 <div class="wrap">
 
   <header>
-    <nav class="topnav"><a href="index.html">Dashboard</a><a href="faq.html">FAQ — what do these terms mean?</a></nav>
+    <nav class="topnav"><a href="index.html">Dashboard</a><a href="faq.html">FAQ — what do these terms mean?</a><a href="v2/index.html">Try v2 (volume, valuation, policy &amp; macro context)</a></nav>
     <h1>KMI Stock Tracker — Top 5</h1>
     <p class="subtitle" id="subtitle"></p>
   </header>

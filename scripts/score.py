@@ -208,26 +208,117 @@ def entry_reference(technicals, price):
     }
 
 
+def sector_pe_medians(candidates, market_snapshot_by_ticker, sector_by_ticker):
+    """Median trailing P/E per sector, from the free scstrade snapshot already
+    fetched for Stage 1 -- no new network calls. Used as the peer-relative
+    valuation anchor (own-history P/E would need years of data we don't have)."""
+    by_sector = {}
+    for cand in candidates:
+        ticker = cand["ticker"]
+        sector = sector_by_ticker.get(ticker) or cand.get("sector")
+        row = market_snapshot_by_ticker.get(ticker)
+        pe = row.get("pe_ratio") if row else None
+        if sector and pe:
+            by_sector.setdefault(sector, []).append(pe)
+    medians = {}
+    for sector, pes in by_sector.items():
+        pes_sorted = sorted(pes)
+        n = len(pes_sorted)
+        medians[sector] = pes_sorted[n // 2] if n % 2 else (pes_sorted[n // 2 - 1] + pes_sorted[n // 2]) / 2
+    return medians
+
+
+def valuation_note(pe, sector, sector_medians):
+    if not pe or not sector or sector not in sector_medians or not sector_medians[sector]:
+        return None, None
+    median = sector_medians[sector]
+    ratio = pe / median
+    if ratio < 0.8:
+        read = "cheap"
+        text = (f"Trading at a P/E of {pe:.1f}, versus a {median:.1f} median among its screened "
+                f"sector peers -- about {(1 - ratio):.0%} below the sector median, on the cheaper side "
+                f"relative to peers right now.")
+    elif ratio > 1.25:
+        read = "expensive"
+        text = (f"Trading at a P/E of {pe:.1f}, versus a {median:.1f} median among its screened "
+                f"sector peers -- about {(ratio - 1):.0%} above the sector median, on the more "
+                f"expensive side relative to peers right now.")
+    else:
+        read = "in_line"
+        text = (f"Trading at a P/E of {pe:.1f}, close to the {median:.1f} median among its screened "
+                f"sector peers -- not obviously cheap or expensive relative to peers.")
+    return read, text
+
+
+def style_tags(fundamental_score, technical_score, dividend_yield, valuation_read):
+    tags = []
+    if dividend_yield and dividend_yield >= 5:
+        tags.append("Dividend")
+    if valuation_read == "cheap" and fundamental_score >= 50:
+        tags.append("Value")
+    if technical_score >= 70:
+        tags.append("Momentum")
+    if fundamental_score >= 70 and "Value" not in tags:
+        tags.append("Growth")
+    if not tags:
+        tags.append("Balanced")
+    return tags
+
+
+def load_group_affiliations():
+    path = DATA / "group_affiliations.json"
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text())
+    ticker_to_group = {}
+    for group_id, group in data.get("groups", {}).items():
+        for ticker in group.get("members", []):
+            ticker_to_group.setdefault(ticker, []).append({
+                "group_id": group_id, "group_name": group["name"],
+            })
+    return ticker_to_group
+
+
 def main():
     candidates_path = DATA / "candidates.json"
     candidates = load_json(candidates_path)
     if not candidates:
         sys.exit("missing data/candidates.json — run stage1_filter.py first")
 
-    scored = []
+    market_snapshot = load_json(DATA / "market_snapshot.json") or {"rows": []}
+    market_by_ticker = {r["ticker"]: r for r in market_snapshot["rows"]}
+    ticker_to_groups = load_group_affiliations()
+
+    # Pass 1: fundamentals/technicals/sector per candidate (needed before we
+    # can compute sector P/E medians across the whole candidate set).
+    prepared = []
+    sector_by_ticker = {}
     for cand in candidates["candidates"]:
         ticker = cand["ticker"]
         fundamentals = load_json(DATA / "fundamentals_cache" / f"{ticker}.json")
         technicals = load_json(DATA / "technicals_cache" / f"{ticker}.json")
+        sector = cand.get("sector")
+        if fundamentals:
+            sector = (fundamentals.get("General") or {}).get("Sector") or sector
+        sector_by_ticker[ticker] = sector
+        prepared.append((cand, fundamentals, technicals, sector))
 
+    sector_medians = sector_pe_medians(candidates["candidates"], market_by_ticker, sector_by_ticker)
+
+    scored = []
+    for cand, fundamentals, technicals, sector in prepared:
+        ticker = cand["ticker"]
         f_score, f_notes = fundamental_score(fundamentals)
         t_score, t_notes = technical_score(technicals, cand.get("price"))
         composite = round(FUNDAMENTAL_WEIGHT * f_score + TECHNICAL_WEIGHT * t_score, 1)
         entry = entry_reference(technicals, cand.get("price"))
 
-        sector = cand.get("sector")
-        if fundamentals:
-            sector = (fundamentals.get("General") or {}).get("Sector") or sector
+        snapshot_row = market_by_ticker.get(ticker, {})
+        pe = snapshot_row.get("pe_ratio")
+        dividend_yield = snapshot_row.get("dividend_yield_snapshot")
+        val_read, val_note = valuation_note(pe, sector, sector_medians)
+        tags = style_tags(f_score, t_score, dividend_yield, val_read)
+        groups = ticker_to_groups.get(ticker, [])
 
         scored.append({
             **cand,
@@ -238,6 +329,11 @@ def main():
             "fundamental_notes": f_notes,
             "technical_notes": t_notes,
             "entry_reference": entry,
+            "pe_ratio": pe,
+            "valuation_read": val_read,
+            "valuation_note": val_note,
+            "style_tags": tags,
+            "groups": groups,
             "has_fundamentals": fundamentals is not None,
             "has_technicals": technicals is not None and not technicals.get("error"),
         })
@@ -254,6 +350,18 @@ def main():
         if len(picked) == TOP_N:
             break
 
+    # Concentration check: do 2+ of the picked top-5 share a known group?
+    group_counts = {}
+    for s in picked:
+        for g in s.get("groups", []):
+            group_counts.setdefault(g["group_id"], {"name": g["group_name"], "tickers": []})
+            group_counts[g["group_id"]]["tickers"].append(s["ticker"])
+    concentration_warnings = [
+        f"{v['name']}: {', '.join(v['tickers'])} are both in the top 5 and share this group -- "
+        f"a problem at the parent or a sister company could affect both."
+        for v in group_counts.values() if len(v["tickers"]) >= 2
+    ]
+
     today = dt.date.today().isoformat()
     result = {
         "generated_at": today,
@@ -262,6 +370,7 @@ def main():
         "candidates_considered": len(scored),
         "top5": picked,
         "runner_up": scored[len(picked):len(picked) + 5],
+        "concentration_warnings": concentration_warnings,
     }
 
     (DATA / "top5_history" / f"{today}.json").write_text(json.dumps(result, indent=2))
@@ -269,7 +378,12 @@ def main():
     print(f"Top {len(picked)} written for {today}:")
     for s in picked:
         print(f"  {s['ticker']:8s} composite={s['composite_score']:5.1f} "
-              f"(fund={s['fundamental_score']:5.1f}, tech={s['technical_score']:5.1f})")
+              f"(fund={s['fundamental_score']:5.1f}, tech={s['technical_score']:5.1f}) "
+              f"tags={s['style_tags']}")
+    if concentration_warnings:
+        print("Concentration warnings:")
+        for w in concentration_warnings:
+            print("  -", w)
 
 
 if __name__ == "__main__":

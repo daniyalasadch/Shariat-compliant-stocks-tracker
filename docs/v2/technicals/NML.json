@@ -1,0 +1,18 @@
+{
+  "ticker": "NML",
+  "as_of": "2026-12-24",
+  "last_price": 120.28,
+  "sma50": 127.510898,
+  "sma200": 137.6781005,
+  "rsi14": 35.55160904292326,
+  "macd": -2.2752114754263317,
+  "macd_signal": -1.398612939519326,
+  "macd_hist": -0.8765985359070056,
+  "support_daily_20d": 115.5,
+  "resistance_daily_20d": 136.9,
+  "support_daily_60d": 115.5,
+  "resistance_daily_60d": 138.38,
+  "support_weekly_26w": 115.5,
+  "resistance_weekly_26w": 168.0,
+  "volume_trend_10d": 1.1642781016205561
+}

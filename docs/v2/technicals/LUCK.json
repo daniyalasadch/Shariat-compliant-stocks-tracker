@@ -1,0 +1,18 @@
+{
+  "ticker": "LUCK",
+  "as_of": "2026-12-24",
+  "last_price": 402.33,
+  "sma50": 416.0154,
+  "sma200": 423.11671500000006,
+  "rsi14": 34.59211311765016,
+  "macd": -4.398026469586284,
+  "macd_signal": -2.6723399050953556,
+  "macd_hist": -1.7256865644909287,
+  "support_daily_20d": 401.0,
+  "resistance_daily_20d": 428.0,
+  "support_daily_60d": 382.13,
+  "resistance_daily_60d": 454.5,
+  "support_weekly_26w": 382.13,
+  "resistance_weekly_26w": 490.8,
+  "volume_trend_10d": 0.7434110730763112
+}

@@ -1,0 +1,18 @@
+{
+  "ticker": "THCCL",
+  "as_of": "2026-12-24",
+  "last_price": 68.73,
+  "sma50": 72.233,
+  "sma200": 66.29005000000001,
+  "rsi14": 34.88119981034248,
+  "macd": -1.3245846319682357,
+  "macd_signal": -0.6481690354637357,
+  "macd_hist": -0.6764155965045,
+  "support_daily_20d": 67.26,
+  "resistance_daily_20d": 78.05,
+  "support_daily_60d": 63.2,
+  "resistance_daily_60d": 79.6,
+  "support_weekly_26w": 58.13,
+  "resistance_weekly_26w": 85.0,
+  "volume_trend_10d": 0.7468606160212351
+}

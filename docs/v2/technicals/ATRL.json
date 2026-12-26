@@ -1,0 +1,18 @@
+{
+  "ticker": "ATRL",
+  "as_of": "2026-12-24",
+  "last_price": 826.0,
+  "sma50": 967.0054000000001,
+  "sma200": 960.4432499999999,
+  "rsi14": 16.43648686418034,
+  "macd": -36.59829675260062,
+  "macd_signal": -37.72079053995671,
+  "macd_hist": 1.1224937873560918,
+  "support_daily_20d": 819.0,
+  "resistance_daily_20d": 928.1,
+  "support_daily_60d": 819.0,
+  "resistance_daily_60d": 1250.0,
+  "support_weekly_26w": 819.0,
+  "resistance_weekly_26w": 1250.0,
+  "volume_trend_10d": 0.9116174802521216
+}

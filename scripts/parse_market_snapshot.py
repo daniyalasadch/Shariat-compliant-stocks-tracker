@@ -46,6 +46,8 @@ def parse(markdown):
         if len(cells) < 9:
             continue
         price = to_float(cells[0])
+        pe_ratio = to_float(cells[3]) if len(cells) > 3 else None
+        price_to_bv = to_float(cells[5]) if len(cells) > 5 else None
         roe = to_float(cells[6]) if len(cells) > 6 else None
         roa = to_float(cells[7]) if len(cells) > 7 else None
         div_yield = to_float(cells[8]) if len(cells) > 8 else None
@@ -57,6 +59,8 @@ def parse(markdown):
             "name": name,
             "price": price,
             "volume": avg_vol,  # avg 52-week volume, used as the liquidity proxy
+            "pe_ratio": pe_ratio if pe_ratio and pe_ratio > 0 else None,
+            "price_to_book": price_to_bv,
             "roe_snapshot": roe,
             "roa_snapshot": roa,
             "dividend_yield_snapshot": div_yield,

@@ -1,0 +1,18 @@
+{
+  "ticker": "PSO",
+  "as_of": "2026-12-24",
+  "last_price": 342.24,
+  "sma50": 355.807938,
+  "sma200": 348.79326000000003,
+  "rsi14": 31.925596430326266,
+  "macd": -3.5757294682510405,
+  "macd_signal": -2.4599069912336216,
+  "macd_hist": -1.115822477017419,
+  "support_daily_20d": 340.33,
+  "resistance_daily_20d": 364.0,
+  "support_daily_60d": 340.23,
+  "resistance_daily_60d": 382.5,
+  "support_weekly_26w": 332.21,
+  "resistance_weekly_26w": 390.98,
+  "volume_trend_10d": 0.7217057948449132
+}

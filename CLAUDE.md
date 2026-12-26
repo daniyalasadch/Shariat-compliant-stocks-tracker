@@ -9,55 +9,77 @@ financial advice framed as an instruction to buy/sell. This is research and rank
 only.** Universe is restricted to PSX's KMI All Shares "Compliant" list — never
 recommend a name that isn't on it.
 
-**Primary dashboard**: the public static page at
-https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/ — built by
-`scripts/build_static_dashboard.py` from `docs/index.html`, served by GitHub Pages
-from this repo's `main` branch `/docs` folder. No live queries, no API keys; data
-is baked in at build time, so it must be rebuilt (and committed+pushed) every run.
+**Two live dashboards, both built from the same `data/` files, both static (no live
+queries, no API keys — everything is baked in at build time):**
+- **v1**: https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/ — built by
+  `scripts/build_static_dashboard.py` → `docs/index.html`.
+- **v2**: https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/v2/ — built
+  by `scripts/build_static_dashboard_v2.py` → `docs/v2/index.html`. Adds volume on the
+  candlestick chart, style tags, P/E-vs-sector-peers, group/concentration warnings,
+  weekly sector policy notes, a macro snapshot, and the backtest log. **Rebuild both
+  every run** — they share the same underlying data, just render differently.
 
-There is also a Claude Artifact "Data" type dashboard (slug/URL in
-`data/dashboard_artifact.json`) from the very first run. It had loader bugs that
-were fixed, but it's secondary to the static page above — update it too if you have
-time (`db_write` on its `datasets/top5` and `datasets/full_ranking`, re-uploading
-fresh blobs via `upload_asset`), but never block the weekly/daily run on it.
+(There is also an older Claude Artifact "Data"-type dashboard from the very first run,
+slug/URL in `data/dashboard_artifact.json`. It's no longer the priority — the user
+asked for the static pages instead — so don't spend time on it unless asked.)
 
 ## Weekly run (full two-stage screen)
 
 1. If `data/kmi_all_shares.json`'s `fetched_at` is more than ~4 months old, refresh it:
    fetch PSX's latest KMI All Shares recomposition notice (search/scrape via Firecrawl)
    and overwrite the file, keeping only "Compliant" names.
-2. Scrape 2-3 aggregator pages via Firecrawl (`firecrawl_scrape`) that list many
-   companies' price/volume at once — PSX market watch (dps.psx.com.pk) and scstrade's
-   Shariah-compliant sector pages — to get current price/volume for as much of the
-   universe as they cover in a handful of calls. Save as `data/market_snapshot.json`.
-   This session's own network cannot reach PSX directly — Firecrawl's fetch is the
-   only path, so always go through `firecrawl_scrape`/`firecrawl_search`, never a raw
-   HTTP request or a Python package that hits PSX's site itself.
+2. Scrape scstrade's "Shariah Compliant Stocks" market-valuations page via
+   `firecrawl_scrape` (and PSX market watch at dps.psx.com.pk if more coverage is
+   needed) — this one page gives price, P/E, ROE/ROA, dividend yield, and avg 52-week
+   volume for most of the universe in a single call. Run
+   `python3 scripts/parse_market_snapshot.py <saved raw markdown>` to turn it into
+   `data/market_snapshot.json`. This session's own network cannot reach PSX directly —
+   Firecrawl's fetch is the only path, never a raw HTTP request or a Python package
+   that hits PSX's site itself.
 3. Run `python3 scripts/stage1_filter.py` on `data/market_snapshot.json` →
    `data/candidates.json` (~40-60 names). Any universe ticker missing from the
    snapshot is skipped, not guessed.
 4. For each candidate, fetch fundamentals **and** a price history via Firecrawl
    Alexandria (`eodhd` provider: `fundamentals/company` with ticker `SYMBOL.KAR` and
-   `filter: "Highlights,Financials"`; `prices/eod` with `period: "d"` and a `from`
-   a few months back for technicals). Save raw responses to
-   `data/fundamentals_cache/<ticker>.json` (the `{Highlights, Financials}` object)
-   and `data/price_cache/<ticker>.json` (the `prices/eod` row list). This is the one
-   step that costs real Firecrawl credits per company — it only runs on Stage 1's
-   ~40-60 survivors, never the full universe.
-5. Run `python3 scripts/score.py` → ranks candidates, applies the sector cap, writes
-   `data/top5_history/<ISO-date>.json` and `data/latest_top5.json`. Also rebuilds
-   `data/kmi_full_ranking_dataset.json` the same way (see the one-off script used
-   the first run, now worth turning into a proper `scripts/build_full_ranking.py`
-   if you're touching this step anyway).
-6. For the new top 5, pull same-day news via Firecrawl search (one query per company)
+   `filter: "General,Highlights,Financials"`; `prices/eod` with `period: "d"` and a
+   `from` a few months back for technicals). Save raw responses to
+   `data/fundamentals_cache/<ticker>.json` and `data/price_cache/<ticker>.json`, then
+   run `python3 scripts/compute_technicals.py <ticker> [<ticker> ...]` for all of
+   them. This is the one step that costs real Firecrawl credits per company — it only
+   runs on Stage 1's ~40-60 survivors, never the full universe. EODHD does **not**
+   cover PSX insider/institutional-holder data or earnings-calendar dates (confirmed
+   by direct test) — don't try to fetch these, and don't fabricate them.
+5. Run `python3 scripts/score.py` → ranks candidates (now including valuation-vs-peers
+   from `data/market_snapshot.json`'s P/E and style tags), applies the sector cap and
+   the group-concentration check (`data/group_affiliations.json`), writes
+   `data/top5_history/<ISO-date>.json` and `data/latest_top5.json`. Also rebuild
+   `data/kmi_full_ranking_dataset.json` the same way (see the one-off generation
+   block in git history if you need a template — worth promoting to a proper
+   `scripts/build_full_ranking.py` next time you touch this step).
+6. Run `python3 scripts/log_backtest.py` to append this week's picks + price-at-pick
+   to `data/backtest_log/<date>.json` (silently skips if today's file already exists).
+7. For the new top 5, pull same-day news via Firecrawl search (one query per company)
    and write `data/daily/<ISO-date>.json` (same shape the daily job produces).
-7. Run `python3 scripts/build_static_dashboard.py` to rebuild `docs/index.html` (the
-   public GitHub Pages dashboard at
-   https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/) with the new
-   top 5, their support/resistance entry reference, rationale, and news.
-8. Commit and push everything changed under `data/` and `docs/index.html` with a
-   short message (e.g. `weekly screen YYYY-MM-DD`). GitHub Pages rebuilds
-   automatically from the pushed `docs/` folder.
+8. Refresh `data/sector_policy_notes.json`: one Firecrawl search per sector actually
+   represented among the current candidates (see the file's existing `sectors` keys
+   for the pattern), looking for recent tax/subsidy/regulatory news. Keep each note
+   short, cite a source URL, and tag a rough `direction`.
+9. Refresh `data/macro_snapshot.json` if its `fetched_at` is more than ~2-4 weeks old:
+   SBP policy rate, CPI inflation, PKR/USD, IMF program status (one or two Firecrawl
+   searches). This is slower-moving than the sector notes — don't re-fetch every week
+   if nothing's likely to have changed.
+10. `data/group_affiliations.json` only needs touching when a new candidate enters the
+    list that might belong to a known conglomerate (Fauji Foundation, Engro, Attock,
+    Bibojee/Ghandhara, Nishat, Yunus Brothers, Atlas, etc.) — it's hand-researched,
+    not re-fetched every run. Check new candidates against it; add a sourced entry if
+    you find a real, citable group tie.
+11. Run `python3 scripts/build_static_dashboard.py` and
+    `python3 scripts/build_static_dashboard_v2.py` to rebuild both dashboards (and
+    their per-ticker `docs/prices/`, `docs/technicals/`, `docs/v2/prices/`,
+    `docs/v2/technicals/` chart data).
+12. Commit and push everything changed under `data/` and `docs/` with a short message
+    (e.g. `weekly screen YYYY-MM-DD`). GitHub Pages rebuilds both dashboards
+    automatically from the pushed `docs/` folder.
 
 ## Daily run (light touch, weekdays)
 
@@ -69,11 +91,12 @@ fresh blobs via `upload_asset`), but never block the weekly/daily run on it.
    RSI, MACD, SMA figures.
 3. One Firecrawl news search per ticker for same-day coverage.
 4. Write `data/daily/<ISO-date>.json`.
-5. Run `python3 scripts/build_static_dashboard.py` to rebuild `docs/index.html` with
-   the refreshed prices/technicals/news (the top 5 list itself does not change
-   between weekly runs).
+5. Run `python3 scripts/build_static_dashboard.py` and
+   `python3 scripts/build_static_dashboard_v2.py` to rebuild both dashboards with the
+   refreshed prices/technicals/news (the top 5 list itself does not change between
+   weekly runs, so skip steps 8-10 above on a daily run).
 6. Commit and push `data/daily/<ISO-date>.json`, `data/price_cache/` changes, and
-   `docs/index.html`.
+   both `docs/index.html` and `docs/v2/index.html` (plus their chart-data folders).
 
 ## Conventions
 
@@ -85,3 +108,7 @@ fresh blobs via `upload_asset`), but never block the weekly/daily run on it.
   the math (filtering, scoring, technical indicators).
 - Missing/null data in a company's fundamentals: skip that sub-score, don't fail the
   whole run, and note the gap in that company's rationale text.
+- `data/group_affiliations.json`, `data/sector_policy_notes.json`, and
+  `data/macro_snapshot.json` are all best-effort research, not authoritative sources —
+  every entry should carry a source URL, and none of it should be presented as fact
+  beyond what the source actually says.

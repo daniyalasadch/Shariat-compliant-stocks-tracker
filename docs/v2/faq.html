@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — KMI Stock Tracker v2</title>
+<style>
+  :root {
+    --fg: #e8e8e8; --fg-muted: #9a9a9a; --bg: #111214; --panel: #1b1c1f;
+    --border: #2d2f33; --warn: #d9a441; --accent: #5ba8ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; display: flex; flex-direction: column; gap: 28px; }
+  nav.topnav { font-size: 13px; }
+  nav.topnav a { margin-right: 14px; color: var(--accent); }
+  h1 { font-weight: 500; font-size: 28px; margin: 18px 0 0; }
+  .subtitle { color: var(--fg-muted); font-size: 15px; margin: 6px 0 0; }
+  h2 { font-size: 19px; font-weight: 600; margin: 0 0 4px; scroll-margin-top: 20px; }
+  h3 { font-size: 15px; font-weight: 600; margin: 18px 0 4px; }
+  p, li { font-size: 14.5px; line-height: 1.6; color: #cfcfcf; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 18px 20px; }
+  code { background: #15181c; border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 13px; }
+  .example { background: #15181c; border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; font-size: 13px; font-family: ui-monospace, Menlo, monospace; color: #b8b8b8; white-space: pre-wrap; }
+  table.terms { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 8px; }
+  table.terms th, table.terms td { text-align: left; padding: 8px 10px; vertical-align: top; }
+  table.terms th { color: var(--fg-muted); font-weight: 500; font-size: 12px; border-bottom: 1px solid var(--border); }
+  table.terms td { border-bottom: 1px solid var(--border); }
+  .toc { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 14px 18px; font-size: 14px; }
+  .toc a { color: var(--accent); }
+  .toc ul { margin: 6px 0 0; padding-left: 20px; }
+  footer { color: var(--fg-muted); font-size: 12px; border-top: 1px solid var(--border); padding-top: 14px; }
+  a { color: var(--accent); }
+  .new-tag { font-size: 11px; font-weight: 400; color: #a8e0b4; background: #1f3a24; border-radius: 10px; padding: 1px 8px; margin-left: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <nav class="topnav"><a href="index.html">Dashboard</a><a href="faq.html">FAQ</a><a href="../faq.html">v1 FAQ</a></nav>
+    <h1>FAQ — what does all this mean?</h1>
+    <p class="subtitle">Plain-English explanations of every term, score, and chart on the v2 dashboard — including what's new over v1.</p>
+  </header>
+
+  <div class="toc">
+    Jump to:
+    <ul>
+      <li><a href="#composite-score">What is the composite score?</a></li>
+      <li><a href="#fundamentals">What do the fundamental notes mean?</a></li>
+      <li><a href="#technicals">What do the technical notes mean?</a></li>
+      <li><a href="#support-resistance">What are support and resistance?</a></li>
+      <li><a href="#volume">What does the volume subplot show?</a> <span class="new-tag">new</span></li>
+      <li><a href="#style-tags">What do Growth / Value / Dividend / Momentum mean?</a> <span class="new-tag">new</span></li>
+      <li><a href="#valuation">What does "cheap" / "expensive vs. peers" mean?</a> <span class="new-tag">new</span></li>
+      <li><a href="#groups">What's a "group" tag, and the concentration warning?</a> <span class="new-tag">new</span></li>
+      <li><a href="#policy">What are the sector policy notes?</a> <span class="new-tag">new</span></li>
+      <li><a href="#macro">What's in the macro snapshot?</a> <span class="new-tag">new</span></li>
+      <li><a href="#backtest">What's the track record / backtest log?</a> <span class="new-tag">new</span></li>
+      <li><a href="#not-covered">What did you look for and NOT find?</a> <span class="new-tag">new</span></li>
+      <li><a href="#deep-research">What does "deep-screened" actually involve?</a></li>
+      <li><a href="#two-stage">Why two stages? What's a "candidate"?</a></li>
+      <li><a href="#universe">What does "KMI All Shares" / "Shariah-compliant" mean here?</a></li>
+      <li><a href="#not-advice">Is this telling me what to buy?</a></li>
+    </ul>
+  </div>
+
+  <section class="card" id="composite-score">
+    <h2>What is the composite score?</h2>
+    <p>Every candidate gets one number from 0–100 that ranks it against the others: the <strong>composite score</strong>.</p>
+    <p><code>composite = 0.6 &times; fundamental score + 0.4 &times; technical score</code></p>
+    <p>Fundamentals (the company's financial health and trend) count for 60% of the decision; technicals (the stock's recent price behaviour) count for 40%. The top 5 are also capped at 2 picks per sector. Valuation and group/concentration checks (below) run alongside the composite score but don't change the number itself yet — they're shown as separate context.</p>
+  </section>
+
+  <section class="card" id="fundamentals">
+    <h2>What do the fundamental notes mean?</h2>
+    <p>These come from the company's actual quarterly financial statements, going back up to 12 quarters (3 years).</p>
+    <table class="terms">
+      <tr><th>Term</th><th>What it means</th></tr>
+      <tr><td><strong>Revenue CAGR / growth</strong></td><td>How fast sales have grown, averaged per year, over the quarters available.</td></tr>
+      <tr><td><strong>Net profit margin</strong></td><td>Net income &divide; revenue — how much of every rupee of sales becomes profit.</td></tr>
+      <tr><td><strong>Debt relative to total assets</strong></td><td>Total liabilities &divide; total assets. A falling ratio is generally a good sign.</td></tr>
+      <tr><td><strong>Dividend yield</strong></td><td>Annual dividend per share &divide; share price. A bonus, not a requirement.</td></tr>
+      <tr><td><strong>Net loss / red flag</strong></td><td>A net loss in any of the last 4 quarters caps the fundamental score low.</td></tr>
+    </table>
+  </section>
+
+  <section class="card" id="technicals">
+    <h2>What do the technical notes mean?</h2>
+    <p>These come from the stock's own price and volume history on PSX, not the company's finances.</p>
+    <table class="terms">
+      <tr><th>Term</th><th>What it means</th></tr>
+      <tr><td><strong>SMA50 / SMA200 (moving averages)</strong></td><td>Average closing price over the last 50 or 200 trading days.</td></tr>
+      <tr><td><strong>RSI (Relative Strength Index)</strong></td><td>A 0–100 gauge of recent price momentum. Above 70 = "overbought," below 30 = "oversold," 40–65 = calmer/normal.</td></tr>
+      <tr><td><strong>Volume trend</strong></td><td>Recent 10-day average volume vs. the 10 days before that.</td></tr>
+    </table>
+  </section>
+
+  <section class="card" id="support-resistance">
+    <h2>What are support and resistance?</h2>
+    <p><strong>Support</strong> is a price level where the stock has recently tended to stop falling and bounce back up. <strong>Resistance</strong> is the opposite. Both are read off actual past prices (last 60 trading days daily, last 26 weeks weekly) — not predictions. A stock can fall through support or break through resistance with no warning.</p>
+  </section>
+
+  <section class="card" id="volume">
+    <h2>What does the volume subplot show? <span class="new-tag">new in v2</span></h2>
+    <p>The bar chart under each candlestick chart is trading volume for that day (or week) — how many shares changed hands. Green bars are up days/weeks, red are down. Volume spikes often accompany real breakouts or breakdowns; thin volume on a price move is sometimes a weaker signal than the same move on heavy volume. It's shown as context next to the price action, not scored directly.</p>
+  </section>
+
+  <section class="card" id="style-tags">
+    <h2>What do Growth / Value / Dividend / Momentum mean? <span class="new-tag">new in v2</span></h2>
+    <p>Each pick gets one or more style tags, derived from its existing scores and the valuation read below — a rough label for what kind of bet it is, not a new scoring factor:</p>
+    <table class="terms">
+      <tr><th>Tag</th><th>What triggers it</th></tr>
+      <tr><td><strong>Dividend</strong></td><td>Dividend yield of 5% or more.</td></tr>
+      <tr><td><strong>Value</strong></td><td>Trading cheap vs. sector peers (see Valuation below) with a reasonable fundamental score.</td></tr>
+      <tr><td><strong>Momentum</strong></td><td>A technical score of 70 or higher (strong recent price trend).</td></tr>
+      <tr><td><strong>Growth</strong></td><td>A fundamental score of 70 or higher (strong revenue/margin/debt trend), when not already tagged Value.</td></tr>
+      <tr><td><strong>Balanced</strong></td><td>None of the above triggered strongly — a more middle-of-the-road profile.</td></tr>
+    </table>
+    <p>A stock can carry more than one tag (e.g. both Dividend and Growth).</p>
+  </section>
+
+  <section class="card" id="valuation">
+    <h2>What does "cheap" / "expensive vs. peers" mean? <span class="new-tag">new in v2</span></h2>
+    <p>This compares a stock's trailing P/E ratio (price &divide; earnings per share — roughly, how many years of current profit you're paying for in the share price) against the <strong>median P/E of other screened companies in the same sector</strong> this run. More than ~25% above that median reads as "expensive vs. peers"; more than ~20% below reads as "cheap vs. peers"; in between reads as "in line."</p>
+    <p><strong>Important limitation:</strong> this is peer-relative, not a comparison to the stock's own long-run average valuation (that would need years of historical P/E data this tracker doesn't currently pull). A stock can be "cheap vs. peers" while the whole sector is expensive, or vice versa. Treat it as one data point, not a verdict.</p>
+  </section>
+
+  <section class="card" id="groups">
+    <h2>What's a "group" tag, and the concentration warning? <span class="new-tag">new in v2</span></h2>
+    <p>Several PSX-listed companies share a parent conglomerate or controlling family (e.g. Fauji Foundation owns both Fauji Fertilizer and Fauji Cement; the Attock Group owns both Attock Refinery and National Refinery). A problem at the parent, or at one listed sister company, can spill over into another even if they sit in different GICS sectors and so aren't caught by the sector cap.</p>
+    <p>This tracker tags known group memberships (researched from public sources — Wikipedia, company investor-relations pages, group websites — not an authoritative corporate registry) and shows a <strong>concentration warning</strong> at the top of the dashboard whenever 2 or more of the current top 5 share a known group. No warning doesn't guarantee there's no hidden related-party risk — it means none was found in this best-effort research for the current top 5.</p>
+  </section>
+
+  <section class="card" id="policy">
+    <h2>What are the sector policy notes? <span class="new-tag">new in v2</span></h2>
+    <p>Once a week, the tracker runs one web search per sector represented among the current candidates (e.g. cement, fertilizer, oil & gas, automobile, power/gas utilities) looking for recent government policy, tax, subsidy, or regulatory news that could help or hurt that sector. Each note is tagged with a rough direction (Positive, Negative, Mixed, or "pending" where a policy is proposed but not yet implemented).</p>
+    <p>This is a best-effort weekly news scan, not a legal, tax, or regulatory advisory — always check FBR, SBP, OGRA, or the relevant ministry's own publications before acting on anything time-sensitive.</p>
+  </section>
+
+  <section class="card" id="macro">
+    <h2>What's in the macro snapshot? <span class="new-tag">new in v2</span></h2>
+    <p>Four context figures for the overall Pakistani economy, refreshed periodically: the State Bank of Pakistan's policy interest rate, headline CPI inflation, the PKR/USD interbank exchange rate, and the status of Pakistan's current IMF program (Extended Fund Facility / Resilience and Sustainability Facility). None of these feed into the composite score — they're shown purely as background, since broad macro conditions (rates, currency, program status) can move the whole market regardless of any one stock's fundamentals or technicals. Each card shows its own as-of date; macro data can lag by weeks between official updates.</p>
+  </section>
+
+  <section class="card" id="backtest">
+    <h2>What's the track record / backtest log? <span class="new-tag">new in v2</span></h2>
+    <p>Starting with this tracker's first weekly screen, every run logs its top-5 picks and the price at the time of picking to a running file in the repository. Nothing is shown yet beyond a start date, because there isn't enough history: a handful of data points can't tell you whether a methodology works. In a few months, once there are enough weekly snapshots, this section will compare realized returns on those picks against simply holding the KSE-100 index over the same periods — the honest way to find out whether this screening approach actually adds value, rather than assuming it does.</p>
+  </section>
+
+  <section class="card" id="not-covered">
+    <h2>What did you look for and NOT find? <span class="new-tag">new in v2</span></h2>
+    <p>Two ideas that came up while improving this tracker turned out not to be available from its current data source (EODHD) for Pakistani stocks, after directly testing them: <strong>insider-transaction and institutional-holder data</strong>, and an <strong>earnings/reporting-date calendar</strong>. Neither is fabricated or estimated here — they're simply left out rather than faked. If a future data source covers these for PSX, they'd be a natural addition.</p>
+  </section>
+
+  <section class="card" id="deep-research">
+    <h2>What does "deep-screened" actually involve?</h2>
+    <p>For each candidate that makes it past Stage 1, the tracker pulls up to 12 quarters of real income-statement and balance-sheet data, computes the fundamental trends above from it, pulls the stock's own daily price history and computes moving averages/RSI/support-resistance/volume trend from it, and combines both into the composite score plus the plain-English notes shown — every sentence is generated from the numbers above it, not written freehand. This is still automated analysis of public data, not a human analyst's judgment call.</p>
+  </section>
+
+  <section class="card" id="two-stage">
+    <h2>Why two stages? What's a "candidate"?</h2>
+    <p>The Shariah-compliant universe (KMI All Shares) has 300+ companies — too many to deep-screen every one, every week. <strong>Stage 1</strong> is a quick liquidity/volume filter across the whole universe, narrowing to the ~60 current "candidates." <strong>Stage 2</strong> deep-screens only those candidates and ranks them; the top 5 (max 2 per sector) become the current picks.</p>
+  </section>
+
+  <section class="card" id="universe">
+    <h2>What does "KMI All Shares" / "Shariah-compliant" mean here?</h2>
+    <p>PSX's official list of companies passing its twice-yearly Shariah-compliance screen. The tracker only considers tickers that PSX's own, most recent notice lists as "Compliant." If PSX's status for a company changes, treat PSX's own published notice as the final word over anything shown here.</p>
+  </section>
+
+  <section class="card" id="not-advice">
+    <h2>Is this telling me what to buy?</h2>
+    <p><strong>No.</strong> This tracker only researches and ranks Shariah-compliant stocks using public financial, price, and news data — it never places a trade, and nothing here is a recommendation, a target price, or an instruction to buy or sell. Support/resistance, valuation-vs-peers, and the style tags are all reference points, not predictions. Always do your own research (or consult someone qualified) before making any investment decision, and double-check a company's current Shariah status against PSX's own published notices.</p>
+  </section>
+
+  <footer>
+    From <a href="https://github.com/daniyalasadch/shariat-compliant-stocks-tracker">daniyalasadch/shariat-compliant-stocks-tracker</a>. See <a href="https://github.com/daniyalasadch/shariat-compliant-stocks-tracker/blob/main/docs/METHODOLOGY.md">docs/METHODOLOGY.md</a> for the full scoring methodology.
+  </footer>
+
+</div>
+</body>
+</html>

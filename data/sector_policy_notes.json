@@ -1,0 +1,36 @@
+{
+  "fetched_at": "2026-12-26",
+  "methodology": "One Firecrawl web search per sector present in the current top-5/candidate pool, synthesized into a short note. This is a best-effort weekly news scan, not a legal or tax advisory -- always confirm current policy on FBR/SBP/OGRA's own sites before acting.",
+  "sectors": {
+    "cement": {
+      "tickers": ["FCCL", "DGKC", "LUCK", "MLCF", "PIOC", "CHCC", "THCCL"],
+      "note": "Retail cement prices rose sharply in the second half of December 2026 (roughly Rs 35-120 per bag in northern markets, dealer reports), a near-term revenue positive if it holds. At the same time, media coverage from Dec 21, 2026 flags new/heavier taxation on the cement sector, and FBR has set a new per-unit tax-stamp charge for manufacturers -- a cost headwind partly offsetting the price gains. Net effect for any given company depends on how much of the tax falls on it vs. passes through to buyers.",
+      "direction": "mixed",
+      "sources": ["https://www.investify.pk/news/100000161304/fbr-sets-tax-stamp-price-for-cement-manufacturers"]
+    },
+    "fertilizer": {
+      "tickers": ["FFC", "EFERT", "FATIMA"],
+      "note": "Government gas pricing remains a direct swing factor: feedstock/fuel gas for most manufacturers was raised to roughly Rs 1,597/mmbtu, with manufacturers on the Mari gas network kept on a separate (cheaper) arrangement. Separately, there is an active policy discussion about ending the subsidized-gas facility currently extended to about two-thirds of fertilizer manufacturers (an Rs 90 billion subsidy pool) -- if implemented, this would raise costs for the manufacturers who currently benefit from it. This is a live policy debate, not yet a finalized change.",
+      "direction": "negative_pressure_pending",
+      "sources": ["https://www.brecorder.com/news/40290132", "https://www.brecorder.com/news/40264888"]
+    },
+    "oil_gas_refining": {
+      "tickers": ["OGDC", "PPL", "MARI", "ATRL", "NRL", "PRL", "PSO", "CNERGY"],
+      "note": "Parliament passed the Petroleum Products (Petroleum Levy and Climate Support Levy) (Amendment) Bill, 2026 in December 2026, introducing criminal penalties (up to 3 years' imprisonment) and OGRA license suspension/cancellation powers for delayed levy payments, plus a surcharge of 1.5x six-month KIBOR (min. 12% annualized) on late payments. Industry body OCAC has warned this raises financial pressure and fuel-supply-disruption risk, especially since the government itself reportedly owes the oil industry roughly Rs 129 billion. This is a real, recently-enacted compliance and cash-flow risk for refineries and OMCs.",
+      "direction": "negative",
+      "sources": ["https://www.carmandi.pk/blog/petroleum-levy-bill-pakistan-fuel-supply"]
+    },
+    "automobile": {
+      "tickers": ["HCAR", "GAL", "GHNI", "SAZEW", "PAEL"],
+      "note": "A new Auto Policy 2026-31 has been proposed (EV sales-tax cuts, higher financing limits, a push toward $6bn in auto exports over 5 years) and was reportedly approved at the PM level in principle, but as of late December 2026 it had not completed formal approval, and key tax concessions still require IMF sign-off. Treat this as a pending, not yet implemented, policy -- potentially positive for the sector (especially EV-related plays) once/if finalized, but with real execution and timing risk.",
+      "direction": "positive_if_implemented",
+      "sources": ["https://gulfnews.com/world/asia/pakistan/pakistan-s-new-auto-policy-will-cars-get-cheaper-ev-tax-cuts-rs10m-loans-explained-1.500739887", "https://www.pakwheels.com/blog/pakistan-auto-policy-2026-delay-editorial/"]
+    },
+    "power_gas_utilities": {
+      "tickers": ["HUBC", "SNGP", "SSGC", "NCPL"],
+      "note": "Power-sector circular debt stood at about Rs 1.675 trillion as of June 30, 2026, down roughly Rs 718 billion from its peak under a reform program running since March 2024 -- directionally improving, but IPP capacity payments remain the dominant driver (Rs 2.935 trillion paid to IPPs in one recent period, of which Rs 1.565 trillion was capacity payments alone, paid whether or not plants actually run). This structural issue is an ongoing, slow-moving risk/relief factor for power producers and gas utilities rather than a single event.",
+      "direction": "mixed_improving",
+      "sources": ["https://www.powerpost.pk/article/pakistans-power-sector-circular-debt-climbs-to-rs-1675-trillion-mvg63fwe", "https://www.brecorder.com/news/40454349"]
+    }
+  }
+}
