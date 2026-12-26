@@ -15,8 +15,8 @@ investing — fundamentals, trend, and technicals. It never places trades.
 3. **Dashboard**: a static, self-contained GitHub Pages site (no live queries, no
    API keys — data is baked in at build time) shows the top 5, candlestick charts,
    rationale, and the full ranked candidate list.
-   - **v1**: https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/
-   - **v2**: https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/v2/ —
+   - **v1**: https://daniyalasadch.github.io/Shariat-compliant-stocks-tracker/
+   - **v2**: https://daniyalasadch.github.io/Shariat-compliant-stocks-tracker/v2/ —
      adds volume on the charts, style tags (Growth/Value/Dividend/Momentum),
      valuation vs. sector peers, group/related-party concentration warnings, weekly
      sector policy notes, a macro snapshot, and a running backtest log.

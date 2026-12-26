@@ -11,9 +11,9 @@ recommend a name that isn't on it.
 
 **Two live dashboards, both built from the same `data/` files, both static (no live
 queries, no API keys — everything is baked in at build time):**
-- **v1**: https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/ — built by
+- **v1**: https://daniyalasadch.github.io/Shariat-compliant-stocks-tracker/ — built by
   `scripts/build_static_dashboard.py` → `docs/index.html`.
-- **v2**: https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/v2/ — built
+- **v2**: https://daniyalasadch.github.io/Shariat-compliant-stocks-tracker/v2/ — built
   by `scripts/build_static_dashboard_v2.py` → `docs/v2/index.html`. Adds volume on the
   candlestick chart, style tags, P/E-vs-sector-peers, group/concentration warnings,
   weekly sector policy notes, a macro snapshot, and the backtest log. **Rebuild both

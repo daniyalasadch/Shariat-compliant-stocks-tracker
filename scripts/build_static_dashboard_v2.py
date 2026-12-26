@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the v2 static dashboard (docs/v2/index.html), live at
-https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/v2/ --
+https://daniyalasadch.github.io/Shariat-compliant-stocks-tracker/v2/ --
 separate from v1 at the repo root. Adds: volume on candlesticks, style
 tags, valuation-vs-peers, group/concentration warnings, sector policy
 notes, a macro snapshot, and a backtest-log placeholder. Same no-live-
