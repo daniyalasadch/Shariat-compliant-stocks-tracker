@@ -1,8 +1,24 @@
 # Instructions for the scheduled agent run
 
-This repo is driven by two scheduled Claude Code tasks: a **weekly full screen** and a
-**daily light-touch refresh**. Both follow the methodology in `docs/METHODOLOGY.md` —
-read that first if anything below is ambiguous.
+This repo is driven by three scheduled Claude Code tasks: a **weekly full screen**, a
+**daily light-touch refresh**, and a **daily SQA pass**. The first two follow the
+methodology in `docs/METHODOLOGY.md` — read that first if anything below is ambiguous.
+
+## Daily SQA pass (bug detection only)
+
+A separate scheduled task whose only job is to find bugs -- never fix them, never add
+features, never touch anything but `data/qa_log/`. Run `python3 scripts/sqa_check.py`
+for deterministic checks (JSON validity, script syntax, data consistency between
+`candidates.json`/`kmi_full_ranking_dataset.json`/`latest_top5.json`, chart-export
+consistency, embedded-JSON validity in both dashboards' HTML, staleness, and a
+credential-leak scan). Then add what the script can't do itself: scrape both live
+dashboards (**exact case**: `Shariat-compliant-stocks-tracker`, not lowercase --
+see git history for why this matters) via Firecrawl with `maxAge: 0` and confirm
+real content, not a 404; check `gh api repos/daniyalasadch/shariat-compliant-stocks-tracker/actions/runs`
+for the latest run's conclusion. Write one dated report to
+`data/qa_log/<ISO-date>.md` (bug count, warning count, one line per finding, or "no
+issues found"), commit+push only that file, and reply with a short summary. If it
+finds nothing, say so plainly -- don't manufacture findings to seem useful.
 
 **Hard rule: never place trades, never connect to a brokerage, never give this as
 financial advice framed as an instruction to buy/sell. This is research and ranking
