@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KMI Stock Tracker — Top 5</title>
+<style>
+  :root {
+    --fg: #e8e8e8; --fg-muted: #9a9a9a; --bg: #111214; --panel: #1b1c1f;
+    --border: #2d2f33; --warn: #d9a441; --accent: #5ba8ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 20px 64px; display: flex; flex-direction: column; gap: 28px; }
+  h1 { font-weight: 500; font-size: 28px; margin: 0; }
+  .subtitle { color: var(--fg-muted); font-size: 15px; margin: 6px 0 0; }
+  .caveat { background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--warn); border-radius: 8px; padding: 14px 16px; font-size: 13px; color: var(--fg-muted); line-height: 1.5; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 18px; }
+  .card .label { font-size: 12px; color: var(--fg-muted); }
+  .card .value { font-size: 26px; font-variant-numeric: tabular-nums; margin-top: 4px; }
+  h2 { font-size: 18px; font-weight: 500; margin: 0 0 10px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 14px; white-space: nowrap; }
+  thead th { color: var(--fg-muted); font-weight: 500; border-bottom: 1px solid var(--border); font-size: 12px; }
+  tbody tr:not(:last-child) td { border-bottom: 1px solid var(--border); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .chart-card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 18px; }
+  .bar-tooltip { position: absolute; pointer-events: none; background: #26282c; border: 1px solid var(--border); color: #ccc; border-radius: 6px; padding: 4px 8px; font-size: 12px; opacity: 0; transition: opacity 120ms; }
+  .rationale-list { display: flex; flex-direction: column; gap: 12px; }
+  .rationale-item { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
+  .rationale-item .head { display: flex; justify-content: space-between; gap: 10px; }
+  .rationale-item .ticker { font-weight: 500; }
+  .rationale-item .score { color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+  .rationale-item .notes { font-size: 12.5px; color: var(--fg-muted); margin-top: 6px; }
+  .scroll420 { max-height: 420px; overflow-y: auto; }
+  details { font-size: 13px; color: var(--fg-muted); }
+  a { color: var(--accent); }
+  footer { color: var(--fg-muted); font-size: 12px; border-top: 1px solid var(--border); padding-top: 14px; }
+  .bar { fill: var(--accent); }
+  .tick text { fill: var(--fg-muted); font-size: 11px; }
+  .domain { stroke: var(--border); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>KMI Stock Tracker — Top 5</h1>
+    <p class="subtitle" id="subtitle"></p>
+  </header>
+
+  <div class="caveat">
+    <strong>Provisional first run (2026-12-26).</strong> Firecrawl credits ran out after 40 of 60 Stage&#8209;1 candidates were fundamentally deep-screened. The remaining 20 (FCEPL, JVDC, TISL, TREET, FABL, HCAR, GCIL, SLM, PIOC, FFL, NETSOL, SPSL, CPHL, GLAXO, ILP, CHCC, MACFL, AGP, ITANZ, MTL) are pending and may change this ranking once screened. This is research and ranking only &mdash; it never places trades, and it is not financial advice.
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="label">Candidates (Stage 1, liquidity-filtered)</div><div class="value">60</div></div>
+    <div class="card"><div class="label">Deep-screened so far</div><div class="value">40</div></div>
+    <div class="card"><div class="label">Top 5 avg composite score</div><div class="value">68.4</div></div>
+  </div>
+
+  <section>
+    <h2>Top 5</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th class="num">Price (PKR)</th><th class="num">Composite</th><th class="num">Fundamental</th><th class="num">Technical</th></tr>
+        </thead>
+        <tbody id="top5-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Composite score, top 5</h2>
+    <div class="chart-card">
+      <div id="bar-chart-box" style="position:relative;">
+        <svg id="barchart" style="width:100%; display:block;"></svg>
+        <div class="bar-tooltip" id="bar-tooltip"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why these five</h2>
+    <div class="rationale-list" id="rationale"></div>
+  </section>
+
+  <section>
+    <h2>All 60 Stage-1 candidates, ranked</h2>
+    <div class="table-wrap scroll420">
+      <table>
+        <thead>
+          <tr><th>Ticker</th><th>Name</th><th>Sector</th><th class="num">Composite</th><th>Deep-screened?</th></tr>
+        </thead>
+        <tbody id="ranking-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details>
+    <summary>Methodology</summary>
+    <p>Universe: PSX KMI All Shares Islamic Index (Shariah-compliant, official PSX notice). Stage 1 is a cheap liquidity/momentum filter over the whole universe; Stage 2 deep-screens only the survivors on 12 quarters of fundamentals plus daily/weekly technicals (support, resistance, RSI, MACD, moving averages). Composite = 0.6 &times; fundamental + 0.4 &times; technical, max 2 picks per sector. Full detail in <a href="https://github.com/daniyalasadch/shariat-compliant-stocks-tracker/blob/main/docs/METHODOLOGY.md">docs/METHODOLOGY.md</a>.</p>
+  </details>
+
+  <footer>
+    Generated 2026-12-26 from <a href="https://github.com/daniyalasadch/shariat-compliant-stocks-tracker">daniyalasadch/shariat-compliant-stocks-tracker</a>. Static page, no live data, no API keys. Research and ranking only &mdash; never trading advice, never places trades.
+  </footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>
+const TOP5 = [{"ticker": "FCCL", "name": "Fauji Cement Co. Ltd", "sector": "Basic Materials", "price": 57.36, "volume": 7160543.14, "traded_value": 410728754.5104, "change_pct": null, "fundamental_score": 82.7, "technical_score": 62.4, "composite_score": 74.6, "fundamental_notes": ["revenue CAGR ~10.0% over 12q -> 65", "net margin trend slope sign +0.66 -> 83, latest margin 19.0%", "debt/assets trend slope sign -1.00 -> 100, latest 44.1%"], "technical_notes": ["price 57.36 vs SMA50 57.31 / SMA200 52.05 -> 90", "RSI14 44.8 -> 85", "support 49.06 / resistance 63.86, room-to-resistance 44% -> 44", "10d volume trend x0.61 -> 31"], "has_fundamentals": true, "has_technicals": true}, {"ticker": "GHNI", "name": "Ghandhara Industries Ltd", "sector": "Consumer Cyclical", "price": 1098.38, "volume": 273401.85, "traded_value": 300299124.003, "change_pct": null, "fundamental_score": 80.4, "technical_score": 58.7, "composite_score": 71.7, "fundamental_notes": ["revenue CAGR ~135.5% over 12q -> 100", "net margin trend slope sign +0.80 -> 90, latest margin 13.7%", "debt/assets trend slope sign -0.02 -> 51, latest 48.1%"], "technical_notes": ["price 1098.38 vs SMA50 1144.43 / SMA200 1014.94 -> 60", "RSI14 40.7 -> 85", "support 935.00 / resistance 1298.00, room-to-resistance 55% -> 55", "10d volume trend x0.70 -> 35"], "has_fundamentals": true, "has_technicals": true}, {"ticker": "DGKC", "name": "D.G. Khan Cement Co. Ltd", "sector": "Basic Materials", "price": 191.02, "volume": 4048002.14, "traded_value": 773249368.7828001, "change_pct": null, "fundamental_score": 81.6, "technical_score": 43.0, "composite_score": 66.2, "fundamental_notes": ["revenue CAGR ~13.6% over 12q -> 70", "net margin trend slope sign +0.59 -> 79, latest margin 10.5%", "debt/assets trend slope sign -0.90 -> 95, latest 40.2%"], "technical_notes": ["price 191.02 vs SMA50 195.11 / SMA200 194.08 -> 25", "RSI14 38.5 -> 60", "support 173.15 / resistance 215.31, room-to-resistance 58% -> 58", "10d volume trend x0.59 -> 29"], "has_fundamentals": true, "has_technicals": true}, {"ticker": "OGDC", "name": "Oil &amp; Gas Development Co. Ltd", "sector": "Energy", "price": 279.12, "volume": 4514748.27, "traded_value": 1260156537.1223998, "change_pct": null, "fundamental_score": 71.6, "technical_score": 56.6, "composite_score": 65.6, "fundamental_notes": ["revenue CAGR ~9.0% over 12q -> 64", "net margin trend slope sign +0.03 -> 51, latest margin 44.2%", "debt/assets trend slope sign -1.00 -> 100, latest 16.4%"], "technical_notes": ["price 279.12 vs SMA50 301.61 / SMA200 310.79 -> 25", "RSI14 27.5 -> 60", "support 271.95 / resistance 321.40, room-to-resistance 86% -> 86", "10d volume trend x1.11 -> 56"], "has_fundamentals": true, "has_technicals": true}, {"ticker": "PAEL", "name": "Pak Elektron Ltd *", "sector": "Consumer Cyclical", "price": 28.25, "volume": 8461195.02, "traded_value": 239028759.315, "change_pct": null, "fundamental_score": 64.4, "technical_score": 63.0, "composite_score": 63.8, "fundamental_notes": ["revenue CAGR ~33.8% over 12q -> 100", "net margin trend slope sign +0.55 -> 78, latest margin 7.9%", "debt/assets trend slope sign +0.69 -> 16, latest 39.3%"], "technical_notes": ["price 28.25 vs SMA50 32.84 / SMA200 37.90 -> 25", "RSI14 15.3 -> 30", "support 28.01 / resistance 36.40, room-to-resistance 97% -> 97", "10d volume trend x2.49 -> 100"], "has_fundamentals": true, "has_technicals": true}];
+const FULL_RANKING = [{"ticker": "FCCL", "name": "Fauji Cement Co. Ltd", "sector": "Basic Materials", "price": 57.36, "composite_score": 74.6, "fundamental_score": 82.7, "technical_score": 62.4, "screened": true}, {"ticker": "GHNI", "name": "Ghandhara Industries Ltd", "sector": "Consumer Cyclical", "price": 1098.38, "composite_score": 71.7, "fundamental_score": 80.4, "technical_score": 58.7, "screened": true}, {"ticker": "DGKC", "name": "D.G. Khan Cement Co. Ltd", "sector": "Basic Materials", "price": 191.02, "composite_score": 66.2, "fundamental_score": 81.6, "technical_score": 43.0, "screened": true}, {"ticker": "OGDC", "name": "Oil &amp; Gas Development Co. Ltd", "sector": "Energy", "price": 279.12, "composite_score": 65.6, "fundamental_score": 71.6, "technical_score": 56.6, "screened": true}, {"ticker": "PAEL", "name": "Pak Elektron Ltd *", "sector": "Consumer Cyclical", "price": 28.25, "composite_score": 63.8, "fundamental_score": 64.4, "technical_score": 63.0, "screened": true}, {"ticker": "PPL", "name": "Pakistan Petroleum Limited", "sector": "Energy", "price": 199.51, "composite_score": 61.9, "fundamental_score": 67.8, "technical_score": 53.0, "screened": true}, {"ticker": "PIBTL", "name": "Pakistan International Bulk Terminal Ltd", "sector": "Industrials", "price": 12.15, "composite_score": 61.7, "fundamental_score": 69.8, "technical_score": 49.6, "screened": true}, {"ticker": "HUBC", "name": "Hub Power Company Ltd #", "sector": "Utilities", "price": 207.3, "composite_score": 61.0, "fundamental_score": 63.4, "technical_score": 57.4, "screened": true}, {"ticker": "ATRL", "name": "Attock Refinery Ltd", "sector": "Energy", "price": 826.0, "composite_score": 60.5, "fundamental_score": 67.7, "technical_score": 49.7, "screened": true}, {"ticker": "MEBL", "name": "Meezan Bank Ltd **", "sector": "Financials", "price": 535.67, "composite_score": 60.1, "fundamental_score": 60.5, "technical_score": 59.6, "screened": true}, {"ticker": "LUCK", "name": "Lucky Cement Ltd", "sector": "Basic Materials", "price": 402.33, "composite_score": 60.0, "fundamental_score": 67.6, "technical_score": 48.6, "screened": true}, {"ticker": "MARI", "name": "Mari Energies Ltd", "sector": "Energy", "price": 672.22, "composite_score": 58.3, "fundamental_score": 60.9, "technical_score": 54.3, "screened": true}, {"ticker": "NML", "name": "Nishat Mills Ltd", "sector": "Consumer Cyclical", "price": 120.28, "composite_score": 57.6, "fundamental_score": 59.0, "technical_score": 55.6, "screened": true}, {"ticker": "SNGP", "name": "Sui Northern Gas Pipelines Ltd ^", "sector": "Utilities", "price": 79.66, "composite_score": 55.0, "fundamental_score": 60.6, "technical_score": 46.6, "screened": true}, {"ticker": "MLCF", "name": "Maple Leaf Cement Factory", "sector": "Basic Materials", "price": 98.24, "composite_score": 54.8, "fundamental_score": 60.0, "technical_score": 46.9, "screened": true}, {"ticker": "FATIMA", "name": "Fatima Fertilizer Co. Ltd *", "sector": "Basic Materials", "price": 146.87, "composite_score": 53.3, "fundamental_score": 55.8, "technical_score": 49.5, "screened": true}, {"ticker": "FFC", "name": "Fauji Fertilizer Company Ltd * **", "sector": "Basic Materials", "price": 575.4, "composite_score": 52.7, "fundamental_score": 48.5, "technical_score": 58.9, "screened": true}, {"ticker": "MUGHAL", "name": "Mughal Iron &amp; Steel Industries", "sector": "Basic Materials", "price": 57.84, "composite_score": 52.6, "fundamental_score": 50.9, "technical_score": 55.2, "screened": true}, {"ticker": "SAZEW", "name": "Sazgar Engineering Works", "sector": "Consumer Cyclical", "price": 1260.67, "composite_score": 51.3, "fundamental_score": 40.0, "technical_score": 68.3, "screened": true}, {"ticker": "SGF", "name": "Service Global Footwear Limited *", "sector": null, "price": 101.32, "composite_score": 51.0, "fundamental_score": 40.0, "technical_score": 67.6, "screened": true}, {"ticker": "SYS", "name": "Systems Limited *", "sector": "Other", "price": 114.04, "composite_score": 50.3, "fundamental_score": 54.8, "technical_score": 43.5, "screened": true}, {"ticker": "TOMCL", "name": "The Organic Meat Company", "sector": "Consumer Non-Cyclicals", "price": 27.47, "composite_score": 50.3, "fundamental_score": 40.0, "technical_score": 65.7, "screened": true}, {"ticker": "PRL", "name": "Pakistan Refinery Ltd", "sector": "Energy", "price": 72.29, "composite_score": 49.3, "fundamental_score": 40.0, "technical_score": 63.2, "screened": true}, {"ticker": "NCPL", "name": "Nishat Chunian Power Ltd", "sector": "Utilities", "price": 40.3, "composite_score": 49.0, "fundamental_score": 47.8, "technical_score": 50.8, "screened": true}, {"ticker": "ENGROH", "name": "Engro Holdings Limited (Dawood Hercules Corporation) *", "sector": null, "price": 296.91, "composite_score": 47.0, "fundamental_score": 40.0, "technical_score": 57.4, "screened": true}, {"ticker": "ZAL", "name": "Zarea Limited", "sector": null, "price": 27.41, "composite_score": 46.9, "fundamental_score": 40.0, "technical_score": 57.3, "screened": true}, {"ticker": "FCL", "name": "Fast Cables Limited", "sector": null, "price": 23.04, "composite_score": 46.6, "fundamental_score": 40.0, "technical_score": 56.5, "screened": true}, {"ticker": "THCCL", "name": "Thatta Cement Company", "sector": "Basic Materials", "price": 68.73, "composite_score": 46.4, "fundamental_score": 40.0, "technical_score": 55.9, "screened": true}, {"ticker": "CNERGY", "name": "Cnergyico PK Limited", "sector": null, "price": 10.33, "composite_score": 46.1, "fundamental_score": 40.0, "technical_score": 55.2, "screened": true}, {"ticker": "QUICE", "name": "Quice Food Industries Ltd", "sector": "Consumer Non-Cyclicals", "price": 25.89, "composite_score": 44.6, "fundamental_score": 40.0, "technical_score": 51.5, "screened": true}, {"ticker": "PREMA", "name": "At-Tahur Limited", "sector": "Consumer Non-Cyclicals", "price": 29.5, "composite_score": 44.5, "fundamental_score": 40.0, "technical_score": 51.3, "screened": true}, {"ticker": "GAL", "name": "Ghandhara Automobiles Ltd (Ghandhara Nissan Ltd)", "sector": null, "price": 496.06, "composite_score": 44.1, "fundamental_score": 40.0, "technical_score": 50.3, "screened": true}, {"ticker": "SEARL", "name": "Searle Company Ltd", "sector": "Healthcare", "price": 73.22, "composite_score": 43.5, "fundamental_score": 35.0, "technical_score": 56.2, "screened": true}, {"ticker": "ASL", "name": "Aisha Steel Ltd", "sector": "Basic Materials", "price": 13.84, "composite_score": 42.8, "fundamental_score": 35.0, "technical_score": 54.6, "screened": true}, {"ticker": "PSO", "name": "Pakistan State Oil Co. Ltd", "sector": "Energy", "price": 342.24, "composite_score": 42.6, "fundamental_score": 35.0, "technical_score": 54.1, "screened": true}, {"ticker": "SSGC", "name": "Sui Southern Gas Co. Ltd ^", "sector": "Utilities", "price": 22.87, "composite_score": 42.6, "fundamental_score": 35.0, "technical_score": 54.1, "screened": true}, {"ticker": "NRL", "name": "National Refinery Ltd", "sector": "Energy", "price": 400.8, "composite_score": 42.3, "fundamental_score": 35.0, "technical_score": 53.3, "screened": true}, {"ticker": "EPCL", "name": "Engro Polymer &amp; Chemicals *", "sector": "Basic Materials", "price": 33.22, "composite_score": 42.2, "fundamental_score": 35.0, "technical_score": 53.0, "screened": true}, {"ticker": "EFERT", "name": "Engro Fertilizers Ltd *", "sector": "Basic Materials", "price": 224.02, "composite_score": 41.3, "fundamental_score": 33.9, "technical_score": 52.3, "screened": true}, {"ticker": "FCEPL", "name": "Frieslandcampina Engro Pakistan Limited *", "sector": null, "price": 143.2, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "JVDC", "name": "Javedan Corporation Ltd", "sector": null, "price": 131.57, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "TISL", "name": "Tasdeeq Information Services Limited *", "sector": null, "price": 5.22, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "TREET", "name": "Treet Corporation Ltd", "sector": null, "price": 23.93, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "FABL", "name": "Faysal Bank Ltd **", "sector": null, "price": 90.86, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "HCAR", "name": "Honda Atlas Cars (Pakistan) Ltd", "sector": null, "price": 188.17, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "GCIL", "name": "Ghani Chemical Industries Ltd", "sector": null, "price": 30.31, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "SLM", "name": "Service Long March Tyres Limited", "sector": null, "price": 20.14, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "PIOC", "name": "Pioneer Cement Ltd", "sector": null, "price": 255.79, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "FFL", "name": "Fauji Foods Ltd *", "sector": null, "price": 14.06, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "NETSOL", "name": "Netsol Technologies Ltd ##", "sector": null, "price": 110.25, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "SPSL", "name": "Sitara Petroleum Service Limited", "sector": null, "price": 11.52, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "CPHL", "name": "Citi Pharma Limited", "sector": null, "price": 59.96, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "GLAXO", "name": "GlaxoSmithKline Pakistan *", "sector": null, "price": 327.93, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "ILP", "name": "Interloop Limited", "sector": null, "price": 97.99, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "CHCC", "name": "Cherat Cement Co. Ltd", "sector": null, "price": 280.5, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "MACFL", "name": "MACPAC Films Ltd", "sector": null, "price": 44.18, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "AGP", "name": "AGP Limited *", "sector": null, "price": 146.67, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "ITANZ", "name": "Itanz Technologies Limited", "sector": null, "price": 35.67, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "MTL", "name": "Millat Tractors Ltd", "sector": null, "price": 295.9, "composite_score": 40.0, "fundamental_score": 40.0, "technical_score": 40.0, "screened": false}, {"ticker": "CSAP", "name": "Crescent Steel &amp; Allied Products", "sector": "Basic Materials", "price": 78.35, "composite_score": 39.4, "fundamental_score": 29.476381643103405, "technical_score": 54.3, "screened": true}];
+
+function fmtNum(n, digits) {
+  if (n === null || n === undefined || Number.isNaN(n)) return '—';
+  return Number(n).toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+}
+
+document.getElementById('subtitle').textContent =
+  "This run's top pick is " + (TOP5[0] ? TOP5[0].ticker : '—') +
+  " at a composite score of " + (TOP5[0] ? fmtNum(TOP5[0].composite_score, 1) : '—') +
+  ", out of " + FULL_RANKING.length + " candidates screened.";
+
+const top5Body = document.getElementById('top5-rows');
+for (const d of TOP5) {
+  const tr = document.createElement('tr');
+  tr.innerHTML =
+    '<td>' + d.ticker + '</td>' +
+    '<td>' + d.name + '</td>' +
+    '<td>' + (d.sector || '—') + '</td>' +
+    '<td class="num">' + fmtNum(d.price, 2) + '</td>' +
+    '<td class="num">' + fmtNum(d.composite_score, 1) + '</td>' +
+    '<td class="num">' + fmtNum(d.fundamental_score, 1) + '</td>' +
+    '<td class="num">' + fmtNum(d.technical_score, 1) + '</td>';
+  top5Body.appendChild(tr);
+}
+
+const rankBody = document.getElementById('ranking-rows');
+for (const d of FULL_RANKING) {
+  const tr = document.createElement('tr');
+  tr.innerHTML =
+    '<td>' + d.ticker + '</td>' +
+    '<td>' + d.name + '</td>' +
+    '<td>' + (d.sector || '—') + '</td>' +
+    '<td class="num">' + fmtNum(d.composite_score, 1) + '</td>' +
+    '<td>' + (d.screened ? 'Yes' : 'Pending') + '</td>';
+  rankBody.appendChild(tr);
+}
+
+const rationale = document.getElementById('rationale');
+for (const d of TOP5) {
+  const div = document.createElement('div');
+  div.className = 'rationale-item';
+  div.innerHTML =
+    '<div class="head"><span class="ticker">' + d.ticker + ' — ' + d.name + '</span>' +
+    '<span class="score">composite ' + fmtNum(d.composite_score, 1) + '</span></div>' +
+    '<div class="notes">Fundamentals: ' + (d.fundamental_notes || '—') + '</div>' +
+    '<div class="notes">Technicals: ' + (d.technical_notes || '—') + '</div>';
+  rationale.appendChild(div);
+}
+
+(function drawChart() {
+  const box = document.getElementById('bar-chart-box');
+  const tooltip = document.getElementById('bar-tooltip');
+  const svg = d3.select('#barchart');
+  const rows = TOP5.slice().sort((a, b) => b.composite_score - a.composite_score);
+
+  function render() {
+    const width = box.clientWidth || 600;
+    const height = 260;
+    const margin = { top: 16, right: 16, bottom: 32, left: 40 };
+    const innerW = width - margin.left - margin.right;
+    const innerH = height - margin.top - margin.bottom;
+
+    svg.attr('viewBox', '0 0 ' + width + ' ' + height).attr('height', height);
+    svg.selectAll('*').remove();
+    const g = svg.append('g').attr('transform', 'translate(' + margin.left + ',' + margin.top + ')');
+
+    const x = d3.scaleBand().domain(rows.map(d => d.ticker)).range([0, innerW]).padding(0.35);
+    const y = d3.scaleLinear().domain([0, 100]).range([innerH, 0]);
+
+    g.append('g').attr('class', 'grid').attr('color', '#2d2f33')
+      .call(d3.axisLeft(y).ticks(4).tickSize(-innerW).tickFormat(''))
+      .call(sel => sel.select('.domain').remove());
+
+    g.append('g').attr('class', 'xaxis').attr('transform', 'translate(0,' + innerH + ')')
+      .call(d3.axisBottom(x).tickSize(0));
+
+    g.append('g').attr('class', 'yaxis').call(d3.axisLeft(y).ticks(4))
+      .call(sel => sel.select('.domain').remove());
+
+    g.selectAll('rect.bar').data(rows).enter().append('rect').attr('class', 'bar')
+      .attr('x', d => x(d.ticker))
+      .attr('width', x.bandwidth())
+      .attr('y', d => y(d.composite_score))
+      .attr('height', d => innerH - y(d.composite_score))
+      .on('mouseenter', (event, d) => {
+        tooltip.textContent = d.ticker + ': ' + fmtNum(d.composite_score, 1);
+        tooltip.style.opacity = 1;
+      })
+      .on('mousemove', (event) => {
+        const rect = box.getBoundingClientRect();
+        tooltip.style.left = (event.clientX - rect.left + 8) + 'px';
+        tooltip.style.top = (event.clientY - rect.top + 8) + 'px';
+      })
+      .on('mouseleave', () => { tooltip.style.opacity = 0; });
+  }
+
+  render();
+  window.addEventListener('resize', render);
+})();
+</script>
+</body>
+</html>
