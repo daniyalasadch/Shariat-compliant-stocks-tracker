@@ -9,8 +9,17 @@ financial advice framed as an instruction to buy/sell. This is research and rank
 only.** Universe is restricted to PSX's KMI All Shares "Compliant" list — never
 recommend a name that isn't on it.
 
-Dashboard artifact: see `data/dashboard_artifact.json` for its slug/URL once created.
-Republish it (don't create a new one) each run via the claude-artifacts tools.
+**Primary dashboard**: the public static page at
+https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/ — built by
+`scripts/build_static_dashboard.py` from `docs/index.html`, served by GitHub Pages
+from this repo's `main` branch `/docs` folder. No live queries, no API keys; data
+is baked in at build time, so it must be rebuilt (and committed+pushed) every run.
+
+There is also a Claude Artifact "Data" type dashboard (slug/URL in
+`data/dashboard_artifact.json`) from the very first run. It had loader bugs that
+were fixed, but it's secondary to the static page above — update it too if you have
+time (`db_write` on its `datasets/top5` and `datasets/full_ranking`, re-uploading
+fresh blobs via `upload_asset`), but never block the weekly/daily run on it.
 
 ## Weekly run (full two-stage screen)
 
@@ -36,12 +45,19 @@ Republish it (don't create a new one) each run via the claude-artifacts tools.
    step that costs real Firecrawl credits per company — it only runs on Stage 1's
    ~40-60 survivors, never the full universe.
 5. Run `python3 scripts/score.py` → ranks candidates, applies the sector cap, writes
-   `data/top5_history/<ISO-date>.json` and `data/latest_top5.json`.
+   `data/top5_history/<ISO-date>.json` and `data/latest_top5.json`. Also rebuilds
+   `data/kmi_full_ranking_dataset.json` the same way (see the one-off script used
+   the first run, now worth turning into a proper `scripts/build_full_ranking.py`
+   if you're touching this step anyway).
 6. For the new top 5, pull same-day news via Firecrawl search (one query per company)
    and write `data/daily/<ISO-date>.json` (same shape the daily job produces).
-7. Republish the dashboard with the new top 5, rationale, and news.
-8. Commit and push everything changed under `data/` with a short message
-   (e.g. `weekly screen YYYY-MM-DD`).
+7. Run `python3 scripts/build_static_dashboard.py` to rebuild `docs/index.html` (the
+   public GitHub Pages dashboard at
+   https://daniyalasadch.github.io/shariat-compliant-stocks-tracker/) with the new
+   top 5, their support/resistance entry reference, rationale, and news.
+8. Commit and push everything changed under `data/` and `docs/index.html` with a
+   short message (e.g. `weekly screen YYYY-MM-DD`). GitHub Pages rebuilds
+   automatically from the pushed `docs/` folder.
 
 ## Daily run (light touch, weekdays)
 
@@ -53,9 +69,11 @@ Republish it (don't create a new one) each run via the claude-artifacts tools.
    RSI, MACD, SMA figures.
 3. One Firecrawl news search per ticker for same-day coverage.
 4. Write `data/daily/<ISO-date>.json`.
-5. Republish the dashboard with the refreshed prices/technicals/news (top 5 list
-   itself does not change between weekly runs).
-6. Commit and push `data/daily/<ISO-date>.json` and `data/price_cache/` changes.
+5. Run `python3 scripts/build_static_dashboard.py` to rebuild `docs/index.html` with
+   the refreshed prices/technicals/news (the top 5 list itself does not change
+   between weekly runs).
+6. Commit and push `data/daily/<ISO-date>.json`, `data/price_cache/` changes, and
+   `docs/index.html`.
 
 ## Conventions
 
