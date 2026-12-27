@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "picks": [
+    {
+      "ticker": "FCCL",
+      "news": [
+        {
+          "title": "Mandatory Shariah Disclosure for the Year Ended 30 June 2026",
+          "url": "https://dps.psx.com.pk/company/FCCL",
+          "source": "PSX Data Portal",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "ticker": "GHNI",
+      "news": [
+        {
+          "title": "GHNI closed at PKR 1,108.63 on Dec 24, 2026 (volume 38,500)",
+          "url": "https://dps.psx.com.pk/company/GHNI",
+          "source": "PSX Data Portal",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "ticker": "DGKC",
+      "news": [
+        {
+          "title": "D.G. Khan Cement quarterly financial report posted (period ended 2025-12-31)",
+          "url": "https://dps.psx.com.pk/company/DGKC",
+          "source": "PSX Data Portal",
+          "date": "2026-02-27"
+        }
+      ]
+    },
+    {
+      "ticker": "OGDC",
+      "news": [
+        {
+          "title": "Gas and condensate discovery in Chorgali, Sakesar and Nammal formations at Garhi X-2 (re-entry) well",
+          "url": "https://dps.psx.com.pk/download/document/291160.pdf",
+          "source": "PSX company announcement",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Pakistan's OGDC planning major expansion of unconventional gas developments from early next year",
+          "url": "https://www.reuters.com/markets/companies/OGDC.PSX/",
+          "source": "Reuters",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "ticker": "PAEL",
+      "news": [
+        {
+          "title": "PAEL trading at PKR 28.25, P/E 6.51, 52-week range 29.26-64.60",
+          "url": "https://stockanalysis.com/quote/psx/PAEL/",
+          "source": "stockanalysis.com",
+          "date": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "note": "Weekly screen run 2026-12-27: Firecrawl Alexandria/eodhd credits were insufficient for this run (same insufficient_credits error confirmed via direct test), so Phase A/B deep-screening of the remaining 110 pending candidates could not proceed. Top 5, composite scores, and all baked-in dashboard data are unchanged from 2026-12-26's screen -- market_snapshot.json, kmi_all_shares.json, and macro_snapshot.json were all already fresh (fetched the day before) so were not re-fetched. Only same-day news (this file) and the backtest log entry were produced this run."
+}
