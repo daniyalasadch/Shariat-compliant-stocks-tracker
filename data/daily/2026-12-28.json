@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-28",
+  "picks": [
+    {
+      "ticker": "FCCL",
+      "news": [
+        {
+          "title": "34th Annual General Meeting resolutions adopted (held Sep 28, 2026)",
+          "url": "https://finhisaab.com/stocks/psx-announcements/psx-ann-dfe0c888262f0a7b6da71e5a/fccl-extract-of-resolutions-adopted-in-34th-annual-general-meeting",
+          "source": "finhisaab.com (PSX announcement)",
+          "date": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "ticker": "GHNI",
+      "news": [
+        {
+          "title": "Board Meeting held today, Dec 28, 2026",
+          "url": "https://www.scstrade.com/stockscreening/SS_CompanySnapShot.aspx?symbol=ghni",
+          "source": "scstrade.com",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "GHNI posted a 64.7% YoY profit jump (reported Dec 23, 2026)",
+          "url": "https://www.instagram.com/reel/DhUdOKrJDTx/",
+          "source": "Instagram (market commentary)",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "ticker": "DGKC",
+      "news": [
+        {
+          "title": "DGKC closed at PKR 192.55 today (-0.18%), volume 192,000",
+          "url": "https://dps.psx.com.pk/company/DGKC",
+          "source": "PSX Data Portal",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "DGKC consolidated FY2026 profit rose ~25% to PKR 12.17bn",
+          "url": "https://www.facebook.com/photo.php?fbid=122137101927354484&set=gm.2498885333956583&type=3",
+          "source": "Facebook (market commentary)",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "ticker": "OGDC",
+      "news": [
+        {
+          "title": "KSE-100 closed down 487.37 points today; OGDC was the single biggest drag on the index, taking 64.76 points off the benchmark",
+          "url": "https://mettisglobal.news/PSX-Closing-Bell-A-RedLetter-Blip-65908",
+          "source": "Mettis Global News",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "ticker": "PAEL",
+      "news": [
+        {
+          "title": "PAEL closed at PKR 28.00 today (last update 1:19 PM), YTD change -51.69%",
+          "url": "https://dps.psx.com.pk/company/PAEL",
+          "source": "PSX Data Portal",
+          "date": "2026-12-28"
+        }
+      ]
+    }
+  ],
+  "note": "Daily light-touch refresh. Firecrawl Alexandria/eodhd credits were available again this run (unlike the Dec 26-27 attempts), so price/technicals for the current top 5 were successfully refreshed through 2026-12-28. The remaining 110 Stage-1 candidates still need Phase A/B deep-screening -- out of scope for the daily run (weekly-run responsibility per CLAUDE.md), but credits being available again is a good sign for the next weekly run."
+}
