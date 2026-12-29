@@ -1,18 +1,18 @@
 {
   "ticker": "DGKC",
-  "as_of": "2026-12-28",
-  "last_price": 190.61,
-  "sma50": 195.2974,
-  "sma200": 194.08888,
-  "rsi14": 37.87345400563941,
-  "macd": -1.8442596930264585,
-  "macd_signal": -0.5765591374597683,
-  "macd_hist": -1.2677005555666903,
+  "as_of": "2026-12-29",
+  "last_price": 190.62,
+  "sma50": 195.48980000000003,
+  "sma200": 194.130317,
+  "rsi14": 37.898742449622276,
+  "macd": -2.03259856112075,
+  "macd_signal": -0.8677670221919647,
+  "macd_hist": -1.1648315389287853,
   "support_daily_20d": 190.11,
   "resistance_daily_20d": 205.28,
   "support_daily_60d": 173.15,
   "resistance_daily_60d": 215.31,
   "support_weekly_26w": 173.15,
   "resistance_weekly_26w": 237.49,
-  "volume_trend_10d": 0.42967606948878984
+  "volume_trend_10d": 0.3554104166074617
 }

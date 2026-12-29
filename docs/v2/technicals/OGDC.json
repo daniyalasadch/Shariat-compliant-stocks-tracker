@@ -1,18 +1,18 @@
 {
   "ticker": "OGDC",
-  "as_of": "2026-12-28",
-  "last_price": 276.34,
-  "sma50": 301.0918,
-  "sma200": 310.74095,
-  "rsi14": 25.14354456353412,
-  "macd": -8.243481512880635,
-  "macd_signal": -7.279075649128254,
-  "macd_hist": -0.9644058637523809,
+  "as_of": "2026-12-29",
+  "last_price": 275.83,
+  "sma50": 300.6264,
+  "sma200": 310.74115,
+  "rsi14": 24.727950422846234,
+  "macd": -8.184714609501839,
+  "macd_signal": -7.460203441202972,
+  "macd_hist": -0.724511168298867,
   "support_daily_20d": 271.95,
   "resistance_daily_20d": 311.0,
   "support_daily_60d": 271.95,
   "resistance_daily_60d": 321.4,
   "support_weekly_26w": 271.95,
   "resistance_weekly_26w": 352.0,
-  "volume_trend_10d": 1.104090942025341
+  "volume_trend_10d": 0.9438539081425277
 }

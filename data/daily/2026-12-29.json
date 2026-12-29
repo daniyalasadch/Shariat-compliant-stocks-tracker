@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-29",
+  "picks": [
+    {
+      "ticker": "FCCL",
+      "news": [
+        {
+          "title": "FCCL closed at PKR 58.06 today (+1.10%)",
+          "url": "https://dps.psx.com.pk/company/FCCL",
+          "source": "PSX Data Portal",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Corporate briefing: net revenues of PKR 94bn for FY2026, up 6% vs FY2025",
+          "url": "https://finhisaab.com/stocks/psx-announcements/psx-ann-78a1f6e3f60391b6eb0944d1/fccl-presentation-of-corporate-briefing-session-fccl",
+          "source": "finhisaab.com (PSX announcement)",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "ticker": "GHNI",
+      "news": [
+        {
+          "title": "GHNI closed at PKR 1,091.00 today (+0.17%); Board Meeting held today",
+          "url": "https://dps.psx.com.pk/company/GHNI",
+          "source": "PSX Data Portal",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "ticker": "DGKC",
+      "news": [
+        {
+          "title": "DGKC closed at PKR 193.25 today (+0.36%)",
+          "url": "https://dps.psx.com.pk/company/DGKC",
+          "source": "PSX Data Portal",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "DGKC upgraded from Small Cap to the Frontier Markets Small Cap Index, alongside Maple Leaf Cement",
+          "url": "https://www.facebook.com/AdamSecurities/posts/the-pakistan-stock-exchange-psx-has-announced-that-two-listed-companies-will-beg/1748338250636012/",
+          "source": "Adam Securities",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "ticker": "OGDC",
+      "news": [
+        {
+          "title": "OGDC recorded a reversal of ~PKR 50bn in previously recognized super-tax provisions, reducing effective tax and powering a record FY26 profit",
+          "url": "https://www.brecorder.com/news/40439335",
+          "source": "Business Recorder",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "ticker": "PAEL",
+      "news": [
+        {
+          "title": "PAEL closed at PKR 28.17 today (+0.36%)",
+          "url": "https://dps.psx.com.pk/company/PAEL",
+          "source": "PSX Data Portal",
+          "date": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "note": "Daily light-touch refresh. Price/technicals refreshed through 2026-12-29 for all five current picks."
+}
