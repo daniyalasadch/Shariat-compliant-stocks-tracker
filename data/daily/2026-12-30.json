@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "picks": [
+    {
+      "ticker": "FCCL",
+      "news": [
+        {
+          "title": "FCCL submitted a revised Mandatory Shariah Disclosure for FY2026",
+          "url": "https://finhisaab.com/stocks/psx-announcements/psx-ann-abcd504407baaf7001dcbdbc/fccl-fauji-cement-company-limited-submits-revised-shariah-disclosure-for-fy2026",
+          "source": "finhisaab.com (PSX announcement)",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "ticker": "GHNI",
+      "news": [
+        {
+          "title": "GHNI issued a 90-day notice for claims of unclaimed dividends (3-year-old unclaimed payouts)",
+          "url": "https://investify.pk/announcements/GHNI/dps-pdf-291049",
+          "source": "investify.pk (PSX announcement)",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "ticker": "DGKC",
+      "news": [
+        {
+          "title": "Board directed management to evaluate an 11,000 TPD clinker capacity expansion at the Hub plant",
+          "url": "https://finance.brands.pk/d-g-khan-cement-plans-evaluation-of-11000-tpd-clinker-capacity-expansion-at-hub-plant",
+          "source": "Brands.pk / PSX disclosure",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "ticker": "OGDC",
+      "news": [
+        {
+          "title": "OGDC was again the single biggest drag on the KSE-100 today, taking 71 points off the index, as the broader oil & gas exploration sector weighed on the market",
+          "url": "https://mettisglobal.news/PSX-Closing-Bell-Inch-by-Inch-Green-Again-65970",
+          "source": "Mettis Global News",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "ticker": "PAEL",
+      "news": [
+        {
+          "title": "Verified: PAEL was excluded only from the 30-company Mahaana Islamic Index (MII30) effective Dec 1, 2026 -- its status on the broader KMI All Shares Islamic Index (our actual universe) remains Compliant per the official PSX recomposition notice's own ratio table. No action needed; this tracker's universe file already correctly reflects the Dec 1 revision.",
+          "url": "https://dps.psx.com.pk/download/attachment/290397-1.pdf",
+          "source": "PSX official notice PSX/N-1483 (complete ratios annexure)",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "note": "Daily light-touch refresh. Price/technicals refreshed through 2026-12-30 for all five current picks. While gathering news, a secondary source suggested PAEL might have exited the KMI All Shares benchmark -- verified directly against the official PSX notice PDF and confirmed PAEL remains Compliant on KMI All Shares; it was only removed from the smaller MII30 sub-index. Also confirmed data/kmi_all_shares.json already correctly reflects the Dec 1, 2026 PSX re-composition (9 additions, 25 removals checked directly)."
+}

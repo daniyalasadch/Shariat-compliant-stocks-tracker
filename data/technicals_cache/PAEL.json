@@ -1,18 +1,18 @@
 {
   "ticker": "PAEL",
-  "as_of": "2026-12-29",
-  "last_price": 27.89,
-  "sma50": 32.6002,
-  "sma200": 37.774100000000004,
-  "rsi14": 15.588739541871703,
-  "macd": -1.5537113422434636,
-  "macd_signal": -1.2822103849008888,
-  "macd_hist": -0.27150095734257484,
+  "as_of": "2026-12-30",
+  "last_price": 27.98,
+  "sma50": 32.4874,
+  "sma200": 37.7336,
+  "rsi14": 17.26982073175894,
+  "macd": -1.5442241467459326,
+  "macd_signal": -1.3346131372698977,
+  "macd_hist": -0.20961100947603484,
   "support_daily_20d": 27.4,
   "resistance_daily_20d": 34.39,
   "support_daily_60d": 27.4,
   "resistance_daily_60d": 36.4,
   "support_weekly_26w": 27.4,
   "resistance_weekly_26w": 47.61,
-  "volume_trend_10d": 2.400964841255412
+  "volume_trend_10d": 0.8759222684138915
 }
