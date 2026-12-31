@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-31",
+  "picks": [
+    {
+      "ticker": "FCCL",
+      "news": [
+        {
+          "title": "KSE-100 rallied strongly on Thursday (+1193.91 points, +0.71%) on broad-based buying in banks, cement, oil & gas exploration and tech; FCCL contributed +8.99 points to the index. Separately, FCCL closed Rs 57.69 (-0.35%) on Dec 30.",
+          "url": "https://mettisglobal.news/PSX-Closing-Bell-Green-Waves-Gather-Force-65999",
+          "source": "Mettis Global News",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {"ticker": "GHNI", "news": []},
+    {"ticker": "DGKC", "news": []},
+    {"ticker": "OGDC", "news": []},
+    {"ticker": "PAEL", "news": []}
+  ],
+  "note": "Firecrawl credits (both Alexandria/eodhd and the daily MCP search allowance) ran out entirely after a single FCCL search -- confirmed via direct test, all subsequent calls (price refresh for all 5, and news search for GHNI/DGKC/OGDC/PAEL) failed with insufficient_credits. Per CLAUDE.md, stopping this run rather than retrying in a loop. price_cache/technicals_cache were NOT refreshed today -- they remain as of 2026-12-30. Both dashboards were left unchanged (rebuilding would have produced an identical page, since no new price/technicals/news data was fetched), so nothing was committed except this note. Will resume with tomorrow's daily run once credits refresh."
+}
