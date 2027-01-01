@@ -1,18 +1,18 @@
 {
   "ticker": "FCCL",
-  "as_of": "2026-12-30",
-  "last_price": 57.69,
-  "sma50": 57.649800000000006,
-  "sma200": 52.278898,
-  "rsi14": 47.60546314037596,
-  "macd": -0.2691850819009005,
-  "macd_signal": -0.07381289254179915,
-  "macd_hist": -0.19537218935910136,
+  "as_of": "2027-01-01",
+  "last_price": 57.54,
+  "sma50": 57.8894,
+  "sma200": 52.4518505,
+  "rsi14": 46.864596600036286,
+  "macd": -0.27499925990540675,
+  "macd_signal": -0.14712001002443617,
+  "macd_hist": -0.12787924988097057,
   "support_daily_20d": 56.44,
   "resistance_daily_20d": 62.52,
   "support_daily_60d": 49.1,
   "resistance_daily_60d": 63.86,
   "support_weekly_26w": 49.06,
   "resistance_weekly_26w": 63.86,
-  "volume_trend_10d": 0.26546384747459345
+  "volume_trend_10d": 0.21552464027463564
 }

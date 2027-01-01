@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "picks": [
+    {
+      "ticker": "FCCL",
+      "news": [
+        {
+          "title": "A court sided with Punjab, leaving FCCL with PKR 7.61bn of accrued-but-unpaid royalty at 30 June 2026 (already in costs, so the ruling does not change FY27 EPS estimates). Separately: FY27 base-case EPS estimated at 7.72 (bear 6.02, bull 9.11) vs 6.60 in FY26, after the Attock Cement Pakistan stake purchase (46.02%, PKR 20.91bn).",
+          "url": "https://psxportfolio.pk/stocks/fccl",
+          "source": "PSXPortfolio.pk (Zarify Research)",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "ticker": "GHNI",
+      "news": [
+        {
+          "title": "GHNI was the second-best-performing KSE-100 benchmark stock in 2026, returning +41%, as commercial vehicle demand recovered.",
+          "url": "https://profit.pakistantoday.com.pk/2027/01/01/two-psx-listed-companies-deliver-returns-exceeding-600percent-in-2026",
+          "source": "Profit by Pakistan Today",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "ticker": "DGKC",
+      "news": [
+        {
+          "title": "DGKC's FY26 consolidated PAT rose 25% YoY to PKR 12.2bn (EPS PKR 26.98, +28% YoY) on higher sales volumes and a 54% drop in finance cost; its 11,000 TPD brownfield clinker expansion at D.G. Khan is on track for 1HFY28.",
+          "url": "https://ksealert.com/psx-research-reports/356354/dgkc-dg-khan-cement-company-fy26-pat-up-25-yoy-to-pkr-122bn",
+          "source": "KseAlert (AI summary of a Chase Securities report)",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "ticker": "OGDC",
+      "news": [
+        {
+          "title": "PSX opened 2027 on a bullish note, KSE-100 up nearly 500 points intraday on buying in banks, energy and autos; OGDC highlighted among 2026's notable movers. 2026 full year: KSE-100 closed down 5,799 points (about -3.3%) despite the year-end rally.",
+          "url": "https://profit.pakistantoday.com.pk/2027/01/01/psx-kicks-off-2027-with-renewed-optimism-kse-100-gains-nearly-500-points-in-first-trading-session",
+          "source": "Profit by Pakistan Today",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "ticker": "PAEL",
+      "news": [
+        {
+          "title": "Broker note (Taurus Securities): average 2-broker target price PKR 65.1 (+101% vs last close), citing a growing US distribution-transformer export order book (USD 18mn by Apr 2026, targeting USD 50mn in 2027) and potential smart-meter tender participation; stock still down ~51% over the past year.",
+          "url": "https://ksestocks.com/blog/pak-elektron-pael-stock-analysis-2027",
+          "source": "KSEStocks.com",
+          "date": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "note": "Daily light-touch refresh. Firecrawl credits were available today; price/technicals refreshed through 2027-01-01 (PSX's first trading session of the new year) for all five current picks."
+}
